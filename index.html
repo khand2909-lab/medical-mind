@@ -97,11 +97,85 @@ body{font-family:Arial,Helvetica,sans-serif}
 .topbar{background:var(--header);color:var(--headerink);box-shadow:none;border-bottom:1px solid var(--line)}
 .btn.primary,.btn.next{background:#71866a}
 
+
+:root{
+ color-scheme:dark;
+ --ink:#e9e5d8;--muted:#aaa99a;--paper:#252a24;--canvas:#1b211c;--line:#41483d;
+ --teal:#aabd9d;--teal2:#343e32;--green:#b8c9a8;--greenbg:#303d30;
+ --red:#dfa092;--redbg:#49332f;--gold:#d3b77f;--shadow:0 18px 50px rgba(0,0,0,.2);
+ --soft:#2e352d;--header:#1b211c;--headerink:#e9e5d8;--field:#252a24;--option:#252a24;--bodycopy:#d6d2c5
+}
+
+
+body{background:var(--canvas)!important;color:var(--ink)}
+.topbar{background:var(--header)!important;color:var(--headerink)!important;border-bottom:1px solid var(--line)}
+.sidebar,.maincard,.stat,.feature,.exam-card,.field select,.option{background:var(--paper)!important;color:var(--ink);border-color:var(--line)}
+
+
+/* openQbank: homepage, palette system and typography cleanup */
+:root[data-palette="forest"]{color-scheme:dark;--ink:#e9e5d8;--muted:#aaa99a;--paper:#252a24;--canvas:#171d18;--line:#41483d;--teal:#aabd9d;--teal2:#343e32;--green:#b8c9a8;--greenbg:#303d30;--red:#dfa092;--redbg:#49332f;--gold:#d3b77f;--soft:#2e352d;--header:#171d18;--headerink:#e9e5d8;--field:#252a24;--option:#252a24;--bodycopy:#d6d2c5}
+:root[data-palette="cream"]{color-scheme:light;--ink:#292c25;--muted:#77786c;--paper:#fbf8f0;--canvas:#f2eee4;--line:#ded8c9;--teal:#667c68;--teal2:#e7e9dc;--green:#496c54;--greenbg:#e7eee3;--red:#a75f50;--redbg:#f4e7df;--gold:#a77b45;--soft:#efecdf;--header:#f2eee4;--headerink:#292c25;--field:#fbf8f0;--option:#fbf8f0;--bodycopy:#484b40}
+:root[data-palette="plum"]{color-scheme:dark;--ink:#eee7ed;--muted:#b3a5b2;--paper:#2a222b;--canvas:#1e1720;--line:#514052;--teal:#c6a3c8;--teal2:#3c2d40;--green:#a9c9a8;--greenbg:#293a30;--red:#e0a0a0;--redbg:#482c35;--gold:#d5b78a;--soft:#352a37;--header:#1e1720;--headerink:#eee7ed;--field:#2a222b;--option:#2a222b;--bodycopy:#ded2dd}
+body{background:var(--canvas)!important;color:var(--ink)!important}
+.topbar{background:var(--header)!important;color:var(--headerink)!important}
+.palette-label{font:9px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin-left:12px}
+.palette-select{appearance:none;background:var(--soft);color:var(--ink);border:1px solid var(--line);padding:8px 27px 8px 10px;border-radius:2px;font:10px 'DM Mono',monospace;text-transform:lowercase;cursor:pointer}
+.palette-select:focus{outline:1px solid var(--teal)}
+.landing{max-width:1220px;margin:0 auto;padding:clamp(26px,5vw,62px) 0 25px;min-height:calc(100vh - 150px)}
+.landing-kicker,.landing-section-label,.landing-bottom,.landing-index{font:9px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.landing-kicker{padding-bottom:17px;border-bottom:1px solid var(--line)}
+.landing-kicker span{color:var(--teal);padding:0 8px}
+.landing-hero{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;padding:clamp(45px,8vw,105px) 0 58px}
+.landing-hero .eyebrow{font:9px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.18em}
+.landing-hero h1{font:500 clamp(58px,9vw,112px)/.88 'Space Grotesk',sans-serif;letter-spacing:-.085em;margin:19px 0 20px;max-width:800px}
+.landing-hero h1 em{font-style:normal;color:var(--teal)}
+.landing-hero p{font-size:14px;color:var(--muted);max-width:440px;margin:0}
+.landing-side-note{display:flex;flex-direction:column;gap:17px;align-items:flex-end;text-align:right;font:12px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--teal);padding-bottom:5px}
+.landing-index{color:var(--muted)}
+.landing-section-label{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:17px 0 13px}
+.landing-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.landing-card{position:relative;min-height:175px;text-align:left;padding:22px 25px;background:var(--paper);color:var(--ink);border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;transition:background .18s}
+.landing-card.available{cursor:pointer;background:linear-gradient(120deg,var(--paper),var(--teal2))}
+.landing-card.available:hover{background:var(--teal2)}
+.landing-card.unavailable{opacity:.55;cursor:not-allowed}
+.landing-number{font:9px 'DM Mono',monospace;letter-spacing:.13em;color:var(--teal);text-transform:uppercase;margin-bottom:24px}
+.landing-number i{font-style:normal;margin-left:9px;padding:4px 6px;background:var(--teal);color:var(--canvas);font-size:8px}
+.landing-card-title{font:500 26px 'Space Grotesk',sans-serif;letter-spacing:-.055em;margin-bottom:5px}
+.landing-card-sub{font-size:11px;color:var(--muted)}
+.landing-card-status{font:9px 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--teal);margin-top:19px}
+.landing-arrow{position:absolute;right:24px;bottom:22px;font-size:22px;color:var(--teal)}
+.landing-bottom{display:flex;justify-content:space-between;gap:14px;padding-top:22px}
+#dashboardView{padding-top:18px}
+.back-home{border:0;background:transparent;color:var(--teal);font:9px 'DM Mono',monospace;letter-spacing:.1em;text-transform:uppercase;padding:0 0 12px;cursor:pointer}
+.back-home:hover{text-decoration:underline}
+#dashboardView .welcome{margin-top:5px}
+#dashboardView .welcome-copy{flex:1}
+#dashboardView .welcome h1{font:500 clamp(34px,4vw,56px)/1 'Space Grotesk',sans-serif;letter-spacing:-.06em}
+#dashboardView .maincard{min-height:480px}
+#dashboardView .home-panel{max-width:760px}
+#dashboardView .home-panel h2{font:500 34px 'Space Grotesk',sans-serif;letter-spacing:-.05em}
+#dashboardView .exam-icon{width:auto!important;height:auto!important;background:transparent!important;font:9px 'DM Mono',monospace!important;letter-spacing:.13em!important;margin:0 0 18px!important;color:var(--teal)!important}
+#dashboardView .exam-icon span{display:inline!important;font:inherit!important;margin-left:8px}
+.exam-card .exam-icon:before,.exam-card .exam-icon:after{display:none!important;content:none!important}
+@media(max-width:700px){.landing{padding-top:25px}.landing-hero{padding:50px 0 38px}.landing-hero h1{font-size:clamp(54px,15vw,78px)}.landing-side-note{display:none}.landing-grid{grid-template-columns:1fr}.landing-card{min-height:145px}.landing-bottom{flex-direction:column}.palette-label{display:none}}
+
 </style></head><body>
-<header class="topbar"><div class="brand"><div class="mark">oq.</div><div><div class="logo">open<span>Q</span>bank</div><div class="brand-sub">Step 2 CK · Independent Qbank</div></div></div><div class="top-right">Original clinical questions&nbsp; · &nbsp;Free to use <button class="lab-open" id="labOpen" type="button">⌁ lab values</button><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle colour theme">Light mode</button></div></header>
-<main class="wrap"><section class="welcome"><div><div class="eyebrow">Your clinical practice space</div><h1>Step 2 CK question bank</h1><p>Build clinical reasoning, one question at a time.</p></div><div class="stats"><div class="stat"><span>Answered</span><b id="answered">0</b></div><div class="stat"><span>Accuracy</span><b id="accuracy">—</b></div><div class="stat"><span>Bookmarked</span><b id="bookmarks">0</b></div></div></section>
+<header class="topbar"><div class="brand"><div class="mark">oq.</div><div><div class="logo">open<span>Q</span>bank</div><div class="brand-sub">Step 2 CK · Independent Qbank</div></div></div><div class="top-right">Original clinical questions&nbsp; · &nbsp;Free to use <button class="lab-open" id="labOpen" type="button">⌁ lab values</button><label class="palette-label" for="paletteSelect">theme</label><select class="palette-select" id="paletteSelect" aria-label="Choose colour theme"><option value="forest">forest</option><option value="cream">cream</option><option value="plum">plum</option></select></div></header>
+<main class="wrap"><section class="landing" id="landingView">
+ <div class="landing-kicker">independent clinical question bank <span>·</span> free to use</div>
+ <div class="landing-hero"><div><div class="eyebrow">study smarter. think clinically.</div><h1>your next step<br><em>starts here.</em></h1><p>Original clinical questions designed to build judgement, not just memorisation.</p></div><div class="landing-side-note"><span class="landing-index">01 / 04</span><span>choose your<br>exam pathway</span></div></div>
+ <div class="landing-section-label"><span>select a question bank</span><span>01 — 04</span></div>
+ <div class="landing-grid">
+  <button class="landing-card unavailable" type="button" disabled><span class="landing-number">01</span><span class="landing-card-title">USMLE Step 1</span><span class="landing-card-sub">Foundations of medicine</span><span class="landing-card-status">coming soon</span><span class="landing-arrow">↗</span></button>
+  <button class="landing-card available" id="enterStep2" type="button"><span class="landing-number">02 <i>available now</i></span><span class="landing-card-title">USMLE Step 2 CK</span><span class="landing-card-sub">Clinical knowledge & decision-making</span><span class="landing-card-status">enter question bank</span><span class="landing-arrow">↗</span></button>
+  <button class="landing-card unavailable" type="button" disabled><span class="landing-number">03</span><span class="landing-card-title">UKMLA</span><span class="landing-card-sub">Applied clinical practice</span><span class="landing-card-status">coming soon</span><span class="landing-arrow">↗</span></button>
+  <button class="landing-card unavailable" type="button" disabled><span class="landing-number">04</span><span class="landing-card-title">MSRA</span><span class="landing-card-sub">Clinical problem-solving & professional judgement</span><span class="landing-card-status">coming soon</span><span class="landing-arrow">↗</span></button>
+ </div>
+ <div class="landing-bottom"><span>openQbank © 2026</span><span>built for clinical reasoning</span><span>not affiliated with NBME / USMLE / UWorld</span></div>
+</section>
+<div id="dashboardView" class="hidden"><section class="welcome"><button id="backHome" class="back-home" type="button">← all question banks</button><div class="welcome-copy"><div><div class="eyebrow">Your clinical practice space</div><h1>Step 2 CK question bank</h1><p>Build clinical reasoning, one question at a time.</p></div><div class="stats"><div class="stat"><span>Answered</span><b id="answered">0</b></div><div class="stat"><span>Accuracy</span><b id="accuracy">—</b></div><div class="stat"><span>Bookmarked</span><b id="bookmarks">0</b></div></div></section>
 <div class="workspace"><aside class="sidebar"><h2 class="side-title">Build a session</h2><p class="side-copy">Choose how you want to practise.</p><div class="field"><label for="mode">QUESTION MODE</label><select id="mode"><option value="tutor">Tutor · Feedback after each answer</option><option value="timed">Exam · Review at the end</option></select></div><div class="field"><label for="system">SPECIALTY</label><select id="system"><option value="All">All specialties</option></select></div><div class="field"><label for="difficulty">DIFFICULTY</label><select id="difficulty"><option value="All">All levels</option><option>Easy</option><option>Medium</option><option>Hard</option></select></div><div class="field"><label for="count">QUESTIONS PER BLOCK</label><select id="count"><option>10</option><option>20</option><option>40</option></select></div><button class="btn primary" id="start">Start a question block&nbsp; →</button><button class="btn ghost" id="wrongOnly">Review incorrect</button><button class="btn ghost" id="bookOnly">Review bookmarks</button><div class="side-note"><b>Early access library</b><br>20 original pilot questions are currently loaded. New quality-checked batches will be added as the bank grows.</div></aside>
-<section class="maincard" id="stage"><div id="home" class="home-panel"><div class="eyebrow">One platform · four exam pathways</div><h2 style="margin-top:7px">Choose your question bank</h2><p>Pick the exam you are preparing for. More banks are on the way.</p><div class="exam-grid"><button class="exam-card" type="button" disabled><span class="exam-icon">01 <span>FOUNDATIONS</span></span><b>USMLE Step 1</b><small>Foundations of medicine</small><span class="exam-status">Coming soon</span></button><button class="exam-card active" type="button" aria-current="true"><span class="exam-icon">02 <span>CLINICAL</span></span><b>USMLE Step 2 CK</b><small>Clinical knowledge & decision-making</small><span class="exam-status">Available now</span></button><button class="exam-card" type="button" disabled><span class="exam-icon">03 <span>UK PRACTICE</span></span><b>UKMLA</b><small>Applied clinical practice</small><span class="exam-status">Coming soon</span></button><button class="exam-card" type="button" disabled><span class="exam-icon">04 <span>SELECTION</span></span><b>MSRA</b><small>Clinical problem-solving & professional judgement</small><span class="exam-status">Coming soon</span></button></div><span class="chip">USMLE STEP 2 CK</span><span class="chip">SINGLE BEST ANSWER</span><h2>Ready to sharpen your clinical reasoning?</h2><p>Start a mixed block or focus on a specific specialty. Your answers and bookmarks are saved in this browser.</p><div class="feature-row"><div class="feature"><b id="total">30</b><span>Questions loaded</span></div><div class="feature"><b>5 choices</b><span>Single best answer</span></div><div class="feature"><b>Review</b><span>Explanations & takeaways</span></div></div><div class="disclaimer">Independent educational project. Not affiliated with UWorld, NBME or USMLE. Questions are original and should be checked against current clinical guidance.</div></div><div id="questionView" class="hidden"></div></section></div><div class="footer">openQbank · Independent educational project · Not affiliated with UWorld, NBME or USMLE.</div></main>
+<section class="maincard" id="stage"><div id="practiceIntro" class="home-panel"><div class="eyebrow">Step 2 CK · clinical practice</div><h2>build a question block</h2><p>Choose your mode and filters, then start practising. Your progress stays saved on this device.</p><div class="feature-row"><div class="feature"><b id="total">30</b><span>questions loaded</span></div><div class="feature"><b>5 choices</b><span>single best answer</span></div><div class="feature"><b>Review</b><span>explanations & takeaways</span></div></div><div class="disclaimer">Independent educational project. Not affiliated with UWorld, NBME or USMLE. Questions are original and should be checked against current clinical guidance.</div></div><div id="questionView" class="hidden"></div></div></section></div><div class="footer">openQbank · Independent educational project · Not affiliated with UWorld, NBME or USMLE.</div></main>
 
 <div class="lab-overlay hidden" id="labOverlay" role="dialog" aria-modal="true" aria-labelledby="labTitle">
  <section class="lab-modal">
@@ -216,7 +290,7 @@ $("labOverlay").addEventListener("click",e=>{if(e.target===$("labOverlay"))$("la
 $("labSearch").addEventListener("input",renderLabs);
 document.addEventListener("keydown",e=>{if(e.key==="Escape")$("labOverlay").classList.add("hidden")});
 
-const themeToggle=$('themeToggle');function applyTheme(theme){document.documentElement.dataset.theme=theme;localStorage.setItem('oq_theme',theme);themeToggle.textContent=theme==='dark'?'Light mode':'Dark mode';document.querySelector('meta[name="theme-color"]').content=theme==='dark'?'#0d0f12':'#eceae3'}applyTheme(localStorage.getItem('oq_theme')||'dark');themeToggle.onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+const paletteSelect=$('paletteSelect');function applyPalette(palette){document.documentElement.dataset.palette=palette;localStorage.setItem('oq_palette',palette);paletteSelect.value=palette;document.querySelector('meta[name="theme-color"]').content=palette==='cream'?'#f2eee4':palette==='plum'?'#1e1720':'#171d18'}applyPalette(localStorage.getItem('oq_palette')||'forest');paletteSelect.onchange=()=>applyPalette(paletteSelect.value);$('enterStep2').onclick=()=>{$('landingView').classList.add('hidden');$('dashboardView').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})};$('backHome').onclick=()=>{$('dashboardView').classList.add('hidden');$('landingView').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})};
 fetch('questions.json').then(r=>{if(!r.ok)throw Error('Could not fetch questions.json');return r.json()}).then(data=>{bank=data;$('total').textContent=bank.length;[...new Set(bank.map(q=>q.system))].sort().forEach(s=>{let o=document.createElement('option');o.value=s;o.textContent=s;$('system').appendChild(o)});updateStats()}).catch(()=>{$('home').innerHTML='<h2>Question data could not load</h2><p class="muted">Check that questions.json is in the same folder as index.html.</p>'});
 function updateStats(){let vals=Object.values(answers);$('answered').textContent=vals.length;$('accuracy').textContent=vals.length?Math.round(vals.filter(x=>x.correct).length/vals.length*100)+'%':'—';$('bookmarks').textContent=bookmarks.length}
 function begin(list){if(!list.length){alert('No questions match those filters yet.');return}session=list.slice(0,Number($('count').value));idx=0;mode=$('mode').value;blockAnswers=[];showQuestion()}
