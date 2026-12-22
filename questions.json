@@ -103,7 +103,7 @@
       "Restrict intravenous fluids"
     ],
     "answer": 1,
-    "explanation": "This patient has diabetic ketoacidosis with significant hypokalaemia. Insulin drives potassium into cells and can cause life-threatening worsening hypokalaemia. If potassium is below the threshold specified by the local DKA protocol (commonly 3.3\u20133.5 mmol/L), potassium must be replaced before insulin is started. Begin appropriate fluid resuscitation and monitor electrolytes closely.",
+    "explanation": "This patient has diabetic ketoacidosis with significant hypokalaemia. Insulin drives potassium into cells and can cause life-threatening worsening hypokalaemia. If potassium is below the threshold specified by the local DKA protocol (commonly 3.3–3.5 mmol/L), potassium must be replaced before insulin is started. Begin appropriate fluid resuscitation and monitor electrolytes closely.",
     "distractors": [
       "Bicarbonate is not routinely recommended in DKA and is generally reserved for extreme acidaemia under specialist guidance.",
       "Correct. Insulin must be delayed while significant hypokalaemia is corrected because it can further lower serum potassium.",
@@ -154,7 +154,7 @@
     "system": "Paediatrics",
     "topic": "Neonatal infection",
     "difficulty": "Medium",
-    "question": "A 12-day-old infant is brought to the emergency department with poor feeding, lethargy, and a temperature of 38.2\u00b0C. The infant appears unwell. What is the most appropriate approach?",
+    "question": "A 12-day-old infant is brought to the emergency department with poor feeding, lethargy, and a temperature of 38.2°C. The infant appears unwell. What is the most appropriate approach?",
     "options": [
       "Treat as a low-risk viral illness and discharge",
       "Urgent neonatal sepsis assessment, cultures where feasible without delaying treatment, and prompt empiric IV antibiotics",
@@ -598,5 +598,444 @@
       "oncology",
       "electrolytes"
     ]
+  },
+  {
+    "id": "S2-021",
+    "exam": "USMLE Step 2 CK",
+    "system": "Cardiovascular",
+    "discipline": "Cardiology",
+    "topic": "Acute coronary syndrome",
+    "subtopic": "NSTEMI with ongoing ischemia",
+    "difficulty": "Hard",
+    "question": "A 64-year-old man with type 2 diabetes and hypertension presents with 50 minutes of central chest pressure radiating to his left arm. He is diaphoretic. Blood pressure is 148/86 mm Hg and heart rate is 104/min. ECG shows 1-mm horizontal ST-segment depressions in leads V4–V6. High-sensitivity troponin is elevated. He receives aspirin, a P2Y12 inhibitor, anticoagulation, and nitrates. Despite treatment, he has recurrent chest pain and persistent ST depressions. He has no history of stroke or major bleeding. Which is the most appropriate next step?",
+    "options": [
+      "Continue medical therapy and repeat troponin in 6 hours",
+      "Arrange urgent coronary angiography with intent to revascularise",
+      "Administer intravenous fibrinolytic therapy",
+      "Perform an exercise stress test",
+      "Discharge after pain resolves with outpatient cardiology follow-up"
+    ],
+    "answer": 1,
+    "explanation": "This is a non–ST-elevation myocardial infarction (NSTEMI) with ongoing/recurrent ischemia despite initial medical treatment. Persistent ischemic symptoms and dynamic ST-segment changes indicate a high-risk presentation requiring an early invasive strategy; ongoing/refractory ischemia warrants urgent coronary angiography and revascularisation when appropriate. Fibrinolysis is not used for NSTEMI.",
+    "distractors": [
+      "Incorrect. Serial biomarkers help establish the diagnosis when uncertain, but this patient already has myocardial injury and ongoing ischemia. Waiting risks further myocardial damage.",
+      "Correct. Recurrent pain and persistent ischemic ECG changes despite treatment are high-risk features. Proceed to urgent invasive coronary assessment rather than non-invasive risk stratification.",
+      "Incorrect. Fibrinolysis is reserved for selected STEMI presentations when timely primary PCI is unavailable; it is not indicated for NSTEMI.",
+      "Incorrect. Stress testing is inappropriate during active/refractory ischemia and confirmed acute MI.",
+      "Incorrect. This is an unstable acute coronary syndrome, not a low-risk presentation suitable for discharge."
+    ],
+    "takeaway": "In NSTEMI, ongoing/refractory ischemia, haemodynamic instability, or life-threatening arrhythmia calls for urgent invasive assessment. Do not confuse NSTEMI with STEMI: fibrinolysis is not the treatment for NSTEMI.",
+    "mnemonics": [
+      {
+        "name": "ACS initial framework: MONA is not enough",
+        "content": "Think: antiplatelet therapy + anticoagulation + anti-ischaemic treatment + risk-based invasive strategy. Oxygen is for hypoxaemia, not automatically for every patient with chest pain.",
+        "caveat": "The old MONA mnemonic is incomplete and should not be used as a treatment algorithm."
+      }
+    ],
+    "visual": null,
+    "tags": [
+      "NSTEMI",
+      "acute coronary syndrome",
+      "angiography",
+      "refractory ischemia"
+    ],
+    "notebook_note": "High-risk NSTEMI with recurrent or refractory ischemia despite medical therapy requires urgent coronary angiography. Fibrinolysis is not indicated for NSTEMI.",
+    "objective": "Recognise high-risk NSTEMI and select the appropriate timing of invasive management."
+  },
+  {
+    "id": "S2-022",
+    "exam": "USMLE Step 2 CK",
+    "system": "Respiratory",
+    "discipline": "Pulmonology",
+    "topic": "Pulmonary embolism",
+    "subtopic": "Haemodynamically unstable PE",
+    "difficulty": "Hard",
+    "question": "A 56-year-old woman develops sudden dyspnoea and pleuritic chest pain 6 days after total knee replacement. She is anxious and diaphoretic. Blood pressure is 76/48 mm Hg, heart rate is 132/min, and oxygen saturation is 84% on room air. Bedside echocardiography shows a dilated right ventricle with reduced systolic function. There is no evidence of active bleeding or recent intracranial surgery. Which is the most appropriate immediate treatment?",
+    "options": [
+      "CT pulmonary angiography before treatment",
+      "Systemic thrombolysis",
+      "Low-dose aspirin",
+      "An inferior vena cava filter as sole therapy",
+      "Outpatient direct oral anticoagulation"
+    ],
+    "answer": 1,
+    "explanation": "The presentation is high-risk (massive) pulmonary embolism causing obstructive shock: acute hypoxaemia, hypotension, tachycardia, and right-ventricular strain. In a patient with haemodynamic instability and no absolute contraindication, systemic thrombolysis is indicated. If thrombolysis is contraindicated or fails, catheter-directed treatment or surgical embolectomy may be considered.",
+    "distractors": [
+      "Incorrect. CT pulmonary angiography is the usual diagnostic test in stable patients. In a profoundly unstable patient with a compelling presentation and supportive bedside echo, delaying reperfusion for CT may be dangerous.",
+      "Correct. Shock due to suspected acute PE is an indication for urgent reperfusion; systemic thrombolysis is appropriate when bleeding risk does not prohibit it.",
+      "Incorrect. Aspirin does not treat acute venous thromboembolism.",
+      "Incorrect. An IVC filter does not relieve the current pulmonary arterial obstruction and is generally reserved for selected patients who cannot receive anticoagulation.",
+      "Incorrect. Outpatient anticoagulation is inappropriate in a patient in obstructive shock."
+    ],
+    "takeaway": "The key discriminator in PE is haemodynamic status. Shock or persistent hypotension = high-risk PE and urgent reperfusion, not simply routine anticoagulation.",
+    "mnemonics": [
+      {
+        "name": "PE severity: pressure matters",
+        "content": "Stable → anticoagulate; shock/hypotension → consider urgent reperfusion. Remember RV strain supports the diagnosis but haemodynamic instability defines high-risk PE.",
+        "caveat": "Use current local protocols and assess bleeding contraindications before thrombolysis."
+      }
+    ],
+    "visual": {
+      "type": "diagram_suggestion",
+      "description": "A simple original flow diagram: suspected PE → assess haemodynamic stability → stable: diagnostic pathway and anticoagulation; shock: bedside assessment and urgent reperfusion decision."
+    },
+    "tags": [
+      "pulmonary embolism",
+      "obstructive shock",
+      "thrombolysis",
+      "right ventricular strain"
+    ],
+    "notebook_note": "In PE, shock or persistent hypotension indicates high-risk PE. If no major contraindication, urgent systemic thrombolysis is indicated; do not delay life-saving reperfusion for CT in a profoundly unstable patient.",
+    "objective": "Differentiate high-risk pulmonary embolism from haemodynamically stable PE and choose immediate management."
+  },
+  {
+    "id": "S2-023",
+    "exam": "USMLE Step 2 CK",
+    "system": "Gastroenterology",
+    "discipline": "Gastroenterology",
+    "topic": "Acute pancreatitis",
+    "subtopic": "Initial fluid and supportive management",
+    "difficulty": "Medium",
+    "question": "A 42-year-old woman presents with severe epigastric pain radiating to the back and repeated vomiting. Serum lipase is 1,240 U/L (upper limit of normal 60 U/L). Ultrasound shows gallstones but no common bile duct dilatation. She is haemodynamically stable, has no fever or jaundice, and has a normal oxygen saturation. Which of the following is the most appropriate initial management?",
+    "options": [
+      "Routine prophylactic broad-spectrum antibiotics",
+      "Early intravenous crystalloid resuscitation, analgesia, and oral feeding as tolerated",
+      "Urgent ERCP in every patient with gallstone pancreatitis",
+      "Keep nil by mouth until lipase normalises",
+      "Immediate prophylactic cholecystectomy during the first few hours"
+    ],
+    "answer": 1,
+    "explanation": "She has acute pancreatitis, established by characteristic pain and lipase greater than three times the upper limit of normal. Initial treatment is supportive: appropriately titrated IV crystalloid (often lactated Ringer solution), analgesia, antiemetics, and early oral/enteral nutrition as tolerated. Routine prophylactic antibiotics are not recommended in uncomplicated pancreatitis. ERCP is reserved for cholangitis or persistent biliary obstruction.",
+    "distractors": [
+      "Incorrect. Antibiotics are not routinely indicated for sterile pancreatic inflammation or prophylaxis against necrosis infection.",
+      "Correct. Early, reassessed fluid resuscitation and symptom control are the foundation of initial treatment; resume oral intake as tolerated rather than waiting for enzyme normalisation.",
+      "Incorrect. ERCP is indicated when there is cholangitis or ongoing biliary obstruction, not automatically for every gallstone-associated episode.",
+      "Incorrect. Prolonged fasting is not beneficial. Early oral feeding is encouraged when tolerated.",
+      "Incorrect. Cholecystectomy is important to prevent recurrence in mild gallstone pancreatitis, generally during the same admission, but not as the immediate first-hours intervention."
+    ],
+    "takeaway": "Diagnose acute pancreatitis with 2 of 3: characteristic pain, lipase/amylase ≥3× ULN, or characteristic imaging. Treat supportively; ERCP is for cholangitis/persistent obstruction, and cholecystectomy prevents recurrence.",
+    "mnemonics": [
+      {
+        "name": "2 out of 3 for pancreatitis",
+        "content": "Pain + enzymes ≥3× ULN + imaging: any 2 of these 3 establish the diagnosis.",
+        "caveat": "Imaging is not required when the clinical picture and enzyme elevation already meet two criteria."
+      }
+    ],
+    "visual": null,
+    "tags": [
+      "acute pancreatitis",
+      "gallstones",
+      "ERCP",
+      "early feeding"
+    ],
+    "notebook_note": "Acute pancreatitis diagnosis requires 2/3: typical pain, lipase/amylase ≥3× ULN, characteristic imaging. Supportive care includes fluids, analgesia and early feeding; ERCP only for cholangitis or persistent obstruction.",
+    "objective": "Apply diagnostic criteria and distinguish routine supportive care from indications for urgent biliary intervention."
+  },
+  {
+    "id": "S2-024",
+    "exam": "USMLE Step 2 CK",
+    "system": "Renal",
+    "discipline": "Nephrology",
+    "topic": "Acute kidney injury",
+    "subtopic": "Prerenal azotaemia",
+    "difficulty": "Medium",
+    "question": "A 73-year-old man is admitted with 4 days of diarrhoea and poor oral intake. He takes lisinopril and hydrochlorothiazide. His blood pressure is 92/58 mm Hg, mucous membranes are dry, and jugular venous pressure is low. Creatinine is 2.4 mg/dL; his baseline is 0.9 mg/dL. Urinalysis is bland, urine sodium is 8 mmol/L, and fractional excretion of sodium is 0.4%. Which mechanism best explains his kidney injury?",
+    "options": [
+      "Tubular epithelial necrosis causing impaired sodium reabsorption",
+      "Reduced renal perfusion causing increased proximal sodium and water reabsorption",
+      "Immune-complex deposition in glomeruli",
+      "Obstruction of both ureters",
+      "Interstitial inflammation due to a drug hypersensitivity reaction"
+    ],
+    "answer": 1,
+    "explanation": "This is prerenal acute kidney injury due to volume depletion. Reduced effective circulating volume activates sympathetic tone, the renin–angiotensin–aldosterone system, and antidiuretic hormone, increasing renal sodium and water conservation. Low urine sodium and low FeNa support prerenal physiology, although FeNa is less reliable in patients taking diuretics or with some other conditions. The bland sediment also supports a haemodynamic rather than intrinsic renal process.",
+    "distractors": [
+      "Incorrect. Acute tubular injury/necrosis often produces muddy brown granular casts and impaired sodium reabsorption, with a higher urine sodium/FeNa (though exceptions occur).",
+      "Correct. Volume depletion lowers renal perfusion; intact tubules avidly reabsorb sodium and water, producing low urine sodium and concentrated urine.",
+      "Incorrect. Glomerulonephritis typically causes haematuria, proteinuria and often red-cell casts, not a bland sediment with clear volume depletion.",
+      "Incorrect. Postrenal AKI requires urinary tract obstruction; there are no supporting obstructive symptoms or findings.",
+      "Incorrect. Acute interstitial nephritis is often associated with a medication exposure, pyuria, white-cell casts and sometimes rash/fever/eosinophilia."
+    ],
+    "takeaway": "Prerenal AKI reflects reduced perfusion with intact tubular function. Correct the volume deficit and reassess renal function; review medications that worsen renal autoregulation or volume depletion.",
+    "mnemonics": [
+      {
+        "name": "Prerenal = conserve",
+        "content": "The kidney is under-perfused but tubules still work → conserve sodium and water → low urine sodium and often low FeNa.",
+        "caveat": "FeNa can be misleading with diuretics, chronic kidney disease, sepsis and some intrinsic renal conditions; interpret in context."
+      }
+    ],
+    "visual": null,
+    "tags": [
+      "acute kidney injury",
+      "prerenal",
+      "FeNa",
+      "volume depletion"
+    ],
+    "notebook_note": "Prerenal AKI: reduced renal perfusion with intact tubules → avid sodium/water reabsorption, often low urine sodium and FeNa. FeNa is imperfect, especially with diuretics.",
+    "objective": "Use clinical volume status and urine indices to identify prerenal acute kidney injury."
+  },
+  {
+    "id": "S2-025",
+    "exam": "USMLE Step 2 CK",
+    "system": "Neurology",
+    "discipline": "Neurology",
+    "topic": "Acute ischaemic stroke",
+    "subtopic": "Thrombolysis eligibility",
+    "difficulty": "Hard",
+    "question": "A 68-year-old woman with hypertension develops sudden right facial droop, right arm weakness, and expressive aphasia while eating breakfast. She arrives at the emergency department 75 minutes after symptom onset. Blood glucose is 112 mg/dL, blood pressure is 174/96 mm Hg, and noncontrast head CT shows no haemorrhage. She takes no anticoagulants and has no recent surgery or bleeding. Which is the most appropriate next step?",
+    "options": [
+      "Give aspirin and observe for 24 hours before considering reperfusion",
+      "Administer intravenous thrombolytic therapy if no other contraindication is identified",
+      "Lower systolic blood pressure to below 120 mm Hg before treatment",
+      "Obtain MRI before any reperfusion decision",
+      "Start therapeutic-dose heparin to prevent clot extension"
+    ],
+    "answer": 1,
+    "explanation": "She has an acute disabling focal neurological deficit consistent with ischaemic stroke, within the standard 4.5-hour IV thrombolysis window. Noncontrast CT excludes intracranial haemorrhage. Her blood pressure is below the usual pre-thrombolysis threshold of 185/110 mm Hg. After confirming eligibility and checking all contraindications, administer IV thrombolysis according to the current local protocol. Do not delay treatment for MRI when CT has excluded haemorrhage and the clinical diagnosis is clear.",
+    "distractors": [
+      "Incorrect. Aspirin is used when thrombolysis is not given or after the appropriate post-thrombolysis interval. It should not replace timely reperfusion in an eligible patient with a disabling deficit.",
+      "Correct. She is within the treatment window, has no haemorrhage on CT, and her blood pressure is below the pre-treatment threshold.",
+      "Incorrect. The relevant threshold before IV thrombolysis is generally <185/110 mm Hg, not <120 systolic. Excessive lowering may impair cerebral perfusion.",
+      "Incorrect. MRI is not routinely required and can delay time-critical treatment.",
+      "Incorrect. Therapeutic heparin is not recommended as routine acute treatment for ischaemic stroke and increases bleeding risk."
+    ],
+    "takeaway": "Time is brain. In a potentially eligible patient with a disabling deficit, rapidly exclude haemorrhage with noncontrast CT, check glucose and contraindications, and avoid unnecessary delays.",
+    "mnemonics": [
+      {
+        "name": "Stroke thrombolysis checklist: TIME",
+        "content": "T – Time last known well; I – Imaging excludes haemorrhage; M – Mimics/contraindications and medication review; E – Ensure BP is within treatment threshold.",
+        "caveat": "This is a study checklist, not a substitute for the full current thrombolysis eligibility criteria."
+      }
+    ],
+    "visual": {
+      "type": "diagram_suggestion",
+      "description": "A concise original acute stroke pathway: last-known-well time → glucose and focused examination → noncontrast CT → eligibility/BP/contraindication check → reperfusion decision."
+    },
+    "tags": [
+      "ischaemic stroke",
+      "thrombolysis",
+      "time window",
+      "blood pressure"
+    ],
+    "notebook_note": "For eligible disabling acute ischaemic stroke within 4.5 hours: noncontrast CT to exclude haemorrhage, check glucose/contraindications and BP (usually <185/110 before IV thrombolysis), then treat without unnecessary MRI delay.",
+    "objective": "Recognise an eligible early-window acute ischaemic stroke and avoid delays to IV thrombolysis."
+  },
+  {
+    "id": "S2-026",
+    "exam": "USMLE Step 2 CK",
+    "system": "Infectious Disease",
+    "discipline": "Infectious Diseases",
+    "topic": "Bacterial meningitis",
+    "subtopic": "Empiric antibiotics in older adults",
+    "difficulty": "Hard",
+    "question": "A 71-year-old man is brought to the emergency department with fever, confusion, headache, and neck stiffness. He is haemodynamically stable. Blood cultures are obtained. Lumbar puncture is planned, but CT is required first because he has a new focal neurological deficit. Which empiric antimicrobial regimen should be started immediately?",
+    "options": [
+      "Ceftriaxone alone",
+      "Vancomycin plus ceftriaxone plus ampicillin",
+      "Acyclovir alone",
+      "Ampicillin alone",
+      "Oral amoxicillin and discharge after lumbar puncture"
+    ],
+    "answer": 1,
+    "explanation": "This is suspected acute bacterial meningitis in an older adult. Empiric therapy must not be delayed for imaging or lumbar puncture. In adults older than 50 years, add ampicillin to vancomycin plus a third-generation cephalosporin to cover Listeria monocytogenes, which is more common in older and immunocompromised patients. Give adjunctive dexamethasone before or with the first antibiotic dose when pneumococcal meningitis is suspected, following local guidance.",
+    "distractors": [
+      "Incorrect. Ceftriaxone covers many common organisms but does not reliably cover Listeria.",
+      "Correct. Vancomycin plus ceftriaxone covers resistant pneumococcus and common meningococcal pathogens; ampicillin adds Listeria coverage in older adults.",
+      "Incorrect. Acyclovir is used when HSV encephalitis is suspected, but it does not provide adequate empiric bacterial meningitis coverage.",
+      "Incorrect. Ampicillin alone is inadequate because it does not cover the full range of likely bacterial pathogens, including resistant pneumococcus.",
+      "Incorrect. Suspected bacterial meningitis is a medical emergency requiring hospital treatment with immediate IV antimicrobials."
+    ],
+    "takeaway": "Do not delay antibiotics for CT or LP when bacterial meningitis is suspected. Add ampicillin for Listeria coverage in older adults and other at-risk groups.",
+    "mnemonics": [
+      {
+        "name": "Meningitis empiric coverage: remember Listeria",
+        "content": "Older adult or immunocompromised patient? Add ampicillin to the usual adult empiric regimen to cover Listeria.",
+        "caveat": "Age cut-offs and regimens vary by guideline and local resistance patterns; follow local protocols."
+      }
+    ],
+    "visual": null,
+    "tags": [
+      "bacterial meningitis",
+      "Listeria",
+      "ampicillin",
+      "empiric antibiotics"
+    ],
+    "notebook_note": "Suspected bacterial meningitis: do not delay IV antibiotics for CT/LP. In older adults or other Listeria-risk groups, add ampicillin to vancomycin plus a third-generation cephalosporin.",
+    "objective": "Choose empiric meningitis treatment based on age-related pathogen risk and recognise when antibiotics must precede lumbar puncture."
+  },
+  {
+    "id": "S2-027",
+    "exam": "USMLE Step 2 CK",
+    "system": "Endocrinology",
+    "discipline": "Endocrinology",
+    "topic": "Adrenal insufficiency",
+    "subtopic": "Adrenal crisis",
+    "difficulty": "Medium",
+    "question": "A 39-year-old woman with autoimmune thyroid disease presents with vomiting, abdominal pain, profound weakness, and dizziness. Blood pressure is 82/50 mm Hg. Examination shows diffuse hyperpigmentation. Laboratory studies show sodium 126 mmol/L, potassium 6.0 mmol/L, glucose 58 mg/dL, and a low morning cortisol. Blood is drawn for ACTH and other confirmatory tests. Which is the most appropriate immediate management?",
+    "options": [
+      "Wait for the ACTH stimulation test before treatment",
+      "Administer intravenous hydrocortisone and isotonic saline with dextrose as needed",
+      "Start levothyroxine at a high dose",
+      "Give insulin and glucose only",
+      "Restrict fluids and administer a loop diuretic"
+    ],
+    "answer": 1,
+    "explanation": "This is adrenal crisis due to likely primary adrenal insufficiency (Addison disease): hypotension, gastrointestinal symptoms, hyperpigmentation, hyponatraemia, hyperkalaemia and hypoglycaemia. Treat immediately with IV hydrocortisone and rapid isotonic fluid resuscitation; add dextrose for hypoglycaemia. Draw cortisol/ACTH first if this can be done without delaying treatment. Confirmatory testing can follow once the patient is stable.",
+    "distractors": [
+      "Incorrect. Testing is useful, but treatment must not be delayed in a patient with suspected adrenal crisis and shock.",
+      "Correct. Stress-dose IV glucocorticoid and isotonic fluids are lifesaving; correct hypoglycaemia and monitor electrolytes.",
+      "Incorrect. Thyroid replacement does not treat adrenal crisis and can precipitate deterioration if adrenal insufficiency is untreated.",
+      "Incorrect. Insulin/glucose may temporarily shift potassium intracellularly but does not treat the underlying cortisol and aldosterone deficiency or shock.",
+      "Incorrect. Fluid restriction and diuresis would worsen hypotension and volume depletion."
+    ],
+    "takeaway": "Adrenal crisis is a clinical emergency: give IV hydrocortisone and isotonic fluids immediately. Do not wait for confirmatory testing.",
+    "mnemonics": [
+      {
+        "name": "Primary adrenal insufficiency: low, high, high",
+        "content": "Low cortisol, low aldosterone effect (so low sodium), high potassium; ACTH is high and pigmentation may occur.",
+        "caveat": "Secondary adrenal insufficiency usually preserves aldosterone, so hyperkalaemia and marked salt wasting are less typical."
+      }
+    ],
+    "visual": null,
+    "tags": [
+      "Addison disease",
+      "adrenal crisis",
+      "hyponatraemia",
+      "hyperkalaemia"
+    ],
+    "notebook_note": "Adrenal crisis: hypotension, GI symptoms, hyponatraemia, hyperkalaemia and possible hypoglycaemia. Give IV hydrocortisone + isotonic saline (dextrose if needed); do not wait for stimulation testing.",
+    "objective": "Recognise primary adrenal insufficiency and initiate treatment for adrenal crisis before confirmatory testing."
+  },
+  {
+    "id": "S2-028",
+    "exam": "USMLE Step 2 CK",
+    "system": "Obstetrics & Gynaecology",
+    "discipline": "Obstetrics",
+    "topic": "Postpartum haemorrhage",
+    "subtopic": "Uterine atony",
+    "difficulty": "Medium",
+    "question": "A 29-year-old woman develops heavy vaginal bleeding shortly after an uncomplicated vaginal delivery. The placenta appears complete. Her uterus is enlarged, soft, and boggy on abdominal examination. Her heart rate is 118/min and blood pressure is 98/62 mm Hg. Two large-bore IV lines are placed and blood is sent for crossmatch. Which intervention should be performed immediately while resuscitation continues?",
+    "options": [
+      "Uterine massage and administration of a uterotonic agent",
+      "Immediate hysterectomy without attempting medical treatment",
+      "Administer magnesium sulfate",
+      "Perform endometrial biopsy",
+      "Wait for pelvic ultrasound before intervening"
+    ],
+    "answer": 0,
+    "explanation": "This is primary postpartum haemorrhage due to uterine atony, the most common cause of PPH. Initial management is simultaneous resuscitation and control of bleeding: call for help, uterine massage, uterotonic medication (commonly oxytocin first-line), establish IV access, send blood tests/crossmatch, and use tranexamic acid promptly according to protocol. Escalate to additional uterotonics, balloon tamponade, interventional radiology or surgery if bleeding persists.",
+    "distractors": [
+      "Correct. A boggy uterus indicates atony. Immediate uterine massage and oxytocin are first-line measures while resuscitation and escalation proceed.",
+      "Incorrect. Hysterectomy may be lifesaving for refractory haemorrhage but is not the first intervention when uterine atony can initially be treated.",
+      "Incorrect. Magnesium sulfate is used for seizure prophylaxis/treatment in pre-eclampsia/eclampsia and can relax uterine smooth muscle, potentially worsening atony.",
+      "Incorrect. Endometrial biopsy has no role in acute postpartum haemorrhage.",
+      "Incorrect. PPH is a clinical emergency; do not delay treatment for imaging."
+    ],
+    "takeaway": "A soft, boggy uterus after delivery points to uterine atony. Treat immediately while resuscitating; investigate the other causes of PPH if the uterus is firm or bleeding persists.",
+    "mnemonics": [
+      {
+        "name": "The 4 Ts of postpartum haemorrhage",
+        "content": "Tone (atony), Trauma (lacerations/rupture), Tissue (retained placenta), Thrombin (coagulopathy).",
+        "caveat": "More than one cause can coexist; assess and treat in parallel rather than sequentially."
+      }
+    ],
+    "visual": {
+      "type": "diagram_suggestion",
+      "description": "An original 4 Ts PPH bedside framework with the key clue and first response for Tone, Trauma, Tissue and Thrombin."
+    },
+    "tags": [
+      "postpartum haemorrhage",
+      "uterine atony",
+      "oxytocin",
+      "4 Ts"
+    ],
+    "notebook_note": "PPH causes = 4 Ts: Tone, Trauma, Tissue, Thrombin. Boggy enlarged uterus suggests atony → uterine massage + oxytocin while resuscitating and escalating.",
+    "objective": "Identify uterine atony as the cause of primary postpartum haemorrhage and initiate immediate first-line management."
+  },
+  {
+    "id": "S2-029",
+    "exam": "USMLE Step 2 CK",
+    "system": "Psychiatry",
+    "discipline": "Psychiatry",
+    "topic": "Major depressive disorder",
+    "subtopic": "Depression with psychotic features",
+    "difficulty": "Hard",
+    "question": "A 46-year-old man is brought by his partner because he has stopped working, lost 8 kg, and spends most of the day in bed. For 7 weeks he has had pervasive low mood, anhedonia, early-morning awakening, poor concentration, and excessive guilt. He is convinced that he has ruined his family financially despite evidence to the contrary and hears a voice saying that he deserves punishment. He has no history of mania or substance use. He is eating and drinking very little. Which is the most appropriate treatment?",
+    "options": [
+      "Psychotherapy alone as an outpatient",
+      "An SSRI alone",
+      "Combined antidepressant and antipsychotic treatment or electroconvulsive therapy, with urgent specialist assessment",
+      "A mood stabiliser alone",
+      "Reassurance and review in 6 months"
+    ],
+    "answer": 2,
+    "explanation": "He has a severe major depressive episode with psychotic features: a full depressive syndrome plus mood-congruent delusions and auditory hallucinations. Psychotic depression requires urgent specialist psychiatric care. Evidence-based acute treatment includes an antidepressant combined with an antipsychotic; ECT is an important option when a rapid response is needed, the illness is life-threatening, or oral intake is severely impaired. Assess suicide risk, capacity, hydration and nutritional status, and consider inpatient treatment.",
+    "distractors": [
+      "Incorrect. Psychotherapy alone is inadequate for severe psychotic depression with impaired intake and psychotic symptoms.",
+      "Incorrect. Antidepressant monotherapy does not adequately address psychotic features in this presentation.",
+      "Correct. Combination pharmacotherapy or ECT is appropriate for severe psychotic depression; urgent specialist assessment and likely inpatient care are needed.",
+      "Incorrect. There is no history of mania to suggest bipolar disorder, and mood stabiliser monotherapy is not the appropriate acute treatment.",
+      "Incorrect. Delayed review is unsafe given psychosis, severe functional impairment and poor oral intake."
+    ],
+    "takeaway": "Psychotic features make a depressive episode severe and change management. Consider antidepressant + antipsychotic or ECT, and urgently assess safety and physical compromise.",
+    "mnemonics": [
+      {
+        "name": "Depression: screen for SIGECAPS",
+        "content": "Sleep, Interest, Guilt, Energy, Concentration, Appetite, Psychomotor change, Suicidality. Use the mnemonic to organise symptoms, then assess duration, impairment and differential diagnoses.",
+        "caveat": "SIGECAPS is a symptom checklist, not a diagnostic substitute; psychotic symptoms and safety determine urgency."
+      }
+    ],
+    "visual": null,
+    "tags": [
+      "major depressive disorder",
+      "psychotic features",
+      "ECT",
+      "antidepressant antipsychotic"
+    ],
+    "notebook_note": "Psychotic depression = major depressive episode plus delusions/hallucinations. Treat urgently with antidepressant + antipsychotic or ECT; assess safety, intake and need for admission.",
+    "objective": "Recognise psychotic depression and select appropriate urgent treatment rather than routine antidepressant monotherapy."
+  },
+  {
+    "id": "S2-030",
+    "exam": "USMLE Step 2 CK",
+    "system": "Haematology & Oncology",
+    "discipline": "Haematology",
+    "topic": "Microcytic anaemia",
+    "subtopic": "Iron deficiency versus thalassaemia trait",
+    "difficulty": "Medium",
+    "question": "A 24-year-old woman is referred after a routine blood test shows haemoglobin 10.8 g/dL and mean corpuscular volume 64 fL. She feels well and reports heavy menstrual bleeding. Ferritin is 5 ng/mL, serum iron is low, and total iron-binding capacity is elevated. The red-cell count is 4.2 million/µL and the blood film shows hypochromic microcytes with anisopoikilocytosis. Which is the most likely diagnosis?",
+    "options": [
+      "Beta-thalassaemia trait",
+      "Iron deficiency anaemia",
+      "Anaemia of chronic inflammation",
+      "Sideroblastic anaemia",
+      "Lead toxicity"
+    ],
+    "answer": 1,
+    "explanation": "Low ferritin is highly supportive of depleted iron stores. The combination of low serum iron, elevated TIBC and microcytosis is characteristic of iron deficiency anaemia. Heavy menstrual bleeding is a plausible source of chronic iron loss. Management includes oral iron replacement when appropriate and evaluation/treatment of the cause of bleeding; in adults, investigate other potential sources of blood loss when clinically indicated.",
+    "distractors": [
+      "Incorrect. Thalassaemia trait often causes marked microcytosis with a relatively preserved or elevated red-cell count; ferritin is usually normal unless iron deficiency coexists.",
+      "Correct. Low ferritin, low serum iron and high TIBC strongly indicate iron deficiency.",
+      "Incorrect. Anaemia of chronic inflammation usually has low serum iron with low or normal TIBC and normal/high ferritin.",
+      "Incorrect. Sideroblastic anaemia is associated with impaired haem synthesis and typically increased iron stores/ferritin; the clinical context does not support it.",
+      "Incorrect. Lead toxicity can cause microcytosis and basophilic stippling, but does not explain the low ferritin and iron profile."
+    ],
+    "takeaway": "Ferritin is the most useful initial marker of iron stores. Iron deficiency typically produces low ferritin, low iron and increased TIBC; thalassaemia trait often has a relatively high RBC count despite a very low MCV.",
+    "mnemonics": [
+      {
+        "name": "Iron deficiency profile: low, low, high",
+        "content": "Ferritin LOW, serum iron LOW, TIBC HIGH. In anaemia of chronic inflammation, ferritin is often normal/high and TIBC low.",
+        "caveat": "Ferritin is an acute-phase reactant; inflammation can mask iron deficiency, so interpret alongside the clinical picture and other iron indices."
+      }
+    ],
+    "visual": null,
+    "tags": [
+      "iron deficiency",
+      "microcytic anaemia",
+      "ferritin",
+      "TIBC"
+    ],
+    "notebook_note": "Iron deficiency: low ferritin, low serum iron, high TIBC. Thalassaemia trait often has a disproportionately low MCV with a normal/high RBC count; ferritin is usually normal unless coexistent deficiency.",
+    "objective": "Interpret iron studies and distinguish iron deficiency from common causes of microcytosis."
   }
 ]
