@@ -23,14 +23,7 @@ if(saved){reveal(saved.choice,false)}
 function choose(i){if(locked)return;let q=session[idx];let correct=i===q.answer;answers[q.id]={choice:i,correct};localStorage.setItem('oq_answers',JSON.stringify(answers));if(!correct&&!incorrect.includes(q.id)){incorrect.push(q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}if(correct&&incorrect.includes(q.id)){incorrect=incorrect.filter(x=>x!==q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}blockAnswers.push({id:q.id,correct});updateStats();reveal(i,true)}
 function reveal(i,show){locked=true;let q=session[idx],correct=i===q.answer;document.querySelectorAll('.option').forEach((b,n)=>{b.disabled=true;if(n===q.answer)b.classList.add('correct');if(n===i&&!correct)b.classList.add('wrong');if(n===i)b.classList.add('selected')});
 if(mode==='timed'&&show){$('feedback').innerHTML='<p class="muted">Answer recorded. Explanation will be available in block review.</p>'}else{$('feedback').innerHTML=`<div class="explain"><div class="explainhead">${correct?'✓ Correct':'✕ Incorrect'} — ${'ABCDE'[q.answer]}. ${q.options[q.answer]}</div><div class="explainbody"><h4>Why this is correct</h4><p>${q.explanation}</p><h4>Why the other options are incorrect</h4>${q.distractors.map((d,n)=>n===q.answer?'':`<div class="distractor"><b>${'ABCDE'[n]}. ${q.options[n]}</b><br>${d}</div>`).join('')}<h4>High-yield takeaway</h4><p>${q.takeaway}</p><p class="small"><b>Learning objective:</b> ${q.objective}</p></div></div>`}
-$('next').disabled=false;
-}
-function toggleBookmark(id){if(bookmarks.includes(id))bookmarks=bookmarks.filter(x=>x!==id);else bookmarks.push(id);localStorage.setItem('oq_bookmarks',JSON.stringify(bookmarks));$('bookmark').textContent=bookmarks.includes(id)?'★ Bookmarked':'☆ Bookmark';updateStats()}
-function next(){idx++;if(idx<session.length)showQuestion();else finish()}
-function finish(){let correct=blockAnswers.filter(x=>x.correct).length;$('questionView').innerHTML=`<h2>Block complete</h2><div class="startgrid"><div class="startcard"><b>${correct}/${session.length}</b><span class="small">Correct answers</span></div><div class="startcard"><b>${Math.round(correct/session.length*100)}%</b><span class="small">Block accuracy</span></div></div><h3>Review</h3>${session.map((q,i)=>{let a=answers[q.id];return `<div class="distractor"><b>${i+1}. ${q.system} — ${a&&a.correct?'Correct':'Incorrect'}</b><br><span class="small">${q.question.slice(0,150)}…</span></div>`}).join('')}<div class="actions"><button class="btn" onclick="home()">Back to dashboard</button><button class="btn secondary" onclick="begin(bank)">New mixed block</button></div>`}
-function home(){$('questionView').classList.add('hidden');$('home').classList.remove('hidden');updateStats()}
-</script></body></html>
-[
+$('next'[
   {
     "id": "S2-001",
     "system": "Cardiology",
@@ -631,4 +624,10 @@ function home(){$('questionView').classList.add('hidden');$('home').classList.re
       "electrolytes"
     ]
   }
-]
+]).disabled=false;
+}
+function toggleBookmark(id){if(bookmarks.includes(id))bookmarks=bookmarks.filter(x=>x!==id);else bookmarks.push(id);localStorage.setItem('oq_bookmarks',JSON.stringify(bookmarks));$('bookmark').textContent=bookmarks.includes(id)?'★ Bookmarked':'☆ Bookmark';updateStats()}
+function next(){idx++;if(idx<session.length)showQuestion();else finish()}
+function finish(){let correct=blockAnswers.filter(x=>x.correct).length;$('questionView').innerHTML=`<h2>Block complete</h2><div class="startgrid"><div class="startcard"><b>${correct}/${session.length}</b><span class="small">Correct answers</span></div><div class="startcard"><b>${Math.round(correct/session.length*100)}%</b><span class="small">Block accuracy</span></div></div><h3>Review</h3>${session.map((q,i)=>{let a=answers[q.id];return `<div class="distractor"><b>${i+1}. ${q.system} — ${a&&a.correct?'Correct':'Incorrect'}</b><br><span class="small">${q.question.slice(0,150)}…</span></div>`}).join('')}<div class="actions"><button class="btn" onclick="home()">Back to dashboard</button><button class="btn secondary" onclick="begin(bank)">New mixed block</button></div>`}
+function home(){$('questionView').classList.add('hidden');$('home').classList.remove('hidden');updateStats()}
+</script></body></html>
