@@ -1,0 +1,602 @@
+[
+  {
+    "id": "S2-001",
+    "system": "Cardiology",
+    "topic": "Acute coronary syndrome",
+    "difficulty": "Medium",
+    "question": "A 64-year-old man presents with 90 minutes of crushing substernal chest pain. ECG shows ST-segment elevation in leads II, III, and aVF. Blood pressure is 84/58 mm Hg, and jugular venous pressure is elevated. Lungs are clear. Which of the following is the most appropriate next step in management?",
+    "options": [
+      "Administer sublingual nitroglycerin",
+      "Give intravenous furosemide",
+      "Obtain right-sided ECG leads and arrange urgent reperfusion",
+      "Perform exercise stress testing",
+      "Administer a beta blocker immediately"
+    ],
+    "answer": 2,
+    "explanation": "This is an inferior STEMI with hypotension, elevated JVP, and clear lungs, suggesting right ventricular infarction. Right ventricular infarction is preload-dependent; nitrates and diuretics can precipitate profound hypotension. Obtain right-sided leads (especially V4R) while activating urgent reperfusion. Do not delay reperfusion for additional testing.",
+    "distractors": [
+      "Nitrates reduce preload and can worsen hypotension in right ventricular infarction.",
+      "There is no pulmonary congestion; reducing preload with a loop diuretic may worsen haemodynamics.",
+      "Correct. The clinical pattern suggests right ventricular involvement; right-sided leads support the diagnosis, and STEMI requires urgent reperfusion.",
+      "Stress testing is contraindicated during an acute STEMI.",
+      "Beta blockers may worsen hypotension and are not the immediate priority in an unstable patient."
+    ],
+    "takeaway": "Inferior STEMI plus hypotension, raised JVP, and clear lungs should raise concern for right ventricular infarction. Avoid preload-reducing drugs.",
+    "objective": "Recognise right ventricular infarction and avoid harmful preload reduction.",
+    "tags": [
+      "STEMI",
+      "right ventricular infarction",
+      "haemodynamics"
+    ]
+  },
+  {
+    "id": "S2-002",
+    "system": "Respiratory",
+    "topic": "Pulmonary embolism",
+    "difficulty": "Medium",
+    "question": "A 32-year-old woman presents with sudden pleuritic chest pain and dyspnoea 8 days after an uncomplicated caesarean delivery. She is tachycardic but normotensive. Oxygen saturation is 93% on room air. Which is the most appropriate diagnostic imaging test?",
+    "options": [
+      "Chest radiograph only",
+      "CT pulmonary angiography",
+      "D-dimer as the definitive test",
+      "Exercise ECG",
+      "Ventilation-perfusion scanning is never appropriate postpartum"
+    ],
+    "answer": 1,
+    "explanation": "Recent caesarean delivery is a major venous thromboembolism risk factor. In a haemodynamically stable patient with suspected PE, CT pulmonary angiography is commonly the first-line imaging test when there is no contraindication. A chest radiograph may help identify alternative diagnoses and guide imaging choice, but it cannot exclude PE. Pregnancy-associated and postpartum pathways should be followed locally.",
+    "distractors": [
+      "A chest radiograph cannot exclude pulmonary embolism.",
+      "Correct. CTPA directly assesses the pulmonary arteries and is a standard first-line imaging modality in a stable patient when appropriate.",
+      "D-dimer is frequently elevated postpartum and cannot establish the diagnosis; it is not definitive.",
+      "Exercise ECG does not diagnose acute pulmonary embolism.",
+      "V/Q imaging can be appropriate in selected patients, depending on chest radiograph findings, availability, and contraindications to CTPA."
+    ],
+    "takeaway": "Postpartum status substantially increases VTE risk. Choose imaging using the local pregnancy/postpartum PE pathway and patient-specific contraindications.",
+    "objective": "Select appropriate imaging for suspected postpartum pulmonary embolism.",
+    "tags": [
+      "postpartum",
+      "VTE",
+      "CTPA"
+    ]
+  },
+  {
+    "id": "S2-003",
+    "system": "Gastroenterology",
+    "topic": "Acute pancreatitis",
+    "difficulty": "Medium",
+    "question": "A 48-year-old woman presents with severe epigastric pain radiating to the back and repeated vomiting. Serum lipase is 5 times the upper limit of normal. She is haemodynamically stable. Which initial management strategy is most appropriate?",
+    "options": [
+      "Routine prophylactic antibiotics",
+      "Early oral or enteral feeding as tolerated and appropriate intravenous fluid resuscitation",
+      "Keep nil by mouth until lipase normalises",
+      "Urgent ERCP in every patient",
+      "Immediate prophylactic pancreatic surgery"
+    ],
+    "answer": 1,
+    "explanation": "The diagnosis is acute pancreatitis: characteristic pain plus lipase more than 3 times the upper limit of normal meets diagnostic criteria. Initial care includes analgesia, appropriate isotonic IV fluids with reassessment, and early oral feeding as tolerated; enteral nutrition is preferred if oral intake is not possible. Routine prophylactic antibiotics are not indicated in uncomplicated pancreatitis. ERCP is reserved for specific indications such as cholangitis or persistent biliary obstruction.",
+    "distractors": [
+      "Routine prophylactic antibiotics do not improve outcomes in sterile acute pancreatitis and are not recommended.",
+      "Correct. Modern management supports early feeding as tolerated and goal-directed fluid resuscitation with monitoring for overload.",
+      "Prolonged fasting is unnecessary; feeding should resume as tolerated rather than waiting for enzyme normalisation.",
+      "ERCP is not required for every case; it is indicated when there is cholangitis or persistent biliary obstruction.",
+      "Surgery is not routine initial management of uncomplicated acute pancreatitis."
+    ],
+    "takeaway": "Do not keep patients with uncomplicated acute pancreatitis nil by mouth until lipase normalises. Feed early as tolerated and individualise fluid therapy.",
+    "objective": "Apply evidence-based initial management of acute pancreatitis.",
+    "tags": [
+      "pancreatitis",
+      "nutrition",
+      "fluid therapy"
+    ]
+  },
+  {
+    "id": "S2-004",
+    "system": "Endocrinology",
+    "topic": "Diabetic ketoacidosis",
+    "difficulty": "Medium",
+    "question": "A 19-year-old man with type 1 diabetes presents with vomiting and abdominal pain. Glucose is 28 mmol/L, venous pH 7.12, bicarbonate 9 mmol/L, and ketones are markedly elevated. Potassium is 3.0 mmol/L. Which intervention should be undertaken before starting an insulin infusion?",
+    "options": [
+      "Administer intravenous bicarbonate routinely",
+      "Replace potassium",
+      "Give subcutaneous long-acting insulin only",
+      "Start insulin immediately without potassium replacement",
+      "Restrict intravenous fluids"
+    ],
+    "answer": 1,
+    "explanation": "This patient has diabetic ketoacidosis with significant hypokalaemia. Insulin drives potassium into cells and can cause life-threatening worsening hypokalaemia. If potassium is below the threshold specified by the local DKA protocol (commonly 3.3\u20133.5 mmol/L), potassium must be replaced before insulin is started. Begin appropriate fluid resuscitation and monitor electrolytes closely.",
+    "distractors": [
+      "Bicarbonate is not routinely recommended in DKA and is generally reserved for extreme acidaemia under specialist guidance.",
+      "Correct. Insulin must be delayed while significant hypokalaemia is corrected because it can further lower serum potassium.",
+      "Subcutaneous long-acting insulin alone is not adequate treatment for acute DKA.",
+      "Starting insulin at potassium 3.0 mmol/L risks dangerous arrhythmias from further potassium decline.",
+      "Fluid restriction is inappropriate; isotonic fluid resuscitation is a key part of initial treatment, adjusted to the clinical context."
+    ],
+    "takeaway": "In DKA, check potassium before insulin. Significant hypokalaemia must be corrected first to avoid insulin-induced arrhythmia risk.",
+    "objective": "Prioritise potassium replacement in DKA with hypokalaemia.",
+    "tags": [
+      "DKA",
+      "potassium",
+      "diabetes"
+    ]
+  },
+  {
+    "id": "S2-005",
+    "system": "Obstetrics & gynaecology",
+    "topic": "Ectopic pregnancy",
+    "difficulty": "Medium",
+    "question": "A 27-year-old woman presents with unilateral pelvic pain and light vaginal bleeding. Her last menstrual period was 7 weeks ago. Pregnancy testing is positive. Transvaginal ultrasound shows no intrauterine pregnancy and a 3-cm adnexal mass. She is haemodynamically stable and has no significant free fluid. What is the most appropriate next step?",
+    "options": [
+      "Reassure her that this is a normal early pregnancy",
+      "Assess quantitative serum beta-hCG and manage as a pregnancy of unknown location/suspected ectopic using the local pathway",
+      "Perform endometrial ablation",
+      "Give methotrexate without checking eligibility or follow-up",
+      "Discharge without safety-netting"
+    ],
+    "answer": 1,
+    "explanation": "A positive pregnancy test with no confirmed intrauterine pregnancy and an adnexal mass is concerning for ectopic pregnancy. In a stable patient, assessment includes quantitative serum beta-hCG, expert ultrasound interpretation, and follow-up according to a pregnancy-of-unknown-location/ectopic pathway. Management (expectant, medical, or surgical) depends on symptoms, ultrasound, hCG, contraindications, and reliable follow-up. Provide explicit emergency return advice.",
+    "distractors": [
+      "The adnexal mass and pain make simple reassurance unsafe; ectopic pregnancy must be considered.",
+      "Correct. Further assessment and pathway-based follow-up establish risk and guide safe treatment in a stable patient.",
+      "Endometrial ablation is inappropriate in a potentially viable pregnancy and does not treat ectopic pregnancy.",
+      "Methotrexate has strict eligibility criteria and requires counselling and follow-up; it should not be given automatically.",
+      "Discharge without a clear follow-up plan or safety-netting risks missing a potentially life-threatening ectopic pregnancy."
+    ],
+    "takeaway": "A pregnancy test is not enough: a positive test with no confirmed intrauterine pregnancy needs a documented follow-up plan and ectopic safety-netting.",
+    "objective": "Safely assess a stable patient with suspected ectopic pregnancy.",
+    "tags": [
+      "early pregnancy",
+      "ectopic",
+      "beta-hCG"
+    ]
+  },
+  {
+    "id": "S2-006",
+    "system": "Paediatrics",
+    "topic": "Neonatal infection",
+    "difficulty": "Medium",
+    "question": "A 12-day-old infant is brought to the emergency department with poor feeding, lethargy, and a temperature of 38.2\u00b0C. The infant appears unwell. What is the most appropriate approach?",
+    "options": [
+      "Treat as a low-risk viral illness and discharge",
+      "Urgent neonatal sepsis assessment, cultures where feasible without delaying treatment, and prompt empiric IV antibiotics",
+      "Give oral antibiotics and review in 72 hours",
+      "Wait for the blood culture result before treatment",
+      "Use antipyretics alone"
+    ],
+    "answer": 1,
+    "explanation": "A febrile neonate younger than 28 days who appears unwell is at high risk of serious bacterial infection. This requires urgent hospital assessment, appropriate cultures and investigations, and prompt empiric IV antibiotics according to local neonatal guidance. Stabilisation and evaluation for meningitis are important; treatment should not be delayed in an unwell infant while awaiting culture results.",
+    "distractors": [
+      "A febrile, lethargic neonate cannot safely be assumed to have a benign viral illness.",
+      "Correct. Neonates can deteriorate rapidly; urgent assessment and empiric treatment are required.",
+      "Oral outpatient treatment is not appropriate for an unwell febrile neonate.",
+      "Waiting for cultures delays potentially lifesaving therapy.",
+      "Antipyretics do not treat the underlying cause or address the risk of neonatal sepsis."
+    ],
+    "takeaway": "Fever in an infant under 28 days, especially with poor feeding or lethargy, is an emergency requiring urgent assessment.",
+    "objective": "Recognise and initiate management of suspected neonatal sepsis.",
+    "tags": [
+      "neonate",
+      "sepsis",
+      "fever"
+    ]
+  },
+  {
+    "id": "S2-007",
+    "system": "Psychiatry",
+    "topic": "Postpartum psychosis",
+    "difficulty": "Medium",
+    "question": "A 30-year-old woman, 5 days after giving birth, has slept very little and is expressing fixed beliefs that her baby is possessed. She is agitated and intermittently disorganised. What is the most appropriate management?",
+    "options": [
+      "Routine postnatal review in 6 weeks",
+      "Urgent same-day specialist psychiatric assessment and admission for safety",
+      "Start an SSRI and review in 4 weeks",
+      "Reassure her that sleep deprivation commonly causes this",
+      "Refer only for couples counselling"
+    ],
+    "answer": 1,
+    "explanation": "Acute onset of delusions, disorganisation, and agitation in the early postpartum period is postpartum psychosis until proven otherwise. This is a psychiatric emergency because of potential risk to the mother and infant. Arrange urgent specialist assessment and usually inpatient care, ideally in a mother-and-baby unit where available. Assess immediate safety and medical causes, and involve the perinatal mental health team.",
+    "distractors": [
+      "A six-week review is unsafe given acute psychosis and potential risk.",
+      "Correct. Postpartum psychosis requires urgent specialist assessment and usually hospital admission to ensure safety and initiate treatment.",
+      "An SSRI alone is not appropriate for acute psychosis and would delay necessary care.",
+      "Sleep deprivation does not explain away fixed delusions and disorganised behaviour.",
+      "Couples counselling is not an appropriate response to an acute psychiatric emergency."
+    ],
+    "takeaway": "Postpartum psychosis is an emergency. New delusions or mania soon after delivery require urgent specialist assessment and a safety plan.",
+    "objective": "Recognise postpartum psychosis and arrange urgent management.",
+    "tags": [
+      "perinatal psychiatry",
+      "psychosis",
+      "postpartum"
+    ]
+  },
+  {
+    "id": "S2-008",
+    "system": "Infectious disease",
+    "topic": "Infective endocarditis",
+    "difficulty": "Hard",
+    "question": "A 46-year-old man with a prosthetic aortic valve presents with fever and malaise. Three sets of blood cultures grow Staphylococcus aureus. Transthoracic echocardiography does not show a vegetation. He remains clinically suspicious for infective endocarditis. Which investigation is most appropriate next?",
+    "options": [
+      "Repeat transthoracic echocardiography in one year",
+      "Transoesophageal echocardiography",
+      "Exercise stress echocardiography",
+      "No further imaging because transthoracic echo is negative",
+      "Coronary CT angiography"
+    ],
+    "answer": 1,
+    "explanation": "Prosthetic valve endocarditis can be difficult to visualise on transthoracic echocardiography because of acoustic shadowing. A negative TTE does not exclude endocarditis when clinical suspicion is high. Transoesophageal echocardiography provides better visualisation of prosthetic valves and perivalvular complications. In selected cases, repeat imaging or additional modalities may be required if initial studies are nondiagnostic.",
+    "distractors": [
+      "A year is an inappropriate delay in a potentially life-threatening infection.",
+      "Correct. TEE is more sensitive for prosthetic valve vegetations and perivalvular complications.",
+      "Exercise stress testing has no role in diagnosing suspected infective endocarditis.",
+      "A negative TTE does not exclude prosthetic valve endocarditis when suspicion remains high.",
+      "Coronary CT angiography does not answer the key diagnostic question."
+    ],
+    "takeaway": "A negative TTE does not rule out prosthetic valve endocarditis. Proceed to TEE when suspicion remains high.",
+    "objective": "Choose appropriate imaging when prosthetic valve endocarditis is suspected.",
+    "tags": [
+      "endocarditis",
+      "prosthetic valve",
+      "echocardiography"
+    ]
+  },
+  {
+    "id": "S2-009",
+    "system": "Neurology",
+    "topic": "Acute ischaemic stroke",
+    "difficulty": "Medium",
+    "question": "A 72-year-old woman develops sudden right-sided weakness and aphasia 70 minutes before arrival. Non-contrast CT shows no haemorrhage. She has no known anticoagulant use and no major contraindications to reperfusion therapy. What is the most appropriate next step?",
+    "options": [
+      "Wait 24 hours and repeat CT",
+      "Assess eligibility for IV thrombolysis and urgent endovascular thrombectomy evaluation where indicated",
+      "Start oral anticoagulation immediately",
+      "Give aspirin before deciding on reperfusion",
+      "Arrange outpatient carotid ultrasound"
+    ],
+    "answer": 1,
+    "explanation": "This is a suspected acute ischaemic stroke presenting within the early treatment window. After excluding haemorrhage and checking eligibility, assess promptly for IV thrombolysis under current local protocol. Evaluate for large-vessel occlusion and thrombectomy where indicated; vascular imaging should not cause avoidable delay to eligible treatment. Antiplatelet timing depends on whether thrombolysis is given.",
+    "distractors": [
+      "Waiting loses valuable time in a potentially eligible patient.",
+      "Correct. Rapid reperfusion assessment is essential; IV thrombolysis and/or thrombectomy may be indicated depending on eligibility and vascular imaging.",
+      "Immediate anticoagulation is not routine acute treatment and may increase haemorrhagic risk.",
+      "Aspirin is generally withheld before thrombolysis decision and for 24 hours after thrombolysis until repeat imaging excludes haemorrhage.",
+      "Outpatient investigation is inappropriate in an acute stroke emergency."
+    ],
+    "takeaway": "In acute stroke, time is brain: exclude haemorrhage, rapidly assess reperfusion eligibility, and identify large-vessel occlusion.",
+    "objective": "Prioritise reperfusion assessment in acute ischaemic stroke.",
+    "tags": [
+      "stroke",
+      "thrombolysis",
+      "thrombectomy"
+    ]
+  },
+  {
+    "id": "S2-010",
+    "system": "Renal",
+    "topic": "Hyperkalaemia",
+    "difficulty": "Medium",
+    "question": "A 70-year-old man with chronic kidney disease presents with weakness. Potassium is 7.1 mmol/L and ECG shows broad QRS complexes with peaked T waves. Which treatment should be given immediately to reduce the risk of fatal arrhythmia?",
+    "options": [
+      "Nebulised salbutamol alone",
+      "IV calcium gluconate",
+      "Oral sodium bicarbonate",
+      "A potassium-binding resin alone",
+      "IV furosemide alone"
+    ],
+    "answer": 1,
+    "explanation": "Severe hyperkalaemia with ECG changes is immediately life-threatening. IV calcium stabilises the cardiac membrane and should be given promptly. It does not lower serum potassium, so potassium-shifting therapies (insulin with glucose and nebulised beta-agonist) and potassium removal strategies are also required. Follow local emergency hyperkalaemia protocols and monitor ECG and glucose.",
+    "distractors": [
+      "Salbutamol shifts potassium intracellularly but does not stabilise the myocardium; it is not a substitute for IV calcium in ECG-toxic hyperkalaemia.",
+      "Correct. IV calcium rapidly stabilises the myocardial membrane in hyperkalaemia with ECG changes.",
+      "Oral bicarbonate is not a reliable immediate cardiac membrane-stabilising treatment.",
+      "Potassium binders do not act quickly enough to manage immediate ECG toxicity.",
+      "Furosemide alone is too slow and does not stabilise the myocardium."
+    ],
+    "takeaway": "Hyperkalaemia with ECG changes: give IV calcium immediately, then shift potassium intracellularly and remove excess potassium.",
+    "objective": "Identify immediate membrane stabilisation in life-threatening hyperkalaemia.",
+    "tags": [
+      "hyperkalaemia",
+      "ECG",
+      "emergency treatment"
+    ]
+  },
+  {
+    "id": "S2-011",
+    "system": "Surgery",
+    "topic": "Acute cholecystitis",
+    "difficulty": "Medium",
+    "question": "A 42-year-old woman has persistent right upper quadrant pain, fever, and a positive Murphy sign. Ultrasound shows gallstones, gallbladder wall thickening, and pericholecystic fluid. What is the preferred definitive management for a suitable operative candidate?",
+    "options": [
+      "Elective cholecystectomy after 6 months in all cases",
+      "Early laparoscopic cholecystectomy during the index admission",
+      "Long-term proton pump inhibitor therapy",
+      "Urgent colectomy",
+      "No treatment if gallstones are present"
+    ],
+    "answer": 1,
+    "explanation": "The presentation and ultrasound support acute calculous cholecystitis. In patients who are suitable for surgery, early laparoscopic cholecystectomy during the index admission is generally preferred, alongside analgesia, fluids, and antibiotics when indicated. Timing and approach depend on clinical stability, comorbidities, and local surgical expertise.",
+    "distractors": [
+      "Routine delay for six months is not preferred for a suitable patient because early surgery reduces recurrent events and readmissions.",
+      "Correct. Early laparoscopic cholecystectomy during the index admission is standard definitive management for suitable patients.",
+      "PPIs do not treat gallbladder inflammation or remove the source.",
+      "Colectomy has no indication in this presentation.",
+      "Acute cholecystitis requires treatment; untreated infection can progress to complications."
+    ],
+    "takeaway": "For suitable patients with acute calculous cholecystitis, early laparoscopic cholecystectomy is preferred during the index admission.",
+    "objective": "Select definitive management for acute calculous cholecystitis.",
+    "tags": [
+      "gallstones",
+      "cholecystitis",
+      "surgery"
+    ]
+  },
+  {
+    "id": "S2-012",
+    "system": "Obstetrics & gynaecology",
+    "topic": "Pre-eclampsia",
+    "difficulty": "Medium",
+    "question": "A 35-year-old primigravida at 32 weeks' gestation has blood pressure readings of 166/112 mm Hg and proteinuria. She reports a severe persistent headache. Which is the most appropriate immediate management priority?",
+    "options": [
+      "Routine outpatient monitoring",
+      "Urgent hospital assessment, treatment of severe hypertension, and assessment for maternal and fetal complications",
+      "Reassure because hypertension is common in pregnancy",
+      "Start an ACE inhibitor",
+      "Wait until 37 weeks before reassessing"
+    ],
+    "answer": 1,
+    "explanation": "Severe-range hypertension with proteinuria and neurological symptoms after 20 weeks is concerning for pre-eclampsia with severe features. This requires urgent hospital management, prompt treatment of severe hypertension using pregnancy-appropriate agents, magnesium sulfate when indicated for seizure prophylaxis, and maternal/fetal assessment. Delivery timing is individualised after stabilisation and depends on gestation and clinical status.",
+    "distractors": [
+      "Outpatient monitoring is unsafe with severe hypertension and persistent headache.",
+      "Correct. Stabilise the mother, treat severe hypertension promptly, assess complications, and involve obstetric specialists.",
+      "Severe hypertension in pregnancy is not a normal physiological finding and carries substantial maternal and fetal risk.",
+      "ACE inhibitors are contraindicated in pregnancy because of fetal toxicity.",
+      "Deferring reassessment risks maternal stroke, eclampsia, and fetal compromise."
+    ],
+    "takeaway": "Severe hypertension plus neurological symptoms in pregnancy is an obstetric emergency. Stabilise and assess urgently; do not simply wait for term.",
+    "objective": "Recognise and prioritise management of pre-eclampsia with severe features.",
+    "tags": [
+      "pre-eclampsia",
+      "hypertension",
+      "pregnancy"
+    ]
+  },
+  {
+    "id": "S2-013",
+    "system": "Emergency medicine",
+    "topic": "Anaphylaxis",
+    "difficulty": "Easy",
+    "question": "A 26-year-old man develops wheeze, widespread urticaria, and dizziness minutes after receiving an antibiotic. His blood pressure is 78/46 mm Hg. What is the first-line immediate treatment?",
+    "options": [
+      "IV hydrocortisone",
+      "IM adrenaline into the anterolateral thigh",
+      "Nebulised ipratropium alone",
+      "Oral antihistamine",
+      "IV antibiotics"
+    ],
+    "answer": 1,
+    "explanation": "Rapid onset respiratory compromise and hypotension with skin involvement after a likely allergen is anaphylaxis. Intramuscular adrenaline into the anterolateral thigh is first-line treatment in adults, alongside calling for help, positioning, high-flow oxygen as needed, and IV fluid resuscitation. Repeat IM adrenaline according to the relevant protocol if symptoms persist.",
+    "distractors": [
+      "Steroids have a delayed onset and are not first-line treatment for acute anaphylaxis.",
+      "Correct. IM adrenaline is the immediate first-line treatment for anaphylaxis with airway, breathing, or circulation compromise.",
+      "Ipratropium alone does not reverse systemic anaphylaxis or treat shock.",
+      "Antihistamines may help cutaneous symptoms but do not treat airway compromise or shock.",
+      "Antibiotics do not treat anaphylaxis."
+    ],
+    "takeaway": "Give IM adrenaline first for anaphylaxis with airway, breathing, or circulation compromise. Do not delay it for antihistamines or steroids.",
+    "objective": "Identify first-line emergency treatment for anaphylaxis.",
+    "tags": [
+      "anaphylaxis",
+      "adrenaline",
+      "emergency"
+    ]
+  },
+  {
+    "id": "S2-014",
+    "system": "Infectious disease",
+    "topic": "Meningitis",
+    "difficulty": "Medium",
+    "question": "A 19-year-old university student presents with fever, severe headache, neck stiffness, and photophobia. He is confused and has a non-blanching rash. What is the most appropriate immediate action?",
+    "options": [
+      "Arrange outpatient MRI before treatment",
+      "Give prompt empiric IV antibiotics according to the meningitis/sepsis protocol and arrange urgent senior review",
+      "Wait for lumbar puncture results before antibiotics",
+      "Treat with oral analgesia and fluids only",
+      "Give antiviral therapy alone"
+    ],
+    "answer": 1,
+    "explanation": "This is suspected bacterial meningitis with possible meningococcal sepsis. Prompt empiric IV antibiotics are critical and should not be delayed for lumbar puncture or imaging when these would cause delay or are unsafe. Stabilise, institute appropriate infection-control precautions, obtain blood cultures if this does not delay treatment, and arrange urgent senior review. Lumbar puncture timing depends on contraindications and clinical stability.",
+    "distractors": [
+      "MRI must not delay urgent antimicrobial treatment in suspected bacterial meningitis.",
+      "Correct. Start empiric IV antibiotics promptly under local guidance; do not delay for investigations that postpone treatment.",
+      "Waiting for CSF results risks rapid deterioration and death.",
+      "Supportive oral treatment is wholly inadequate for suspected bacterial meningitis and sepsis.",
+      "Antiviral monotherapy does not provide adequate empiric coverage for likely bacterial meningitis."
+    ],
+    "takeaway": "In suspected bacterial meningitis or meningococcal sepsis, do not delay antibiotics for imaging or lumbar puncture when this delays treatment.",
+    "objective": "Prioritise empiric antibiotics in suspected bacterial meningitis.",
+    "tags": [
+      "meningitis",
+      "sepsis",
+      "antibiotics"
+    ]
+  },
+  {
+    "id": "S2-015",
+    "system": "Rheumatology",
+    "topic": "Gout",
+    "difficulty": "Easy",
+    "question": "A 56-year-old man develops sudden severe pain, erythema, and swelling of the first metatarsophalangeal joint overnight. He is afebrile and has had similar episodes before. Which investigation most definitively confirms gout?",
+    "options": [
+      "Serum urate during the acute attack",
+      "Joint aspiration showing needle-shaped, negatively birefringent crystals",
+      "Plain radiograph of the foot",
+      "Rheumatoid factor",
+      "Blood culture"
+    ],
+    "answer": 1,
+    "explanation": "Identification of monosodium urate crystals in synovial fluid by compensated polarised light microscopy is the diagnostic gold standard. Crystals are needle-shaped and negatively birefringent. Serum urate may be normal during an acute flare and does not confirm the diagnosis. Septic arthritis must be considered, and synovial fluid should be sent for culture when clinically indicated.",
+    "distractors": [
+      "Serum urate can be normal during an acute attack and is not definitive on its own.",
+      "Correct. Synovial fluid microscopy identifies the characteristic monosodium urate crystals; send fluid for culture if infection is possible.",
+      "Plain radiographs may be normal early and are not diagnostic of an acute flare.",
+      "Rheumatoid factor is not a confirmatory test for gout.",
+      "Blood cultures may be appropriate if systemic infection is suspected but do not establish gout."
+    ],
+    "takeaway": "Synovial fluid crystals confirm gout. A normal serum urate during a flare does not exclude it.",
+    "objective": "Identify the definitive diagnostic test for gout.",
+    "tags": [
+      "gout",
+      "crystal arthropathy",
+      "joint aspiration"
+    ]
+  },
+  {
+    "id": "S2-016",
+    "system": "Preventive medicine",
+    "topic": "Screening",
+    "difficulty": "Hard",
+    "question": "A screening test is introduced for a disease in an asymptomatic population. The test has unchanged sensitivity and specificity, but the prevalence of disease in the screened population is lower than in the population in which it was originally evaluated. Which test characteristic will decrease?",
+    "options": [
+      "Sensitivity",
+      "Specificity",
+      "Positive predictive value",
+      "Negative predictive value",
+      "Likelihood ratio positive"
+    ],
+    "answer": 2,
+    "explanation": "Positive predictive value is the probability that a person with a positive test truly has the disease. With sensitivity and specificity held constant, lower disease prevalence reduces the proportion of positive results that are true positives, so PPV decreases. NPV generally increases as prevalence falls. Sensitivity, specificity, and likelihood ratios are intrinsic test characteristics and do not change solely because prevalence changes.",
+    "distractors": [
+      "Sensitivity is held constant in the question and is not determined by prevalence.",
+      "Specificity is held constant and is not determined by prevalence alone.",
+      "Correct. Lower prevalence means a greater proportion of positive results are false positives, reducing PPV.",
+      "NPV generally increases when prevalence decreases because negative results are more likely to be true negatives.",
+      "The positive likelihood ratio is calculated from sensitivity and specificity, which are unchanged here."
+    ],
+    "takeaway": "Prevalence changes predictive values, not sensitivity, specificity, or likelihood ratios (assuming the test performs similarly in the new population).",
+    "objective": "Interpret how prevalence affects screening test predictive values.",
+    "tags": [
+      "biostatistics",
+      "PPV",
+      "screening"
+    ]
+  },
+  {
+    "id": "S2-017",
+    "system": "Haematology",
+    "topic": "Microangiopathic haemolytic anaemia",
+    "difficulty": "Hard",
+    "question": "A 34-year-old woman presents with confusion, petechiae, and fatigue. Blood tests show thrombocytopenia, raised LDH, indirect hyperbilirubinaemia, and schistocytes on blood film. PT and aPTT are normal. What is the most appropriate immediate treatment when thrombotic thrombocytopenic purpura is strongly suspected?",
+    "options": [
+      "Platelet transfusion as routine first-line therapy",
+      "Urgent plasma exchange and specialist haematology involvement",
+      "Wait for ADAMTS13 results before treating",
+      "Oral iron therapy",
+      "Vitamin K"
+    ],
+    "answer": 1,
+    "explanation": "The combination of thrombocytopenia and microangiopathic haemolytic anaemia with neurological symptoms and normal coagulation studies is concerning for TTP. This is a haematological emergency. Start urgent plasma exchange and involve haematology immediately; do not wait for ADAMTS13 results. Additional treatment such as corticosteroids, caplacizumab, and rituximab may be used according to specialist guidance. Avoid routine platelet transfusion unless there is life-threatening bleeding or a specific indication.",
+    "distractors": [
+      "Platelets can worsen microvascular thrombosis and are generally avoided unless there is life-threatening bleeding or another compelling indication.",
+      "Correct. Suspected TTP requires urgent plasma exchange; treatment must not wait for confirmatory ADAMTS13 testing.",
+      "Waiting for ADAMTS13 risks fatal delay in a rapidly progressive condition.",
+      "Iron does not address the microangiopathic process or thrombocytopenia.",
+      "Vitamin K treats vitamin K deficiency/coagulopathy, not TTP; coagulation tests are typically normal."
+    ],
+    "takeaway": "Suspected TTP is a time-critical emergency: start plasma exchange urgently and do not wait for ADAMTS13 results.",
+    "objective": "Recognise TTP and initiate life-saving treatment without delay.",
+    "tags": [
+      "TTP",
+      "MAHA",
+      "plasma exchange"
+    ]
+  },
+  {
+    "id": "S2-018",
+    "system": "Urology",
+    "topic": "Testicular torsion",
+    "difficulty": "Easy",
+    "question": "A 15-year-old boy presents with sudden severe unilateral testicular pain and vomiting that began 2 hours ago. The affected testis is high-riding and has an absent cremasteric reflex. What is the most appropriate next step?",
+    "options": [
+      "Arrange routine outpatient ultrasound next week",
+      "Urgent surgical exploration",
+      "Give oral antibiotics and review tomorrow",
+      "Reassure and advise scrotal support",
+      "Wait for urinalysis before referral"
+    ],
+    "answer": 1,
+    "explanation": "Sudden severe testicular pain, a high-riding testis, vomiting, and absent cremasteric reflex strongly suggest testicular torsion. This is a surgical emergency because testicular viability declines with time. Arrange immediate urological/surgical assessment and exploration; imaging should not delay surgery when clinical suspicion is high.",
+    "distractors": [
+      "A delay risks irreversible testicular ischaemia and loss.",
+      "Correct. Urgent exploration is required when torsion is strongly suspected; do not delay for imaging.",
+      "Antibiotics do not treat spermatic cord torsion.",
+      "Reassurance and support are unsafe in a time-critical surgical emergency.",
+      "Urinalysis cannot rule out torsion and must not delay urgent referral."
+    ],
+    "takeaway": "Suspected testicular torsion is a clinical emergency. Do not delay urgent surgical assessment for imaging or urine tests when suspicion is high.",
+    "objective": "Recognise and urgently manage testicular torsion.",
+    "tags": [
+      "torsion",
+      "acute scrotum",
+      "urology"
+    ]
+  },
+  {
+    "id": "S2-019",
+    "system": "Geriatrics",
+    "topic": "Delirium",
+    "difficulty": "Medium",
+    "question": "An 82-year-old man is admitted with pneumonia. On the second night, he becomes acutely inattentive, disorientated, and intermittently agitated. His daughter reports that he was cognitively independent before admission. Which is the most appropriate initial approach?",
+    "options": [
+      "Diagnose dementia and arrange routine memory clinic referral",
+      "Assess for delirium and identify/treat precipitating causes while using non-pharmacological measures",
+      "Start long-term antipsychotic therapy immediately",
+      "Use physical restraint as first-line management",
+      "Discharge because fluctuating symptoms are expected in older adults"
+    ],
+    "answer": 1,
+    "explanation": "Acute onset and fluctuating inattention with altered cognition in a hospitalised older adult is delirium until proven otherwise. Identify and treat precipitating causes such as infection, hypoxia, medication effects, pain, dehydration, constipation, or urinary retention. Provide orientation, hydration, sleep support, sensory aids, mobilisation, and family involvement. Medication is reserved for severe distress or immediate risk after de-escalation and cause management.",
+    "distractors": [
+      "Dementia is usually chronic and progressive; this acute fluctuating change is more consistent with delirium.",
+      "Correct. Assess for delirium, investigate and treat underlying causes, and use supportive non-pharmacological measures.",
+      "Long-term antipsychotics are not first-line and can cause harm; medication is reserved for selected severe situations.",
+      "Restraint can worsen distress and injury risk and is not first-line management.",
+      "Acute fluctuating confusion is not a normal part of ageing and requires assessment."
+    ],
+    "takeaway": "Acute fluctuating inattention is delirium until proven otherwise. Treat the cause and prioritise supportive measures.",
+    "objective": "Recognise delirium and select appropriate initial management.",
+    "tags": [
+      "delirium",
+      "older adult",
+      "acute confusion"
+    ]
+  },
+  {
+    "id": "S2-020",
+    "system": "Oncology",
+    "topic": "Tumour lysis syndrome",
+    "difficulty": "Hard",
+    "question": "A 58-year-old man with newly diagnosed high-grade lymphoma begins cytotoxic chemotherapy. Within 24 hours, he develops nausea and oliguria. Laboratory tests show hyperkalaemia, hyperphosphataemia, hypocalcaemia, and elevated uric acid. Which complication is most directly responsible for the electrolyte pattern?",
+    "options": [
+      "SIADH",
+      "Tumour lysis syndrome",
+      "Adrenal crisis",
+      "Refeeding syndrome",
+      "Acute haemolytic transfusion reaction"
+    ],
+    "answer": 1,
+    "explanation": "Tumour lysis syndrome results from rapid breakdown of malignant cells, releasing intracellular potassium and phosphate and nucleic acids that are metabolised to uric acid. Hyperuricaemia and calcium-phosphate precipitation can contribute to acute kidney injury. Management includes urgent assessment, close monitoring, appropriate IV hydration, and urate-lowering therapy (often rasburicase in high-risk or established cases) under specialist protocols; treat electrolyte emergencies promptly.",
+    "distractors": [
+      "SIADH causes hyponatraemia from water retention and does not explain the characteristic potassium/phosphate/urate pattern.",
+      "Correct. Rapid tumour cell breakdown causes hyperkalaemia, hyperphosphataemia, hyperuricaemia, and secondary hypocalcaemia.",
+      "Adrenal crisis can cause hyperkalaemia and hyponatraemia but does not explain the characteristic phosphate and urate pattern after chemotherapy.",
+      "Refeeding syndrome is associated with hypophosphataemia, often with hypokalaemia and hypomagnesaemia.",
+      "A haemolytic transfusion reaction has a different temporal relationship and does not explain this classic post-chemotherapy biochemical pattern."
+    ],
+    "takeaway": "After cytotoxic therapy, hyperkalaemia + hyperphosphataemia + hyperuricaemia + hypocalcaemia is the classic tumour lysis pattern.",
+    "objective": "Recognise tumour lysis syndrome from its biochemical pattern.",
+    "tags": [
+      "tumour lysis",
+      "oncology",
+      "electrolytes"
+    ]
+  }
+]
