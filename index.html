@@ -60,11 +60,59 @@ body{font-family:Arial,Helvetica,sans-serif;font-size:15px;line-height:1.65;back
 @media(max-width:520px){.topbar{height:64px;padding:0 16px}.brand-sub,.top-right{display:none}.wrap{padding:26px 14px}.welcome h1{font-size:39px}.stats{width:100%;justify-content:space-between}.stat{padding:10px 12px;min-width:0}.stat b{font-size:20px}.workspace{gap:12px}.maincard{padding:19px 16px}.feature{padding:13px 10px}.feature b{font-size:20px}.feature span{font-size:8px}.exam-grid{grid-template-columns:1fr}.actions{gap:7px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
 
+
+/* NBME quick lab reference */
+.lab-open{margin-left:10px;border:1px solid var(--line);background:var(--soft);color:var(--ink);padding:8px 12px;border-radius:5px;font:600 11px/1 Arial,sans-serif;letter-spacing:.035em;cursor:pointer}
+.lab-overlay{position:fixed;inset:0;z-index:1000;background:rgba(8,13,10,.72);display:grid;place-items:center;padding:22px}
+.lab-overlay.hidden{display:none!important}
+.lab-modal{width:min(920px,100%);max-height:min(88vh,900px);overflow:hidden;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 24px 90px rgba(0,0,0,.38);padding:clamp(18px,3vw,30px)}
+.lab-head{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+.lab-kicker{font:600 9px/1.4 Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--teal)}
+.lab-head h2{font:normal 34px/1.05 Georgia,serif;margin:7px 0}
+.lab-head p{margin:0 0 18px;color:var(--muted);font-size:12px}
+.lab-close{border:1px solid var(--line);background:transparent;color:var(--ink);font-size:25px;width:36px;height:36px;cursor:pointer}
+.lab-search{width:100%;padding:12px 13px;background:var(--field);border:1px solid var(--line);color:var(--ink);outline:none;margin:3px 0 12px;font:14px Arial,sans-serif}
+.lab-search:focus{border-color:var(--teal)}
+.lab-cats{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.lab-cat{background:var(--soft);border:1px solid var(--line);color:var(--muted);padding:7px 9px;font:600 9px Arial,sans-serif;letter-spacing:.04em;cursor:pointer}
+.lab-cat.active{background:var(--teal2);border-color:var(--teal);color:var(--ink)}
+.lab-table-wrap{overflow:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.lab-table{border-collapse:collapse;width:100%;font-size:12px;line-height:1.45}
+.lab-table th{text-align:left;position:sticky;top:0;background:var(--paper);color:var(--muted);font:600 9px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:11px 9px;border-bottom:1px solid var(--line)}
+.lab-table td{padding:10px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+.lab-table tr:last-child td{border:0}.lab-table td:first-child{font-weight:650;min-width:190px}
+.lab-foot{font-size:10px;color:var(--muted);line-height:1.5;margin:12px 0 0}.lab-foot a{color:var(--teal);text-decoration:none}
+@media(max-width:600px){.lab-overlay{padding:8px}.lab-modal{max-height:94vh;padding:15px}.lab-head h2{font-size:28px}.lab-table{font-size:11px}.lab-table td:first-child{min-width:130px}.lab-open{padding:7px 8px;font-size:10px}}
+
+
+/* forest editorial palette */
+:root{--ink:#e9e5d8;--muted:#aaa99a;--paper:#252a24;--canvas:#1b211c;--line:#41483d;--teal:#aabd9d;--teal2:#343e32;--green:#b8c9a8;--greenbg:#303d30;--red:#dfa092;--redbg:#49332f;--gold:#d3b77f;--shadow:0 18px 50px rgba(0,0,0,.2);--soft:#2e352d;--header:#1b211c;--headerink:#e9e5d8;--field:#252a24;--option:#252a24;--bodycopy:#d6d2c5}
+:root[data-theme="light"]{--ink:#292c25;--muted:#77786c;--paper:#fbf8f0;--canvas:#f2eee4;--line:#ded8c9;--teal:#667c68;--teal2:#e7e9dc;--green:#496c54;--greenbg:#e7eee3;--red:#a75f50;--redbg:#f4e7df;--gold:#a77b45;--shadow:0 18px 50px rgba(63,58,42,.055);--soft:#efecdf;--header:#f2eee4;--headerink:#292c25;--field:#fbf8f0;--option:#fbf8f0;--bodycopy:#484b40}
+body{font-family:Arial,Helvetica,sans-serif}
+.logo,.welcome h1,.home-panel h2,.side-title,.question,.explainbody p,.lab-head h2{font-family:Georgia,"Times New Roman",serif}
+.logo{font-weight:500;letter-spacing:-.8px}
+.welcome h1{font-weight:500;letter-spacing:-1px}
+.question{font-weight:400;line-height:1.7}
+.option{font-family:Arial,Helvetica,sans-serif}
+.topbar{background:var(--header);color:var(--headerink);box-shadow:none;border-bottom:1px solid var(--line)}
+.btn.primary,.btn.next{background:#71866a}
+
 </style></head><body>
-<header class="topbar"><div class="brand"><div class="mark">oq.</div><div><div class="logo">open<span>Q</span>bank</div><div class="brand-sub">Step 2 CK · Independent Qbank</div></div></div><div class="top-right">Original clinical questions&nbsp; · &nbsp;Free to use <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle colour theme">Light mode</button></div></header>
+<header class="topbar"><div class="brand"><div class="mark">oq.</div><div><div class="logo">open<span>Q</span>bank</div><div class="brand-sub">Step 2 CK · Independent Qbank</div></div></div><div class="top-right">Original clinical questions&nbsp; · &nbsp;Free to use <button class="lab-open" id="labOpen" type="button">⌁ lab values</button><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle colour theme">Light mode</button></div></header>
 <main class="wrap"><section class="welcome"><div><div class="eyebrow">Your clinical practice space</div><h1>Step 2 CK question bank</h1><p>Build clinical reasoning, one question at a time.</p></div><div class="stats"><div class="stat"><span>Answered</span><b id="answered">0</b></div><div class="stat"><span>Accuracy</span><b id="accuracy">—</b></div><div class="stat"><span>Bookmarked</span><b id="bookmarks">0</b></div></div></section>
 <div class="workspace"><aside class="sidebar"><h2 class="side-title">Build a session</h2><p class="side-copy">Choose how you want to practise.</p><div class="field"><label for="mode">QUESTION MODE</label><select id="mode"><option value="tutor">Tutor · Feedback after each answer</option><option value="timed">Exam · Review at the end</option></select></div><div class="field"><label for="system">SPECIALTY</label><select id="system"><option value="All">All specialties</option></select></div><div class="field"><label for="difficulty">DIFFICULTY</label><select id="difficulty"><option value="All">All levels</option><option>Easy</option><option>Medium</option><option>Hard</option></select></div><div class="field"><label for="count">QUESTIONS PER BLOCK</label><select id="count"><option>10</option><option>20</option><option>40</option></select></div><button class="btn primary" id="start">Start a question block&nbsp; →</button><button class="btn ghost" id="wrongOnly">Review incorrect</button><button class="btn ghost" id="bookOnly">Review bookmarks</button><div class="side-note"><b>Early access library</b><br>20 original pilot questions are currently loaded. New quality-checked batches will be added as the bank grows.</div></aside>
 <section class="maincard" id="stage"><div id="home" class="home-panel"><div class="eyebrow">One platform · four exam pathways</div><h2 style="margin-top:7px">Choose your question bank</h2><p>Pick the exam you are preparing for. More banks are on the way.</p><div class="exam-grid"><button class="exam-card" type="button" disabled><span class="exam-icon">01 <span>FOUNDATIONS</span></span><b>USMLE Step 1</b><small>Foundations of medicine</small><span class="exam-status">Coming soon</span></button><button class="exam-card active" type="button" aria-current="true"><span class="exam-icon">02 <span>CLINICAL</span></span><b>USMLE Step 2 CK</b><small>Clinical knowledge & decision-making</small><span class="exam-status">Available now</span></button><button class="exam-card" type="button" disabled><span class="exam-icon">03 <span>UK PRACTICE</span></span><b>UKMLA</b><small>Applied clinical practice</small><span class="exam-status">Coming soon</span></button><button class="exam-card" type="button" disabled><span class="exam-icon">04 <span>SELECTION</span></span><b>MSRA</b><small>Clinical problem-solving & professional judgement</small><span class="exam-status">Coming soon</span></button></div><span class="chip">USMLE STEP 2 CK</span><span class="chip">SINGLE BEST ANSWER</span><h2>Ready to sharpen your clinical reasoning?</h2><p>Start a mixed block or focus on a specific specialty. Your answers and bookmarks are saved in this browser.</p><div class="feature-row"><div class="feature"><b id="total">30</b><span>Questions loaded</span></div><div class="feature"><b>5 choices</b><span>Single best answer</span></div><div class="feature"><b>Review</b><span>Explanations & takeaways</span></div></div><div class="disclaimer">Independent educational project. Not affiliated with UWorld, NBME or USMLE. Questions are original and should be checked against current clinical guidance.</div></div><div id="questionView" class="hidden"></div></section></div><div class="footer">openQbank · Independent educational project · Not affiliated with UWorld, NBME or USMLE.</div></main>
+
+<div class="lab-overlay hidden" id="labOverlay" role="dialog" aria-modal="true" aria-labelledby="labTitle">
+ <section class="lab-modal">
+  <div class="lab-head"><div><div class="lab-kicker">quick reference · usmle step 2 ck</div><h2 id="labTitle">laboratory values</h2><p>NBME reference intervals · conventional and SI units</p></div><button class="lab-close" id="labClose" aria-label="Close laboratory values">×</button></div>
+  <input class="lab-search" id="labSearch" type="search" placeholder="Search e.g. sodium, haemoglobin, TSH…" autocomplete="off">
+  <div class="lab-cats" id="labCats"></div>
+  <div class="lab-table-wrap"><table class="lab-table"><thead><tr><th>Test</th><th>Reference range</th><th>SI interval</th></tr></thead><tbody id="labRows"></tbody></table></div>
+  <p class="lab-foot">Reference intervals are those published by NBME. Actual laboratory ranges can vary by laboratory, assay, age and clinical context. Use the range supplied in a question when one is provided. <a href="https://www.nbme.org/laboratory-values/" target="_blank" rel="noopener">NBME source ↗</a></p>
+ </section>
+</div>
+
 <script>
 let bank=[],session=[],idx=0,mode='tutor',locked=false,answers=JSON.parse(localStorage.getItem('oq_answers')||'{}'),bookmarks=JSON.parse(localStorage.getItem('oq_bookmarks')||'[]'),incorrect=JSON.parse(localStorage.getItem('oq_incorrect')||'[]'),blockAnswers=[];
 const $=id=>document.getElementById(id);
@@ -96,6 +144,77 @@ async function loadDistribution(q,selected){
     panel.innerHTML=`<h3>Answer distribution</h3><p class="distribution-note">${total.toLocaleString()} submitted ${total===1?'response':'responses'} · Percentages may not total 100% due to rounding. Based on openQbank learners.</p>${counts.map((n,i)=>`<div class="dist-row ${i===q.answer?'correct':''} ${i===selected?'selected':''}"><span class="dist-letter">${'ABCDE'[i]}${i===q.answer?' ✓':''}</span><div class="dist-track"><div class="dist-fill" style="width:${pct[i]}%"></div></div><span class="dist-percent">${pct[i]}%</span></div>`).join('')}`;
   }catch(err){panel.innerHTML='<h3>Answer distribution</h3><p class="distribution-note">Statistics could not be loaded yet. Please try again later.</p>';console.error(err)}
 }
+
+
+const labData=[
+{c:"general chemistry",n:"Sodium (Na⁺)",r:"136–146 mEq/L",si:"136–146 mmol/L"},
+{c:"general chemistry",n:"Potassium (K⁺)",r:"3.5–5.0 mEq/L",si:"3.5–5.0 mmol/L"},
+{c:"general chemistry",n:"Chloride (Cl⁻)",r:"95–105 mEq/L",si:"95–105 mmol/L"},
+{c:"general chemistry",n:"Bicarbonate (HCO₃⁻)",r:"22–28 mEq/L",si:"22–28 mmol/L"},
+{c:"general chemistry",n:"Urea nitrogen (BUN)",r:"7–18 mg/dL",si:"2.5–6.4 mmol/L"},
+{c:"general chemistry",n:"Creatinine",r:"0.6–1.2 mg/dL",si:"53–106 µmol/L"},
+{c:"general chemistry",n:"Glucose",r:"Fasting: 70–100 mg/dL; random: <140 mg/dL",si:"3.8–5.6 mmol/L; random <7.77 mmol/L"},
+{c:"general chemistry",n:"Calcium",r:"8.4–10.2 mg/dL",si:"2.1–2.6 mmol/L"},
+{c:"general chemistry",n:"Magnesium",r:"1.5–2.0 mg/dL",si:"0.75–1.0 mmol/L"},
+{c:"general chemistry",n:"Phosphorus",r:"3.0–4.5 mg/dL",si:"1.0–1.5 mmol/L"},
+{c:"hepatic & pancreatic",n:"ALT",r:"10–40 U/L",si:"10–40 U/L"},
+{c:"hepatic & pancreatic",n:"AST",r:"12–38 U/L",si:"12–38 U/L"},
+{c:"hepatic & pancreatic",n:"Alkaline phosphatase",r:"25–100 U/L",si:"25–100 U/L"},
+{c:"hepatic & pancreatic",n:"Total bilirubin",r:"0.1–1.0 mg/dL",si:"2–17 µmol/L"},
+{c:"hepatic & pancreatic",n:"Direct bilirubin",r:"0.0–0.3 mg/dL",si:"0–5 µmol/L"},
+{c:"hepatic & pancreatic",n:"Albumin",r:"3.5–5.5 g/dL",si:"35–55 g/L"},
+{c:"hepatic & pancreatic",n:"Amylase",r:"25–125 U/L",si:"25–125 U/L"},
+{c:"hepatic & pancreatic",n:"Lipase",r:"13–60 U/L",si:"13–60 U/L"},
+{c:"haematology",n:"Haemoglobin (male)",r:"13.5–17.5 g/dL",si:"135–175 g/L"},
+{c:"haematology",n:"Haemoglobin (female)",r:"12.0–16.0 g/dL",si:"120–160 g/L"},
+{c:"haematology",n:"Haematocrit (male)",r:"41%–53%",si:"0.41–0.53"},
+{c:"haematology",n:"Haematocrit (female)",r:"36%–46%",si:"0.36–0.46"},
+{c:"haematology",n:"MCV",r:"80–100 fL",si:"80–100 fL"},
+{c:"haematology",n:"MCH",r:"25–35 pg/cell",si:"0.39–0.54 fmol/cell"},
+{c:"haematology",n:"MCHC",r:"31%–36%",si:"4.8–5.6 mmol Hb/L"},
+{c:"haematology",n:"WBC",r:"4,500–11,000/mm³",si:"4.5–11.0 × 10⁹/L"},
+{c:"haematology",n:"Platelets",r:"150,000–400,000/mm³",si:"150–400 × 10⁹/L"},
+{c:"haematology",n:"Reticulocyte count",r:"0.5%–1.5%",si:"0.005–0.015"},
+{c:"haematology",n:"Ferritin (male)",r:"20–250 ng/mL",si:"20–250 µg/L"},
+{c:"haematology",n:"Ferritin (female)",r:"10–120 ng/mL",si:"10–120 µg/L"},
+{c:"coagulation",n:"PT",r:"11–15 seconds",si:"11–15 seconds"},
+{c:"coagulation",n:"aPTT",r:"25–40 seconds",si:"25–40 seconds"},
+{c:"coagulation",n:"D-dimer",r:"≤250 ng/mL",si:"≤1.4 nmol/L"},
+{c:"blood gases",n:"Arterial pH",r:"7.35–7.45",si:"[H⁺] 36–44 nmol/L"},
+{c:"blood gases",n:"PaO₂ (room air)",r:"75–105 mm Hg",si:"10.0–14.0 kPa"},
+{c:"blood gases",n:"PaCO₂ (room air)",r:"33–45 mm Hg",si:"4.4–5.9 kPa"},
+{c:"endocrine",n:"TSH",r:"0.4–4.0 µU/mL",si:"0.4–4.0 mIU/L"},
+{c:"endocrine",n:"Free T₄",r:"0.9–1.7 ng/dL",si:"12.0–21.9 pmol/L"},
+{c:"endocrine",n:"Cortisol (0800 h)",r:"5–23 µg/dL",si:"138–635 nmol/L"},
+{c:"endocrine",n:"Prolactin (male)",r:"<17 ng/mL",si:"<17 µg/L"},
+{c:"endocrine",n:"Prolactin (female)",r:"<25 ng/mL",si:"<25 µg/L"},
+{c:"endocrine",n:"Intact PTH",r:"10–60 pg/mL",si:"10–60 ng/L"},
+{c:"csf",n:"CSF cell count",r:"0–5/mm³",si:"0–5 × 10⁶/L"},
+{c:"csf",n:"CSF glucose",r:"40–70 mg/dL",si:"2.2–3.9 mmol/L"},
+{c:"csf",n:"CSF total protein",r:"<40 mg/dL",si:"<0.40 g/L"},
+{c:"csf",n:"CSF opening pressure",r:"70–180 mm H₂O",si:"70–180 mm H₂O"},
+{c:"urine",n:"Urine total protein",r:"<150 mg/24 h",si:"<0.15 g/24 h"},
+{c:"urine",n:"Urine osmolality",r:"50–1200 mOsmol/kg H₂O",si:"50–1200 mOsmol/kg H₂O"},
+{c:"other",n:"Troponin I",r:"≤0.04 ng/mL",si:"≤0.04 µg/L"},
+{c:"other",n:"Serum osmolality",r:"275–295 mOsmol/kg H₂O",si:"275–295 mOsmol/kg H₂O"},
+{c:"other",n:"HbA1c",r:"≤6%",si:"≤42 mmol/mol"}
+];
+let activeLabCategory="all";
+function renderLabs(){
+ const q=($("labSearch").value||"").toLowerCase().trim();
+ const rows=labData.filter(x=>(activeLabCategory==="all"||x.c===activeLabCategory)&&(!q||(x.n+" "+x.c+" "+x.r+" "+x.si).toLowerCase().includes(q)));
+ $("labRows").innerHTML=rows.length?rows.map(x=>`<tr><td>${x.n}</td><td>${x.r}</td><td>${x.si}</td></tr>`).join(""):`<tr><td colspan="3">No matching reference values.</td></tr>`;
+}
+function openLabs(){ $("labOverlay").classList.remove("hidden"); $("labSearch").value="";activeLabCategory="all";renderLabCategories();renderLabs();$("labSearch").focus(); }
+function renderLabCategories(){
+ const cats=["all",...new Set(labData.map(x=>x.c))];
+ $("labCats").innerHTML=cats.map(c=>`<button class="lab-cat ${c===activeLabCategory?"active":""}" data-cat="${c}">${c}</button>`).join("");
+ $("labCats").querySelectorAll("button").forEach(b=>b.onclick=()=>{activeLabCategory=b.dataset.cat;renderLabCategories();renderLabs()});
+}
+$("labOpen").onclick=openLabs;$("labClose").onclick=()=>$("labOverlay").classList.add("hidden");
+$("labOverlay").addEventListener("click",e=>{if(e.target===$("labOverlay"))$("labOverlay").classList.add("hidden")});
+$("labSearch").addEventListener("input",renderLabs);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("labOverlay").classList.add("hidden")});
 
 const themeToggle=$('themeToggle');function applyTheme(theme){document.documentElement.dataset.theme=theme;localStorage.setItem('oq_theme',theme);themeToggle.textContent=theme==='dark'?'Light mode':'Dark mode';document.querySelector('meta[name="theme-color"]').content=theme==='dark'?'#0d0f12':'#eceae3'}applyTheme(localStorage.getItem('oq_theme')||'dark');themeToggle.onclick=()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
 fetch('questions.json').then(r=>{if(!r.ok)throw Error('Could not fetch questions.json');return r.json()}).then(data=>{bank=data;$('total').textContent=bank.length;[...new Set(bank.map(q=>q.system))].sort().forEach(s=>{let o=document.createElement('option');o.value=s;o.textContent=s;$('system').appendChild(o)});updateStats()}).catch(()=>{$('home').innerHTML='<h2>Question data could not load</h2><p class="muted">Check that questions.json is in the same folder as index.html.</p>'});
