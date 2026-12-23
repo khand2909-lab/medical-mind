@@ -5576,5 +5576,1505 @@
     "notebook_note": "Breast cancer treatment is biologically and anatomically risk-adapted.",
     "assessment_skill": "diagnostic reasoning",
     "source_note": "Original question developed from broad topic and assessment-skill inspiration; not copied from NBME material."
+  },
+  {
+    "id": "S2-131",
+    "system": "Cardiology",
+    "topic": "Aortic stenosis",
+    "difficulty": "Medium",
+    "question": "A 78-year-old man has exertional syncope and progressive dyspnoea. Examination reveals a harsh ejection systolic murmur radiating to the carotids. Echocardiography shows severe aortic stenosis with preserved ejection fraction. Which intervention offers definitive treatment?",
+    "options": [
+      " 시작 medical therapy with a loop diuretic",
+      "Transcatheter or surgical aortic valve replacement",
+      "Long-term anticoagulation",
+      "Coronary artery bypass grafting alone",
+      "Annual exercise stress testing"
+    ],
+    "answer": 1,
+    "explanation": "Symptomatic severe aortic stenosis is an indication for aortic valve replacement. Medical therapy does not correct the fixed outflow obstruction.",
+    "distractors": [
+      " 시작 medical therapy with a loop diuretic is not the best choice in this clinical scenario. Symptomatic severe aortic stenosis is an indication for aortic valve replacement.",
+      "Correct. Symptomatic severe aortic stenosis is an indication for aortic valve replacement.",
+      "Long-term anticoagulation is not the best choice in this clinical scenario. Symptomatic severe aortic stenosis is an indication for aortic valve replacement.",
+      "Coronary artery bypass grafting alone is not the best choice in this clinical scenario. Symptomatic severe aortic stenosis is an indication for aortic valve replacement.",
+      "Annual exercise stress testing is not the best choice in this clinical scenario. Symptomatic severe aortic stenosis is an indication for aortic valve replacement."
+    ],
+    "takeaway": "Symptomatic severe aortic stenosis requires valve replacement.",
+    "objective": "Recognise and manage aortic stenosis in a clinical setting.",
+    "tags": [
+      "cardiology",
+      "aortic-stenosis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-132",
+    "system": "Cardiology",
+    "topic": "Atrial fibrillation with instability",
+    "difficulty": "Easy",
+    "question": "A 69-year-old woman presents with palpitations, chest discomfort and confusion. ECG shows atrial fibrillation with a ventricular rate of 170/min. Blood pressure is 76/42 mm Hg. What is the most appropriate immediate management?",
+    "options": [
+      "Intravenous digoxin",
+      "Oral bisoprolol",
+      "Synchronous electrical cardioversion",
+      "Wait for spontaneous conversion",
+      "Intravenous amiodarone after anticoagulation"
+    ],
+    "answer": 2,
+    "explanation": "Haemodynamic instability attributable to atrial fibrillation requires immediate synchronised cardioversion. Do not delay for anticoagulation.",
+    "distractors": [
+      "Intravenous digoxin is not the best choice in this clinical scenario. Haemodynamic instability attributable to atrial fibrillation requires immediate synchronised cardioversion.",
+      "Oral bisoprolol is not the best choice in this clinical scenario. Haemodynamic instability attributable to atrial fibrillation requires immediate synchronised cardioversion.",
+      "Correct. Haemodynamic instability attributable to atrial fibrillation requires immediate synchronised cardioversion.",
+      "Wait for spontaneous conversion is not the best choice in this clinical scenario. Haemodynamic instability attributable to atrial fibrillation requires immediate synchronised cardioversion.",
+      "Intravenous amiodarone after anticoagulation is not the best choice in this clinical scenario. Haemodynamic instability attributable to atrial fibrillation requires immediate synchronised cardioversion."
+    ],
+    "takeaway": "Unstable tachyarrhythmia: synchronised cardioversion.",
+    "objective": "Recognise and manage atrial fibrillation with instability in a clinical setting.",
+    "tags": [
+      "cardiology",
+      "atrial-fibrillation-with-instability",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-133",
+    "system": "Cardiology",
+    "topic": "Infective endocarditis",
+    "difficulty": "Medium",
+    "question": "A 42-year-old man who injects drugs presents with fever and pleuritic chest pain. There is a new pansystolic murmur at the lower left sternal edge. Blood cultures are obtained. Which organism is most likely?",
+    "options": [
+      "Staphylococcus aureus",
+      "Streptococcus gallolyticus",
+      "Enterococcus faecalis",
+      "Viridans streptococci",
+      "HACEK organisms"
+    ],
+    "answer": 0,
+    "explanation": "Staphylococcus aureus is a major cause of acute infective endocarditis in people who inject drugs and commonly affects the tricuspid valve.",
+    "distractors": [
+      "Correct. Staphylococcus aureus is a major cause of acute infective endocarditis in people who inject drugs and commonly affects the tricuspid valve.",
+      "Streptococcus gallolyticus is not the best choice in this clinical scenario. Staphylococcus aureus is a major cause of acute infective endocarditis in people who inject drugs and commonly affects the tricuspid valve.",
+      "Enterococcus faecalis is not the best choice in this clinical scenario. Staphylococcus aureus is a major cause of acute infective endocarditis in people who inject drugs and commonly affects the tricuspid valve.",
+      "Viridans streptococci is not the best choice in this clinical scenario. Staphylococcus aureus is a major cause of acute infective endocarditis in people who inject drugs and commonly affects the tricuspid valve.",
+      "HACEK organisms is not the best choice in this clinical scenario. Staphylococcus aureus is a major cause of acute infective endocarditis in people who inject drugs and commonly affects the tricuspid valve."
+    ],
+    "takeaway": "Right-sided infective endocarditis in people who inject drugs is commonly due to S. aureus.",
+    "objective": "Recognise and manage infective endocarditis in a clinical setting.",
+    "tags": [
+      "cardiology",
+      "infective-endocarditis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-134",
+    "system": "Cardiology",
+    "topic": "Pericardial tamponade",
+    "difficulty": "Medium",
+    "question": "A 55-year-old woman with metastatic breast cancer develops worsening breathlessness. She is tachycardic and hypotensive, with raised JVP and muffled heart sounds. Bedside echocardiography shows a large pericardial effusion with right ventricular diastolic collapse. What is the next step?",
+    "options": [
+      "High-dose intravenous furosemide",
+      "Urgent pericardiocentesis",
+      "Start a beta blocker",
+      "CT pulmonary angiography",
+      "Observe with repeat echocardiography in 24 hours"
+    ],
+    "answer": 1,
+    "explanation": "This is cardiac tamponade with haemodynamic compromise. Urgent drainage of the pericardial fluid is required.",
+    "distractors": [
+      "High-dose intravenous furosemide is not the best choice in this clinical scenario. This is cardiac tamponade with haemodynamic compromise.",
+      "Correct. This is cardiac tamponade with haemodynamic compromise.",
+      "Start a beta blocker is not the best choice in this clinical scenario. This is cardiac tamponade with haemodynamic compromise.",
+      "CT pulmonary angiography is not the best choice in this clinical scenario. This is cardiac tamponade with haemodynamic compromise.",
+      "Observe with repeat echocardiography in 24 hours is not the best choice in this clinical scenario. This is cardiac tamponade with haemodynamic compromise."
+    ],
+    "takeaway": "Tamponade with instability requires urgent pericardial drainage.",
+    "objective": "Recognise and manage pericardial tamponade in a clinical setting.",
+    "tags": [
+      "cardiology",
+      "pericardial-tamponade",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-135",
+    "system": "Cardiology",
+    "topic": "Heart failure with reduced ejection fraction",
+    "difficulty": "Medium",
+    "question": "A 61-year-old man with symptomatic heart failure has an ejection fraction of 30%. He is euvolaemic and has normal renal function and potassium. Which medication should be added to improve prognosis if not contraindicated?",
+    "options": [
+      "Verapamil",
+      "Diltiazem",
+      "Spironolactone",
+      "Ibuprofen",
+      "Doxazosin"
+    ],
+    "answer": 2,
+    "explanation": "A mineralocorticoid receptor antagonist reduces mortality and hospitalisation in eligible patients with HFrEF. Monitor potassium and renal function.",
+    "distractors": [
+      "Verapamil is not the best choice in this clinical scenario. A mineralocorticoid receptor antagonist reduces mortality and hospitalisation in eligible patients with HFrEF.",
+      "Diltiazem is not the best choice in this clinical scenario. A mineralocorticoid receptor antagonist reduces mortality and hospitalisation in eligible patients with HFrEF.",
+      "Correct. A mineralocorticoid receptor antagonist reduces mortality and hospitalisation in eligible patients with HFrEF.",
+      "Ibuprofen is not the best choice in this clinical scenario. A mineralocorticoid receptor antagonist reduces mortality and hospitalisation in eligible patients with HFrEF.",
+      "Doxazosin is not the best choice in this clinical scenario. A mineralocorticoid receptor antagonist reduces mortality and hospitalisation in eligible patients with HFrEF."
+    ],
+    "takeaway": "Guideline-directed HFrEF therapy includes an MRA when renal function and potassium permit.",
+    "objective": "Recognise and manage heart failure with reduced ejection fraction in a clinical setting.",
+    "tags": [
+      "cardiology",
+      "heart-failure-with-reduced-ejection-fraction",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-136",
+    "system": "Respiratory",
+    "topic": "Pulmonary embolism in pregnancy",
+    "difficulty": "Medium",
+    "question": "A 29-year-old woman at 28 weeks' gestation presents with sudden dyspnoea and pleuritic chest pain. She is haemodynamically stable but has unilateral calf swelling. Clinical assessment suggests pulmonary embolism. Which anticoagulant is preferred during pregnancy?",
+    "options": [
+      "Warfarin",
+      "Direct oral anticoagulant",
+      "Therapeutic low-molecular-weight heparin",
+      "Aspirin",
+      "No anticoagulation until after delivery"
+    ],
+    "answer": 2,
+    "explanation": "LMWH is the preferred treatment for acute venous thromboembolism in pregnancy. Warfarin and DOACs are generally avoided during pregnancy.",
+    "distractors": [
+      "Warfarin is not the best choice in this clinical scenario. LMWH is the preferred treatment for acute venous thromboembolism in pregnancy.",
+      "Direct oral anticoagulant is not the best choice in this clinical scenario. LMWH is the preferred treatment for acute venous thromboembolism in pregnancy.",
+      "Correct. LMWH is the preferred treatment for acute venous thromboembolism in pregnancy.",
+      "Aspirin is not the best choice in this clinical scenario. LMWH is the preferred treatment for acute venous thromboembolism in pregnancy.",
+      "No anticoagulation until after delivery is not the best choice in this clinical scenario. LMWH is the preferred treatment for acute venous thromboembolism in pregnancy."
+    ],
+    "takeaway": "Treat pregnancy-associated VTE with therapeutic LMWH.",
+    "objective": "Recognise and manage pulmonary embolism in pregnancy in a clinical setting.",
+    "tags": [
+      "respiratory",
+      "pulmonary-embolism-in-pregnancy",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-137",
+    "system": "Respiratory",
+    "topic": "COPD exacerbation",
+    "difficulty": "Easy",
+    "question": "A 72-year-old man with COPD presents with increased sputum volume, purulence and breathlessness. Oxygen saturation is 86% on air. He is alert. What oxygen saturation target is most appropriate while awaiting blood gas results?",
+    "options": [
+      "100%",
+      "94–98%",
+      "88–92%",
+      "80–85%",
+      "No supplemental oxygen"
+    ],
+    "answer": 2,
+    "explanation": "Patients at risk of hypercapnic respiratory failure should initially receive controlled oxygen targeting 88–92%, pending blood gas assessment.",
+    "distractors": [
+      "100% is not the best choice in this clinical scenario. Patients at risk of hypercapnic respiratory failure should initially receive controlled oxygen targeting 88–92%, pending blood gas assessment.",
+      "94–98% is not the best choice in this clinical scenario. Patients at risk of hypercapnic respiratory failure should initially receive controlled oxygen targeting 88–92%, pending blood gas assessment.",
+      "Correct. Patients at risk of hypercapnic respiratory failure should initially receive controlled oxygen targeting 88–92%, pending blood gas assessment.",
+      "80–85% is not the best choice in this clinical scenario. Patients at risk of hypercapnic respiratory failure should initially receive controlled oxygen targeting 88–92%, pending blood gas assessment.",
+      "No supplemental oxygen is not the best choice in this clinical scenario. Patients at risk of hypercapnic respiratory failure should initially receive controlled oxygen targeting 88–92%, pending blood gas assessment."
+    ],
+    "takeaway": "Use controlled oxygen, usually targeting 88–92%, in COPD patients at risk of hypercapnia.",
+    "objective": "Recognise and manage copd exacerbation in a clinical setting.",
+    "tags": [
+      "respiratory",
+      "copd-exacerbation",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-138",
+    "system": "Respiratory",
+    "topic": "Community-acquired pneumonia",
+    "difficulty": "Easy",
+    "question": "A 67-year-old woman presents with fever, productive cough and a new right lower-lobe infiltrate. She is confused, has a respiratory rate of 32/min and blood pressure of 88/54 mm Hg. Which is the most appropriate disposition?",
+    "options": [
+      "Discharge with oral antibiotics",
+      "Routine outpatient review in 48 hours",
+      "Urgent hospital admission and sepsis assessment",
+      "Treat with inhaled bronchodilator only",
+      "Delay antibiotics until sputum culture returns"
+    ],
+    "answer": 2,
+    "explanation": "Confusion, tachypnoea and hypotension indicate severe pneumonia and possible sepsis. She requires urgent hospital treatment; investigations should not delay antibiotics when indicated.",
+    "distractors": [
+      "Discharge with oral antibiotics is not the best choice in this clinical scenario. Confusion, tachypnoea and hypotension indicate severe pneumonia and possible sepsis.",
+      "Routine outpatient review in 48 hours is not the best choice in this clinical scenario. Confusion, tachypnoea and hypotension indicate severe pneumonia and possible sepsis.",
+      "Correct. Confusion, tachypnoea and hypotension indicate severe pneumonia and possible sepsis.",
+      "Treat with inhaled bronchodilator only is not the best choice in this clinical scenario. Confusion, tachypnoea and hypotension indicate severe pneumonia and possible sepsis.",
+      "Delay antibiotics until sputum culture returns is not the best choice in this clinical scenario. Confusion, tachypnoea and hypotension indicate severe pneumonia and possible sepsis."
+    ],
+    "takeaway": "Physiological instability in pneumonia mandates urgent hospital assessment and treatment.",
+    "objective": "Recognise and manage community-acquired pneumonia in a clinical setting.",
+    "tags": [
+      "respiratory",
+      "community-acquired-pneumonia",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-139",
+    "system": "Respiratory",
+    "topic": "Asthma exacerbation",
+    "difficulty": "Medium",
+    "question": "A 24-year-old woman with asthma is unable to complete sentences and has oxygen saturation of 91% on air. Peak expiratory flow is 35% of predicted. Which treatment should be given promptly alongside oxygen as required?",
+    "options": [
+      "Oral antihistamine alone",
+      "Repeated inhaled or nebulised salbutamol with ipratropium and systemic corticosteroid",
+      "Long-acting beta agonist alone",
+      "Antibiotics routinely",
+      "Discharge after one bronchodilator dose"
+    ],
+    "answer": 1,
+    "explanation": "This is an acute severe asthma attack. Give repeated inhaled short-acting beta agonist, add ipratropium in severe attacks, and administer systemic corticosteroids; assess response closely.",
+    "distractors": [
+      "Oral antihistamine alone is not the best choice in this clinical scenario. This is an acute severe asthma attack.",
+      "Correct. This is an acute severe asthma attack.",
+      "Long-acting beta agonist alone is not the best choice in this clinical scenario. This is an acute severe asthma attack.",
+      "Antibiotics routinely is not the best choice in this clinical scenario. This is an acute severe asthma attack.",
+      "Discharge after one bronchodilator dose is not the best choice in this clinical scenario. This is an acute severe asthma attack."
+    ],
+    "takeaway": "Acute severe asthma requires rapid bronchodilation and early systemic corticosteroids.",
+    "objective": "Recognise and manage asthma exacerbation in a clinical setting.",
+    "tags": [
+      "respiratory",
+      "asthma-exacerbation",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-140",
+    "system": "Respiratory",
+    "topic": "Tension pneumothorax",
+    "difficulty": "Easy",
+    "question": "A 31-year-old man becomes acutely hypoxic and hypotensive after insertion of a central venous catheter. He has absent breath sounds on the right and tracheal deviation to the left. What is the immediate action?",
+    "options": [
+      "Wait for chest radiograph",
+      "Needle or finger thoracostomy followed by chest drain",
+      "CT chest",
+      "High-flow oxygen and observation only",
+      "Thoracic ultrasound before intervention"
+    ],
+    "answer": 1,
+    "explanation": "The clinical diagnosis is tension pneumothorax. Immediate decompression must not be delayed for imaging, followed by definitive chest drainage.",
+    "distractors": [
+      "Wait for chest radiograph is not the best choice in this clinical scenario. The clinical diagnosis is tension pneumothorax.",
+      "Correct. The clinical diagnosis is tension pneumothorax.",
+      "CT chest is not the best choice in this clinical scenario. The clinical diagnosis is tension pneumothorax.",
+      "High-flow oxygen and observation only is not the best choice in this clinical scenario. The clinical diagnosis is tension pneumothorax.",
+      "Thoracic ultrasound before intervention is not the best choice in this clinical scenario. The clinical diagnosis is tension pneumothorax."
+    ],
+    "takeaway": "Treat suspected tension pneumothorax immediately; do not wait for imaging.",
+    "objective": "Recognise and manage tension pneumothorax in a clinical setting.",
+    "tags": [
+      "respiratory",
+      "tension-pneumothorax",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-141",
+    "system": "Gastroenterology",
+    "topic": "Acute variceal bleeding",
+    "difficulty": "Hard",
+    "question": "A 54-year-old man with cirrhosis presents with large-volume haematemesis. After initial resuscitation, which combination is most appropriate while arranging urgent endoscopy?",
+    "options": [
+      "Proton pump inhibitor alone",
+      "Terlipressin and prophylactic antibiotics",
+      "Warfarin reversal and aspirin",
+      "Oral propranolol only",
+      "Lactulose and elective endoscopy"
+    ],
+    "answer": 1,
+    "explanation": "Suspected acute variceal haemorrhage is treated with vasoactive therapy such as terlipressin and antibiotic prophylaxis, alongside resuscitation and urgent endoscopic therapy.",
+    "distractors": [
+      "Proton pump inhibitor alone is not the best choice in this clinical scenario. Suspected acute variceal haemorrhage is treated with vasoactive therapy such as terlipressin and antibiotic prophylaxis, alongside resuscitation and urgent endoscopic therapy.",
+      "Correct. Suspected acute variceal haemorrhage is treated with vasoactive therapy such as terlipressin and antibiotic prophylaxis, alongside resuscitation and urgent endoscopic therapy.",
+      "Warfarin reversal and aspirin is not the best choice in this clinical scenario. Suspected acute variceal haemorrhage is treated with vasoactive therapy such as terlipressin and antibiotic prophylaxis, alongside resuscitation and urgent endoscopic therapy.",
+      "Oral propranolol only is not the best choice in this clinical scenario. Suspected acute variceal haemorrhage is treated with vasoactive therapy such as terlipressin and antibiotic prophylaxis, alongside resuscitation and urgent endoscopic therapy.",
+      "Lactulose and elective endoscopy is not the best choice in this clinical scenario. Suspected acute variceal haemorrhage is treated with vasoactive therapy such as terlipressin and antibiotic prophylaxis, alongside resuscitation and urgent endoscopic therapy."
+    ],
+    "takeaway": "Suspected variceal bleeding: vasoactive drug, antibiotics, resuscitation and urgent endoscopy.",
+    "objective": "Recognise and manage acute variceal bleeding in a clinical setting.",
+    "tags": [
+      "gastroenterology",
+      "acute-variceal-bleeding",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-142",
+    "system": "Gastroenterology",
+    "topic": "Spontaneous bacterial peritonitis",
+    "difficulty": "Medium",
+    "question": "A 60-year-old man with decompensated cirrhosis is admitted with fever and abdominal discomfort. Ascitic fluid neutrophil count is 420 cells/mm³. What is the most appropriate treatment?",
+    "options": [
+      "Wait for culture before treating",
+      "Empirical intravenous third-generation cephalosporin",
+      "Oral metronidazole alone",
+      "Immediate laparotomy in all cases",
+      "High-dose diuretics"
+    ],
+    "answer": 1,
+    "explanation": "An ascitic neutrophil count of at least 250 cells/mm³ establishes spontaneous bacterial peritonitis and warrants prompt empirical antibiotics.",
+    "distractors": [
+      "Wait for culture before treating is not the best choice in this clinical scenario. An ascitic neutrophil count of at least 250 cells/mm³ establishes spontaneous bacterial peritonitis and warrants prompt empirical antibiotics.",
+      "Correct. An ascitic neutrophil count of at least 250 cells/mm³ establishes spontaneous bacterial peritonitis and warrants prompt empirical antibiotics.",
+      "Oral metronidazole alone is not the best choice in this clinical scenario. An ascitic neutrophil count of at least 250 cells/mm³ establishes spontaneous bacterial peritonitis and warrants prompt empirical antibiotics.",
+      "Immediate laparotomy in all cases is not the best choice in this clinical scenario. An ascitic neutrophil count of at least 250 cells/mm³ establishes spontaneous bacterial peritonitis and warrants prompt empirical antibiotics.",
+      "High-dose diuretics is not the best choice in this clinical scenario. An ascitic neutrophil count of at least 250 cells/mm³ establishes spontaneous bacterial peritonitis and warrants prompt empirical antibiotics."
+    ],
+    "takeaway": "Ascitic PMN ≥250 cells/mm³: treat as spontaneous bacterial peritonitis.",
+    "objective": "Recognise and manage spontaneous bacterial peritonitis in a clinical setting.",
+    "tags": [
+      "gastroenterology",
+      "spontaneous-bacterial-peritonitis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-143",
+    "system": "Gastroenterology",
+    "topic": "Acute pancreatitis",
+    "difficulty": "Easy",
+    "question": "A 46-year-old woman presents with severe epigastric pain radiating to the back and a lipase level six times the upper limit of normal. She is haemodynamically stable. Which initial management is most appropriate?",
+    "options": [
+      "Routine prophylactic antibiotics",
+      "Early intravenous fluids, analgesia and oral feeding as tolerated",
+      "Immediate ERCP in every patient",
+      "Total parenteral nutrition",
+      "Urgent pancreatic surgery"
+    ],
+    "answer": 1,
+    "explanation": "Initial management is supportive, including appropriate intravenous crystalloid, analgesia and early oral/enteral nutrition as tolerated. Antibiotics are not routine without infection.",
+    "distractors": [
+      "Routine prophylactic antibiotics is not the best choice in this clinical scenario. Initial management is supportive, including appropriate intravenous crystalloid, analgesia and early oral/enteral nutrition as tolerated.",
+      "Correct. Initial management is supportive, including appropriate intravenous crystalloid, analgesia and early oral/enteral nutrition as tolerated.",
+      "Immediate ERCP in every patient is not the best choice in this clinical scenario. Initial management is supportive, including appropriate intravenous crystalloid, analgesia and early oral/enteral nutrition as tolerated.",
+      "Total parenteral nutrition is not the best choice in this clinical scenario. Initial management is supportive, including appropriate intravenous crystalloid, analgesia and early oral/enteral nutrition as tolerated.",
+      "Urgent pancreatic surgery is not the best choice in this clinical scenario. Initial management is supportive, including appropriate intravenous crystalloid, analgesia and early oral/enteral nutrition as tolerated."
+    ],
+    "takeaway": "Acute pancreatitis is initially managed supportively; feed early as tolerated.",
+    "objective": "Recognise and manage acute pancreatitis in a clinical setting.",
+    "tags": [
+      "gastroenterology",
+      "acute-pancreatitis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-144",
+    "system": "Gastroenterology",
+    "topic": "Ulcerative colitis",
+    "difficulty": "Medium",
+    "question": "A 25-year-old woman with known ulcerative colitis has bloody diarrhoea, fever and tachycardia. Abdominal radiograph shows transverse colonic dilatation of 7 cm. What complication is most concerning?",
+    "options": [
+      "Small bowel volvulus",
+      "Toxic megacolon",
+      "Achalasia",
+      "Pyloric stenosis",
+      "Intussusception"
+    ],
+    "answer": 1,
+    "explanation": "Systemic toxicity with colonic dilatation in severe colitis indicates toxic megacolon, a life-threatening complication requiring urgent multidisciplinary management.",
+    "distractors": [
+      "Small bowel volvulus is not the best choice in this clinical scenario. Systemic toxicity with colonic dilatation in severe colitis indicates toxic megacolon, a life-threatening complication requiring urgent multidisciplinary management.",
+      "Correct. Systemic toxicity with colonic dilatation in severe colitis indicates toxic megacolon, a life-threatening complication requiring urgent multidisciplinary management.",
+      "Achalasia is not the best choice in this clinical scenario. Systemic toxicity with colonic dilatation in severe colitis indicates toxic megacolon, a life-threatening complication requiring urgent multidisciplinary management.",
+      "Pyloric stenosis is not the best choice in this clinical scenario. Systemic toxicity with colonic dilatation in severe colitis indicates toxic megacolon, a life-threatening complication requiring urgent multidisciplinary management.",
+      "Intussusception is not the best choice in this clinical scenario. Systemic toxicity with colonic dilatation in severe colitis indicates toxic megacolon, a life-threatening complication requiring urgent multidisciplinary management."
+    ],
+    "takeaway": "Severe colitis plus colonic dilatation and systemic toxicity suggests toxic megacolon.",
+    "objective": "Recognise and manage ulcerative colitis in a clinical setting.",
+    "tags": [
+      "gastroenterology",
+      "ulcerative-colitis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-145",
+    "system": "Gastroenterology",
+    "topic": "Coeliac disease",
+    "difficulty": "Easy",
+    "question": "A 19-year-old woman has chronic diarrhoea, iron-deficiency anaemia and weight loss. She continues to eat gluten. Which is the most appropriate initial serological test?",
+    "options": [
+      "Anti-mitochondrial antibody",
+      "IgA tissue transglutaminase with total IgA",
+      "p-ANCA",
+      "Anti-CCP",
+      "Serum gastrin"
+    ],
+    "answer": 1,
+    "explanation": "IgA tissue transglutaminase is the preferred initial test, accompanied by total IgA to identify IgA deficiency. Gluten should remain in the diet until diagnostic testing is complete.",
+    "distractors": [
+      "Anti-mitochondrial antibody is not the best choice in this clinical scenario. IgA tissue transglutaminase is the preferred initial test, accompanied by total IgA to identify IgA deficiency.",
+      "Correct. IgA tissue transglutaminase is the preferred initial test, accompanied by total IgA to identify IgA deficiency.",
+      "p-ANCA is not the best choice in this clinical scenario. IgA tissue transglutaminase is the preferred initial test, accompanied by total IgA to identify IgA deficiency.",
+      "Anti-CCP is not the best choice in this clinical scenario. IgA tissue transglutaminase is the preferred initial test, accompanied by total IgA to identify IgA deficiency.",
+      "Serum gastrin is not the best choice in this clinical scenario. IgA tissue transglutaminase is the preferred initial test, accompanied by total IgA to identify IgA deficiency."
+    ],
+    "takeaway": "Screen for coeliac disease with IgA tTG and total IgA while eating gluten.",
+    "objective": "Recognise and manage coeliac disease in a clinical setting.",
+    "tags": [
+      "gastroenterology",
+      "coeliac-disease",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-146",
+    "system": "Endocrinology",
+    "topic": "Adrenal crisis",
+    "difficulty": "Medium",
+    "question": "A 37-year-old woman with known Addison disease presents with vomiting, abdominal pain and profound weakness after a febrile illness. Blood pressure is 78/46 mm Hg, sodium 124 mmol/L and potassium 6.1 mmol/L. What is the immediate treatment?",
+    "options": [
+      "Oral fludrocortisone only",
+      "Intravenous hydrocortisone and rapid intravenous isotonic saline",
+      "Insulin infusion alone",
+      "Fluid restriction",
+      "Wait for cortisol result"
+    ],
+    "answer": 1,
+    "explanation": "This is adrenal crisis. Give immediate parenteral hydrocortisone and intravenous isotonic saline; do not delay treatment for confirmatory testing.",
+    "distractors": [
+      "Oral fludrocortisone only is not the best choice in this clinical scenario. This is adrenal crisis.",
+      "Correct. This is adrenal crisis.",
+      "Insulin infusion alone is not the best choice in this clinical scenario. This is adrenal crisis.",
+      "Fluid restriction is not the best choice in this clinical scenario. This is adrenal crisis.",
+      "Wait for cortisol result is not the best choice in this clinical scenario. This is adrenal crisis."
+    ],
+    "takeaway": "Suspected adrenal crisis is a clinical emergency: hydrocortisone plus IV saline.",
+    "objective": "Recognise and manage adrenal crisis in a clinical setting.",
+    "tags": [
+      "endocrinology",
+      "adrenal-crisis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-147",
+    "system": "Endocrinology",
+    "topic": "Thyroid storm",
+    "difficulty": "Hard",
+    "question": "A 34-year-old woman with untreated Graves disease presents with fever, agitation, diarrhoea and atrial fibrillation. She is acutely unwell. Which medication sequence is appropriate?",
+    "options": [
+      "Iodine before thionamide",
+      "Thionamide, then iodine after at least one hour, with beta blockade and supportive care",
+      "Levothyroxine and iodine",
+      "Radioiodine immediately",
+      "Beta blocker alone"
+    ],
+    "answer": 1,
+    "explanation": "Thyroid storm requires multimodal treatment. Give a thionamide first to block synthesis, then iodine after at least an hour to block release, alongside beta blockade and supportive care.",
+    "distractors": [
+      "Iodine before thionamide is not the best choice in this clinical scenario. Thyroid storm requires multimodal treatment.",
+      "Correct. Thyroid storm requires multimodal treatment.",
+      "Levothyroxine and iodine is not the best choice in this clinical scenario. Thyroid storm requires multimodal treatment.",
+      "Radioiodine immediately is not the best choice in this clinical scenario. Thyroid storm requires multimodal treatment.",
+      "Beta blocker alone is not the best choice in this clinical scenario. Thyroid storm requires multimodal treatment."
+    ],
+    "takeaway": "In thyroid storm, administer thionamide before iodine.",
+    "objective": "Recognise and manage thyroid storm in a clinical setting.",
+    "tags": [
+      "endocrinology",
+      "thyroid-storm",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-148",
+    "system": "Endocrinology",
+    "topic": "SIADH",
+    "difficulty": "Medium",
+    "question": "A 70-year-old man with small-cell lung cancer is found to have sodium 118 mmol/L, low serum osmolality and inappropriately concentrated urine. He is alert and has no seizures. Which initial management is most appropriate?",
+    "options": [
+      "Rapid correction with hypertonic saline to normal sodium",
+      "Fluid restriction and treatment of the underlying cause",
+      "Large volumes of hypotonic fluid",
+      "Routine desmopressin",
+      "Immediate dialysis in all cases"
+    ],
+    "answer": 1,
+    "explanation": "The findings are consistent with SIADH. In a stable patient without severe neurological symptoms, fluid restriction and addressing the cause are appropriate. Correct sodium cautiously to avoid osmotic demyelination.",
+    "distractors": [
+      "Rapid correction with hypertonic saline to normal sodium is not the best choice in this clinical scenario. The findings are consistent with SIADH.",
+      "Correct. The findings are consistent with SIADH.",
+      "Large volumes of hypotonic fluid is not the best choice in this clinical scenario. The findings are consistent with SIADH.",
+      "Routine desmopressin is not the best choice in this clinical scenario. The findings are consistent with SIADH.",
+      "Immediate dialysis in all cases is not the best choice in this clinical scenario. The findings are consistent with SIADH."
+    ],
+    "takeaway": "Stable SIADH is initially managed with fluid restriction and treatment of the cause; avoid rapid sodium correction.",
+    "objective": "Recognise and manage siadh in a clinical setting.",
+    "tags": [
+      "endocrinology",
+      "siadh",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-149",
+    "system": "Endocrinology",
+    "topic": "Diabetic ketoacidosis",
+    "difficulty": "Easy",
+    "question": "A 22-year-old man with type 1 diabetes presents with vomiting and abdominal pain. Glucose is 28 mmol/L, ketones 5.8 mmol/L and venous pH 7.12. Potassium is 3.0 mmol/L. What should be done before starting an insulin infusion?",
+    "options": [
+      "Give intravenous potassium replacement",
+      "Administer bicarbonate routinely",
+      "Start insulin immediately without potassium",
+      "Give oral glucose",
+      "Restrict intravenous fluids"
+    ],
+    "answer": 0,
+    "explanation": "In DKA with hypokalaemia, potassium must be replaced before insulin because insulin drives potassium intracellularly and may precipitate dangerous arrhythmia.",
+    "distractors": [
+      "Correct. In DKA with hypokalaemia, potassium must be replaced before insulin because insulin drives potassium intracellularly and may precipitate dangerous arrhythmia.",
+      "Administer bicarbonate routinely is not the best choice in this clinical scenario. In DKA with hypokalaemia, potassium must be replaced before insulin because insulin drives potassium intracellularly and may precipitate dangerous arrhythmia.",
+      "Start insulin immediately without potassium is not the best choice in this clinical scenario. In DKA with hypokalaemia, potassium must be replaced before insulin because insulin drives potassium intracellularly and may precipitate dangerous arrhythmia.",
+      "Give oral glucose is not the best choice in this clinical scenario. In DKA with hypokalaemia, potassium must be replaced before insulin because insulin drives potassium intracellularly and may precipitate dangerous arrhythmia.",
+      "Restrict intravenous fluids is not the best choice in this clinical scenario. In DKA with hypokalaemia, potassium must be replaced before insulin because insulin drives potassium intracellularly and may precipitate dangerous arrhythmia."
+    ],
+    "takeaway": "If potassium is low in DKA, replace potassium before insulin.",
+    "objective": "Recognise and manage diabetic ketoacidosis in a clinical setting.",
+    "tags": [
+      "endocrinology",
+      "diabetic-ketoacidosis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-150",
+    "system": "Endocrinology",
+    "topic": "Hypercalcaemia of malignancy",
+    "difficulty": "Medium",
+    "question": "A 65-year-old woman with metastatic squamous cell lung cancer presents with confusion and constipation. Corrected calcium is 3.4 mmol/L. She is clinically dehydrated. What is the initial treatment?",
+    "options": [
+      "Fluid restriction",
+      "Intravenous isotonic saline",
+      "Oral calcium",
+      "Thiazide diuretic",
+      "Immediate parathyroidectomy"
+    ],
+    "answer": 1,
+    "explanation": "Severe symptomatic hypercalcaemia requires prompt intravenous isotonic saline to restore volume and promote renal calcium excretion; additional agents such as bisphosphonates are often needed.",
+    "distractors": [
+      "Fluid restriction is not the best choice in this clinical scenario. Severe symptomatic hypercalcaemia requires prompt intravenous isotonic saline to restore volume and promote renal calcium excretion; additional agents such as bisphosphonates are often needed.",
+      "Correct. Severe symptomatic hypercalcaemia requires prompt intravenous isotonic saline to restore volume and promote renal calcium excretion; additional agents such as bisphosphonates are often needed.",
+      "Oral calcium is not the best choice in this clinical scenario. Severe symptomatic hypercalcaemia requires prompt intravenous isotonic saline to restore volume and promote renal calcium excretion; additional agents such as bisphosphonates are often needed.",
+      "Thiazide diuretic is not the best choice in this clinical scenario. Severe symptomatic hypercalcaemia requires prompt intravenous isotonic saline to restore volume and promote renal calcium excretion; additional agents such as bisphosphonates are often needed.",
+      "Immediate parathyroidectomy is not the best choice in this clinical scenario. Severe symptomatic hypercalcaemia requires prompt intravenous isotonic saline to restore volume and promote renal calcium excretion; additional agents such as bisphosphonates are often needed."
+    ],
+    "takeaway": "Start IV isotonic fluids in severe hypercalcaemia, then treat the cause and consider antiresorptive therapy.",
+    "objective": "Recognise and manage hypercalcaemia of malignancy in a clinical setting.",
+    "tags": [
+      "endocrinology",
+      "hypercalcaemia-of-malignancy",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-151",
+    "system": "Renal",
+    "topic": "Postrenal acute kidney injury",
+    "difficulty": "Easy",
+    "question": "A 76-year-old man with benign prostatic enlargement presents with oliguria and suprapubic discomfort. Bladder scan shows 900 mL residual urine. What is the next step?",
+    "options": [
+      "Renal biopsy",
+      "Urgent urinary catheterisation",
+      "Fluid restriction alone",
+      "Start an ACE inhibitor",
+      "Wait for creatinine to rise further"
+    ],
+    "answer": 1,
+    "explanation": "The large post-void residual indicates acute urinary retention causing postrenal AKI. Prompt bladder decompression is required, with monitoring for post-obstructive diuresis.",
+    "distractors": [
+      "Renal biopsy is not the best choice in this clinical scenario. The large post-void residual indicates acute urinary retention causing postrenal AKI.",
+      "Correct. The large post-void residual indicates acute urinary retention causing postrenal AKI.",
+      "Fluid restriction alone is not the best choice in this clinical scenario. The large post-void residual indicates acute urinary retention causing postrenal AKI.",
+      "Start an ACE inhibitor is not the best choice in this clinical scenario. The large post-void residual indicates acute urinary retention causing postrenal AKI.",
+      "Wait for creatinine to rise further is not the best choice in this clinical scenario. The large post-void residual indicates acute urinary retention causing postrenal AKI."
+    ],
+    "takeaway": "Relieve urinary obstruction promptly in postrenal AKI.",
+    "objective": "Recognise and manage postrenal acute kidney injury in a clinical setting.",
+    "tags": [
+      "renal",
+      "postrenal-acute-kidney-injury",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-152",
+    "system": "Renal",
+    "topic": "Nephrotic syndrome",
+    "difficulty": "Medium",
+    "question": "A 32-year-old man presents with periorbital and leg oedema. Urine protein-to-creatinine ratio is markedly elevated, serum albumin is low and urinalysis shows no blood. Which complication is particularly increased in nephrotic syndrome?",
+    "options": [
+      "Arterial dissection",
+      "Venous thromboembolism",
+      "Hyperthyroidism",
+      "Severe neutropenia",
+      "Pulmonary fibrosis"
+    ],
+    "answer": 1,
+    "explanation": "Nephrotic syndrome causes urinary loss of anticoagulant proteins, including antithrombin, and increases the risk of venous thromboembolism.",
+    "distractors": [
+      "Arterial dissection is not the best choice in this clinical scenario. Nephrotic syndrome causes urinary loss of anticoagulant proteins, including antithrombin, and increases the risk of venous thromboembolism.",
+      "Correct. Nephrotic syndrome causes urinary loss of anticoagulant proteins, including antithrombin, and increases the risk of venous thromboembolism.",
+      "Hyperthyroidism is not the best choice in this clinical scenario. Nephrotic syndrome causes urinary loss of anticoagulant proteins, including antithrombin, and increases the risk of venous thromboembolism.",
+      "Severe neutropenia is not the best choice in this clinical scenario. Nephrotic syndrome causes urinary loss of anticoagulant proteins, including antithrombin, and increases the risk of venous thromboembolism.",
+      "Pulmonary fibrosis is not the best choice in this clinical scenario. Nephrotic syndrome causes urinary loss of anticoagulant proteins, including antithrombin, and increases the risk of venous thromboembolism."
+    ],
+    "takeaway": "Nephrotic syndrome is associated with hypercoagulability and venous thrombosis.",
+    "objective": "Recognise and manage nephrotic syndrome in a clinical setting.",
+    "tags": [
+      "renal",
+      "nephrotic-syndrome",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-153",
+    "system": "Renal",
+    "topic": "Hyperkalaemia with ECG changes",
+    "difficulty": "Easy",
+    "question": "A 68-year-old man with chronic kidney disease has potassium 7.1 mmol/L. ECG shows broad QRS complexes and peaked T waves. Which treatment should be administered first?",
+    "options": [
+      "Nebulised salbutamol",
+      "Intravenous calcium gluconate",
+      "Insulin with glucose",
+      "Sodium zirconium cyclosilicate",
+      "Loop diuretic"
+    ],
+    "answer": 1,
+    "explanation": "IV calcium stabilises the cardiac membrane and is the immediate priority when hyperkalaemia causes ECG changes. It does not lower serum potassium, so shifting and removal therapies follow.",
+    "distractors": [
+      "Nebulised salbutamol is not the best choice in this clinical scenario. IV calcium stabilises the cardiac membrane and is the immediate priority when hyperkalaemia causes ECG changes.",
+      "Correct. IV calcium stabilises the cardiac membrane and is the immediate priority when hyperkalaemia causes ECG changes.",
+      "Insulin with glucose is not the best choice in this clinical scenario. IV calcium stabilises the cardiac membrane and is the immediate priority when hyperkalaemia causes ECG changes.",
+      "Sodium zirconium cyclosilicate is not the best choice in this clinical scenario. IV calcium stabilises the cardiac membrane and is the immediate priority when hyperkalaemia causes ECG changes.",
+      "Loop diuretic is not the best choice in this clinical scenario. IV calcium stabilises the cardiac membrane and is the immediate priority when hyperkalaemia causes ECG changes."
+    ],
+    "takeaway": "In hyperkalaemia with ECG changes, give IV calcium first to stabilise the myocardium.",
+    "objective": "Recognise and manage hyperkalaemia with ecg changes in a clinical setting.",
+    "tags": [
+      "renal",
+      "hyperkalaemia-with-ecg-changes",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-154",
+    "system": "Renal",
+    "topic": "Rhabdomyolysis",
+    "difficulty": "Medium",
+    "question": "A 27-year-old man is found after prolonged immobilisation. He has muscle tenderness, dark urine and creatine kinase of 18,000 U/L. Urinalysis is positive for blood but microscopy shows few red cells. What is the most appropriate initial management?",
+    "options": [
+      "Fluid restriction",
+      "Early intravenous isotonic crystalloid with monitoring of renal function and electrolytes",
+      "High-dose NSAIDs",
+      "Immediate corticosteroids",
+      "Routine renal biopsy"
+    ],
+    "answer": 1,
+    "explanation": "The urine dipstick detects myoglobin, and the markedly elevated CK indicates rhabdomyolysis. Early isotonic fluid resuscitation reduces the risk of pigment-associated AKI.",
+    "distractors": [
+      "Fluid restriction is not the best choice in this clinical scenario. The urine dipstick detects myoglobin, and the markedly elevated CK indicates rhabdomyolysis.",
+      "Correct. The urine dipstick detects myoglobin, and the markedly elevated CK indicates rhabdomyolysis.",
+      "High-dose NSAIDs is not the best choice in this clinical scenario. The urine dipstick detects myoglobin, and the markedly elevated CK indicates rhabdomyolysis.",
+      "Immediate corticosteroids is not the best choice in this clinical scenario. The urine dipstick detects myoglobin, and the markedly elevated CK indicates rhabdomyolysis.",
+      "Routine renal biopsy is not the best choice in this clinical scenario. The urine dipstick detects myoglobin, and the markedly elevated CK indicates rhabdomyolysis."
+    ],
+    "takeaway": "Rhabdomyolysis: early IV fluids and close electrolyte/renal monitoring.",
+    "objective": "Recognise and manage rhabdomyolysis in a clinical setting.",
+    "tags": [
+      "renal",
+      "rhabdomyolysis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-155",
+    "system": "Neurology",
+    "topic": "Acute ischaemic stroke",
+    "difficulty": "Easy",
+    "question": "A 71-year-old woman develops sudden aphasia and right-sided weakness 90 minutes ago. CT head shows no haemorrhage. She has no contraindications to reperfusion therapy. What is the next step?",
+    "options": [
+      "Start aspirin and discharge",
+      "Assess eligibility for intravenous thrombolysis and/or thrombectomy urgently",
+      "Wait 24 hours before treatment",
+      "Start warfarin immediately",
+      "Give corticosteroids"
+    ],
+    "answer": 1,
+    "explanation": "This patient presents within the treatment window with imaging excluding haemorrhage. Urgent specialist assessment for reperfusion is required; large-vessel occlusion may be suitable for thrombectomy.",
+    "distractors": [
+      "Start aspirin and discharge is not the best choice in this clinical scenario. This patient presents within the treatment window with imaging excluding haemorrhage.",
+      "Correct. This patient presents within the treatment window with imaging excluding haemorrhage.",
+      "Wait 24 hours before treatment is not the best choice in this clinical scenario. This patient presents within the treatment window with imaging excluding haemorrhage.",
+      "Start warfarin immediately is not the best choice in this clinical scenario. This patient presents within the treatment window with imaging excluding haemorrhage.",
+      "Give corticosteroids is not the best choice in this clinical scenario. This patient presents within the treatment window with imaging excluding haemorrhage."
+    ],
+    "takeaway": "Acute disabling ischaemic stroke requires immediate reperfusion assessment after haemorrhage is excluded.",
+    "objective": "Recognise and manage acute ischaemic stroke in a clinical setting.",
+    "tags": [
+      "neurology",
+      "acute-ischaemic-stroke",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-156",
+    "system": "Neurology",
+    "topic": "Subarachnoid haemorrhage",
+    "difficulty": "Medium",
+    "question": "A 44-year-old woman develops an instantaneous severe headache described as the worst of her life. Non-contrast CT head performed 18 hours after onset is negative. Clinical suspicion remains high. What is the next investigation?",
+    "options": [
+      "EEG",
+      "Lumbar puncture for xanthochromia, when appropriate",
+      "Carotid Doppler",
+      "MRI spine",
+      "Repeat CT in six months"
+    ],
+    "answer": 1,
+    "explanation": "A negative CT performed beyond the early high-sensitivity window does not exclude subarachnoid haemorrhage. Lumbar puncture for xanthochromia is considered according to local pathway and timing.",
+    "distractors": [
+      "EEG is not the best choice in this clinical scenario. A negative CT performed beyond the early high-sensitivity window does not exclude subarachnoid haemorrhage.",
+      "Correct. A negative CT performed beyond the early high-sensitivity window does not exclude subarachnoid haemorrhage.",
+      "Carotid Doppler is not the best choice in this clinical scenario. A negative CT performed beyond the early high-sensitivity window does not exclude subarachnoid haemorrhage.",
+      "MRI spine is not the best choice in this clinical scenario. A negative CT performed beyond the early high-sensitivity window does not exclude subarachnoid haemorrhage.",
+      "Repeat CT in six months is not the best choice in this clinical scenario. A negative CT performed beyond the early high-sensitivity window does not exclude subarachnoid haemorrhage."
+    ],
+    "takeaway": "A delayed negative CT does not reliably exclude SAH; consider LP for xanthochromia.",
+    "objective": "Recognise and manage subarachnoid haemorrhage in a clinical setting.",
+    "tags": [
+      "neurology",
+      "subarachnoid-haemorrhage",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-157",
+    "system": "Neurology",
+    "topic": "Myasthenic crisis",
+    "difficulty": "Hard",
+    "question": "A 38-year-old woman with myasthenia gravis develops progressive dysphagia, weak cough and shallow breathing after a respiratory infection. Forced vital capacity is falling. What is the priority?",
+    "options": [
+      "Increase pyridostigmine and discharge",
+      "Urgent critical care assessment for ventilatory support",
+      "Give magnesium sulfate",
+      "Start a beta blocker",
+      "Observe until oxygen saturation falls"
+    ],
+    "answer": 1,
+    "explanation": "Bulbar and respiratory muscle weakness with declining FVC indicates impending myasthenic crisis. Respiratory support and critical care assessment should not wait for hypoxaemia.",
+    "distractors": [
+      "Increase pyridostigmine and discharge is not the best choice in this clinical scenario. Bulbar and respiratory muscle weakness with declining FVC indicates impending myasthenic crisis.",
+      "Correct. Bulbar and respiratory muscle weakness with declining FVC indicates impending myasthenic crisis.",
+      "Give magnesium sulfate is not the best choice in this clinical scenario. Bulbar and respiratory muscle weakness with declining FVC indicates impending myasthenic crisis.",
+      "Start a beta blocker is not the best choice in this clinical scenario. Bulbar and respiratory muscle weakness with declining FVC indicates impending myasthenic crisis.",
+      "Observe until oxygen saturation falls is not the best choice in this clinical scenario. Bulbar and respiratory muscle weakness with declining FVC indicates impending myasthenic crisis."
+    ],
+    "takeaway": "Recognise impending myasthenic crisis early; assess respiratory mechanics and secure ventilatory support.",
+    "objective": "Recognise and manage myasthenic crisis in a clinical setting.",
+    "tags": [
+      "neurology",
+      "myasthenic-crisis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-158",
+    "system": "Neurology",
+    "topic": "Bacterial meningitis",
+    "difficulty": "Easy",
+    "question": "A 19-year-old student presents with fever, headache, neck stiffness and a non-blanching rash. He is hypotensive and confused. What is the most appropriate immediate management?",
+    "options": [
+      "Delay antibiotics until lumbar puncture",
+      "Immediate empirical intravenous antibiotics and sepsis management",
+      "Oral antibiotics and review tomorrow",
+      "CT head before any treatment in all cases",
+      "Aspirin and fluids only"
+    ],
+    "answer": 1,
+    "explanation": "This is suspected meningococcal sepsis/meningitis with shock. Give immediate empirical IV antibiotics and resuscitation; do not delay for lumbar puncture or imaging.",
+    "distractors": [
+      "Delay antibiotics until lumbar puncture is not the best choice in this clinical scenario. This is suspected meningococcal sepsis/meningitis with shock.",
+      "Correct. This is suspected meningococcal sepsis/meningitis with shock.",
+      "Oral antibiotics and review tomorrow is not the best choice in this clinical scenario. This is suspected meningococcal sepsis/meningitis with shock.",
+      "CT head before any treatment in all cases is not the best choice in this clinical scenario. This is suspected meningococcal sepsis/meningitis with shock.",
+      "Aspirin and fluids only is not the best choice in this clinical scenario. This is suspected meningococcal sepsis/meningitis with shock."
+    ],
+    "takeaway": "Treat suspected bacterial meningitis with shock immediately; do not delay antibiotics for investigations.",
+    "objective": "Recognise and manage bacterial meningitis in a clinical setting.",
+    "tags": [
+      "neurology",
+      "bacterial-meningitis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-159",
+    "system": "Neurology",
+    "topic": "Parkinson disease psychosis",
+    "difficulty": "Medium",
+    "question": "A 73-year-old man with Parkinson disease develops distressing visual hallucinations. He is afebrile, has no evidence of infection and remains on several dopaminergic medications. What is the most appropriate initial approach?",
+    "options": [
+      "Abruptly stop all Parkinson medication",
+      "Review and cautiously reduce medications that may precipitate psychosis, starting with those least essential",
+      "Start haloperidol",
+      "Add an anticholinergic",
+      "Ignore symptoms"
+    ],
+    "answer": 1,
+    "explanation": "Medication review is the first step. Reduce or withdraw psychosis-provoking agents in a careful sequence while preserving motor function; typical dopamine-blocking antipsychotics can worsen parkinsonism.",
+    "distractors": [
+      "Abruptly stop all Parkinson medication is not the best choice in this clinical scenario. Medication review is the first step.",
+      "Correct. Medication review is the first step.",
+      "Start haloperidol is not the best choice in this clinical scenario. Medication review is the first step.",
+      "Add an anticholinergic is not the best choice in this clinical scenario. Medication review is the first step.",
+      "Ignore symptoms is not the best choice in this clinical scenario. Medication review is the first step."
+    ],
+    "takeaway": "In Parkinson-related psychosis, first review and rationalise precipitating medication.",
+    "objective": "Recognise and manage parkinson disease psychosis in a clinical setting.",
+    "tags": [
+      "neurology",
+      "parkinson-disease-psychosis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-160",
+    "system": "Infectious disease",
+    "topic": "Pyelonephritis in pregnancy",
+    "difficulty": "Medium",
+    "question": "A 26-year-old woman at 24 weeks' gestation presents with fever, flank pain and vomiting. Urinalysis is positive for nitrites and leukocytes. What is the most appropriate management?",
+    "options": [
+      "Outpatient nitrofurantoin only",
+      "Hospital admission for assessment and intravenous antibiotics",
+      "No antibiotics until urine culture returns",
+      "Fluoroquinolone as first-line outpatient therapy",
+      "Reassure; asymptomatic bacteriuria is common"
+    ],
+    "answer": 1,
+    "explanation": "Acute pyelonephritis in pregnancy carries maternal and fetal risks and generally warrants hospital assessment and initial IV antibiotics guided by local resistance patterns.",
+    "distractors": [
+      "Outpatient nitrofurantoin only is not the best choice in this clinical scenario. Acute pyelonephritis in pregnancy carries maternal and fetal risks and generally warrants hospital assessment and initial IV antibiotics guided by local resistance patterns.",
+      "Correct. Acute pyelonephritis in pregnancy carries maternal and fetal risks and generally warrants hospital assessment and initial IV antibiotics guided by local resistance patterns.",
+      "No antibiotics until urine culture returns is not the best choice in this clinical scenario. Acute pyelonephritis in pregnancy carries maternal and fetal risks and generally warrants hospital assessment and initial IV antibiotics guided by local resistance patterns.",
+      "Fluoroquinolone as first-line outpatient therapy is not the best choice in this clinical scenario. Acute pyelonephritis in pregnancy carries maternal and fetal risks and generally warrants hospital assessment and initial IV antibiotics guided by local resistance patterns.",
+      "Reassure; asymptomatic bacteriuria is common is not the best choice in this clinical scenario. Acute pyelonephritis in pregnancy carries maternal and fetal risks and generally warrants hospital assessment and initial IV antibiotics guided by local resistance patterns."
+    ],
+    "takeaway": "Suspected pyelonephritis in pregnancy requires hospital assessment and prompt antibiotics.",
+    "objective": "Recognise and manage pyelonephritis in pregnancy in a clinical setting.",
+    "tags": [
+      "infectious disease",
+      "pyelonephritis-in-pregnancy",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-161",
+    "system": "Infectious disease",
+    "topic": "Clostridioides difficile",
+    "difficulty": "Medium",
+    "question": "A 79-year-old inpatient develops profuse watery diarrhoea after a course of clindamycin. Stool testing is positive for toxigenic C. difficile. He is stable without ileus or shock. What is an appropriate treatment?",
+    "options": [
+      "Loperamide alone",
+      "Oral fidaxomicin or vancomycin according to local guidance",
+      "Intravenous vancomycin",
+      "Immediate colectomy",
+      "No treatment because it is self-limiting"
+    ],
+    "answer": 1,
+    "explanation": "Symptomatic C. difficile infection requires appropriate oral therapy; fidaxomicin or oral vancomycin are standard options depending on local guidance and recurrence risk.",
+    "distractors": [
+      "Loperamide alone is not the best choice in this clinical scenario. Symptomatic C.",
+      "Correct. Symptomatic C.",
+      "Intravenous vancomycin is not the best choice in this clinical scenario. Symptomatic C.",
+      "Immediate colectomy is not the best choice in this clinical scenario. Symptomatic C.",
+      "No treatment because it is self-limiting is not the best choice in this clinical scenario. Symptomatic C."
+    ],
+    "takeaway": "Treat C. difficile with an appropriate oral agent; avoid antimotility drugs in severe disease.",
+    "objective": "Recognise and manage clostridioides difficile in a clinical setting.",
+    "tags": [
+      "infectious disease",
+      "clostridioides-difficile",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-162",
+    "system": "Infectious disease",
+    "topic": "HIV opportunistic infection prophylaxis",
+    "difficulty": "Medium",
+    "question": "A 36-year-old man newly diagnosed with HIV has a CD4 count of 140 cells/mm³. He has no sulfonamide allergy. Which prophylaxis is indicated to prevent Pneumocystis jirovecii pneumonia?",
+    "options": [
+      "Azithromycin",
+      "Trimethoprim-sulfamethoxazole",
+      "Fluconazole",
+      "Acyclovir",
+      "Isoniazid alone"
+    ],
+    "answer": 1,
+    "explanation": "PCP prophylaxis is indicated when CD4 falls below 200 cells/mm³ (or with relevant clinical criteria). TMP-SMX is first-line when tolerated.",
+    "distractors": [
+      "Azithromycin is not the best choice in this clinical scenario. PCP prophylaxis is indicated when CD4 falls below 200 cells/mm³ (or with relevant clinical criteria).",
+      "Correct. PCP prophylaxis is indicated when CD4 falls below 200 cells/mm³ (or with relevant clinical criteria).",
+      "Fluconazole is not the best choice in this clinical scenario. PCP prophylaxis is indicated when CD4 falls below 200 cells/mm³ (or with relevant clinical criteria).",
+      "Acyclovir is not the best choice in this clinical scenario. PCP prophylaxis is indicated when CD4 falls below 200 cells/mm³ (or with relevant clinical criteria).",
+      "Isoniazid alone is not the best choice in this clinical scenario. PCP prophylaxis is indicated when CD4 falls below 200 cells/mm³ (or with relevant clinical criteria)."
+    ],
+    "takeaway": "Use TMP-SMX for PCP prophylaxis when CD4 is below 200 cells/mm³.",
+    "objective": "Recognise and manage hiv opportunistic infection prophylaxis in a clinical setting.",
+    "tags": [
+      "infectious disease",
+      "hiv-opportunistic-infection-prophylaxis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-163",
+    "system": "Infectious disease",
+    "topic": "Septic arthritis",
+    "difficulty": "Easy",
+    "question": "A 58-year-old man presents with an acutely painful, hot, swollen knee and fever. Septic arthritis is suspected. He is haemodynamically stable. What is the most appropriate next step before antibiotics?",
+    "options": [
+      "Intra-articular corticosteroid injection",
+      "Urgent joint aspiration for microscopy, culture and crystals",
+      "Physiotherapy assessment",
+      "Serum urate alone",
+      "MRI before aspiration"
+    ],
+    "answer": 1,
+    "explanation": "Urgent arthrocentesis is essential to obtain synovial fluid for culture, microscopy and crystals. In a stable patient, obtain samples before antibiotics; do not delay antibiotics in sepsis.",
+    "distractors": [
+      "Intra-articular corticosteroid injection is not the best choice in this clinical scenario. Urgent arthrocentesis is essential to obtain synovial fluid for culture, microscopy and crystals.",
+      "Correct. Urgent arthrocentesis is essential to obtain synovial fluid for culture, microscopy and crystals.",
+      "Physiotherapy assessment is not the best choice in this clinical scenario. Urgent arthrocentesis is essential to obtain synovial fluid for culture, microscopy and crystals.",
+      "Serum urate alone is not the best choice in this clinical scenario. Urgent arthrocentesis is essential to obtain synovial fluid for culture, microscopy and crystals.",
+      "MRI before aspiration is not the best choice in this clinical scenario. Urgent arthrocentesis is essential to obtain synovial fluid for culture, microscopy and crystals."
+    ],
+    "takeaway": "Suspected septic arthritis requires urgent aspiration and prompt antibiotics.",
+    "objective": "Recognise and manage septic arthritis in a clinical setting.",
+    "tags": [
+      "infectious disease",
+      "septic-arthritis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-164",
+    "system": "Haematology",
+    "topic": "Acute promyelocytic leukaemia",
+    "difficulty": "Hard",
+    "question": "A 29-year-old woman presents with bruising and fatigue. Blood film shows abnormal promyelocytes with Auer rods. Coagulation studies show low fibrinogen and prolonged PT. Which treatment should be started urgently when APL is suspected?",
+    "options": [
+      "Wait for molecular confirmation before treatment",
+      "All-trans retinoic acid",
+      "Rituximab",
+      "Imatinib",
+      "Oral iron"
+    ],
+    "answer": 1,
+    "explanation": "APL is a haematological emergency because of life-threatening coagulopathy. ATRA should be started immediately on suspicion while confirmatory testing and specialist management proceed.",
+    "distractors": [
+      "Wait for molecular confirmation before treatment is not the best choice in this clinical scenario. APL is a haematological emergency because of life-threatening coagulopathy.",
+      "Correct. APL is a haematological emergency because of life-threatening coagulopathy.",
+      "Rituximab is not the best choice in this clinical scenario. APL is a haematological emergency because of life-threatening coagulopathy.",
+      "Imatinib is not the best choice in this clinical scenario. APL is a haematological emergency because of life-threatening coagulopathy.",
+      "Oral iron is not the best choice in this clinical scenario. APL is a haematological emergency because of life-threatening coagulopathy."
+    ],
+    "takeaway": "Suspected APL: start ATRA urgently; do not wait for genetic confirmation.",
+    "objective": "Recognise and manage acute promyelocytic leukaemia in a clinical setting.",
+    "tags": [
+      "haematology",
+      "acute-promyelocytic-leukaemia",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-165",
+    "system": "Haematology",
+    "topic": "Heparin-induced thrombocytopenia",
+    "difficulty": "Hard",
+    "question": "A 64-year-old postoperative patient receiving unfractionated heparin develops a platelet fall from 240 to 90 × 10⁹/L on day 7 and a new proximal DVT. What is the most appropriate management?",
+    "options": [
+      "Continue heparin and add warfarin",
+      "Stop all heparin and start a non-heparin anticoagulant",
+      "Stop anticoagulation entirely",
+      "Give platelet transfusion routinely",
+      "Start aspirin alone"
+    ],
+    "answer": 1,
+    "explanation": "The timing, platelet fall and new thrombosis suggest HIT. Stop all heparin, including flushes, and commence a suitable non-heparin anticoagulant; avoid starting warfarin until platelet recovery.",
+    "distractors": [
+      "Continue heparin and add warfarin is not the best choice in this clinical scenario. The timing, platelet fall and new thrombosis suggest HIT.",
+      "Correct. The timing, platelet fall and new thrombosis suggest HIT.",
+      "Stop anticoagulation entirely is not the best choice in this clinical scenario. The timing, platelet fall and new thrombosis suggest HIT.",
+      "Give platelet transfusion routinely is not the best choice in this clinical scenario. The timing, platelet fall and new thrombosis suggest HIT.",
+      "Start aspirin alone is not the best choice in this clinical scenario. The timing, platelet fall and new thrombosis suggest HIT."
+    ],
+    "takeaway": "HIT is prothrombotic: stop heparin and use a non-heparin anticoagulant.",
+    "objective": "Recognise and manage heparin-induced thrombocytopenia in a clinical setting.",
+    "tags": [
+      "haematology",
+      "heparin-induced-thrombocytopenia",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-166",
+    "system": "Haematology",
+    "topic": "Sickle cell acute chest syndrome",
+    "difficulty": "Medium",
+    "question": "A 21-year-old man with sickle cell disease is admitted with severe limb pain. He develops fever, cough, hypoxia and a new pulmonary infiltrate. What is the most appropriate management?",
+    "options": [
+      "Treat as uncomplicated pain crisis only",
+      "Oxygen as needed, antibiotics, analgesia, incentive spirometry and urgent assessment for transfusion",
+      "Fluid restriction and discharge",
+      "High-dose diuretics",
+      "Routine anticoagulation only"
+    ],
+    "answer": 1,
+    "explanation": "New respiratory symptoms, hypoxia and infiltrate in sickle cell disease indicate acute chest syndrome. Management includes supportive care, antibiotics and consideration of simple or exchange transfusion depending on severity.",
+    "distractors": [
+      "Treat as uncomplicated pain crisis only is not the best choice in this clinical scenario. New respiratory symptoms, hypoxia and infiltrate in sickle cell disease indicate acute chest syndrome.",
+      "Correct. New respiratory symptoms, hypoxia and infiltrate in sickle cell disease indicate acute chest syndrome.",
+      "Fluid restriction and discharge is not the best choice in this clinical scenario. New respiratory symptoms, hypoxia and infiltrate in sickle cell disease indicate acute chest syndrome.",
+      "High-dose diuretics is not the best choice in this clinical scenario. New respiratory symptoms, hypoxia and infiltrate in sickle cell disease indicate acute chest syndrome.",
+      "Routine anticoagulation only is not the best choice in this clinical scenario. New respiratory symptoms, hypoxia and infiltrate in sickle cell disease indicate acute chest syndrome."
+    ],
+    "takeaway": "Acute chest syndrome is life-threatening and requires prompt multidisciplinary treatment.",
+    "objective": "Recognise and manage sickle cell acute chest syndrome in a clinical setting.",
+    "tags": [
+      "haematology",
+      "sickle-cell-acute-chest-syndrome",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-167",
+    "system": "Haematology",
+    "topic": "Iron deficiency anaemia",
+    "difficulty": "Easy",
+    "question": "A 68-year-old man is found to have microcytic anaemia and low ferritin. He reports no visible bleeding and has no dietary restriction. What is the most appropriate next step?",
+    "options": [
+      "Assume dietary deficiency and give iron only",
+      "Investigate for gastrointestinal blood loss, including malignancy",
+      "Perform bone marrow biopsy first",
+      "Start folic acid only",
+      "Repeat full blood count in one year"
+    ],
+    "answer": 1,
+    "explanation": "New iron-deficiency anaemia in an older man requires investigation for occult gastrointestinal blood loss, including colorectal and upper GI malignancy, while replacing iron.",
+    "distractors": [
+      "Assume dietary deficiency and give iron only is not the best choice in this clinical scenario. New iron-deficiency anaemia in an older man requires investigation for occult gastrointestinal blood loss, including colorectal and upper GI malignancy, while replacing iron.",
+      "Correct. New iron-deficiency anaemia in an older man requires investigation for occult gastrointestinal blood loss, including colorectal and upper GI malignancy, while replacing iron.",
+      "Perform bone marrow biopsy first is not the best choice in this clinical scenario. New iron-deficiency anaemia in an older man requires investigation for occult gastrointestinal blood loss, including colorectal and upper GI malignancy, while replacing iron.",
+      "Start folic acid only is not the best choice in this clinical scenario. New iron-deficiency anaemia in an older man requires investigation for occult gastrointestinal blood loss, including colorectal and upper GI malignancy, while replacing iron.",
+      "Repeat full blood count in one year is not the best choice in this clinical scenario. New iron-deficiency anaemia in an older man requires investigation for occult gastrointestinal blood loss, including colorectal and upper GI malignancy, while replacing iron."
+    ],
+    "takeaway": "Unexplained iron-deficiency anaemia in an older man warrants GI investigation.",
+    "objective": "Recognise and manage iron deficiency anaemia in a clinical setting.",
+    "tags": [
+      "haematology",
+      "iron-deficiency-anaemia",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-168",
+    "system": "Rheumatology",
+    "topic": "Giant cell arteritis",
+    "difficulty": "Easy",
+    "question": "A 74-year-old woman presents with a new temporal headache, scalp tenderness and jaw claudication. She reports transient visual blurring. ESR is markedly raised. What should be done immediately?",
+    "options": [
+      "Wait for temporal artery biopsy before treatment",
+      "Start high-dose glucocorticoids immediately",
+      "Start methotrexate alone",
+      "Give triptan therapy",
+      "Reassure and repeat ESR in one month"
+    ],
+    "answer": 1,
+    "explanation": "Giant cell arteritis threatens irreversible visual loss. Start high-dose glucocorticoids immediately when suspected; arrange confirmatory testing without delaying treatment.",
+    "distractors": [
+      "Wait for temporal artery biopsy before treatment is not the best choice in this clinical scenario. Giant cell arteritis threatens irreversible visual loss.",
+      "Correct. Giant cell arteritis threatens irreversible visual loss.",
+      "Start methotrexate alone is not the best choice in this clinical scenario. Giant cell arteritis threatens irreversible visual loss.",
+      "Give triptan therapy is not the best choice in this clinical scenario. Giant cell arteritis threatens irreversible visual loss.",
+      "Reassure and repeat ESR in one month is not the best choice in this clinical scenario. Giant cell arteritis threatens irreversible visual loss."
+    ],
+    "takeaway": "Treat suspected GCA immediately to prevent visual loss.",
+    "objective": "Recognise and manage giant cell arteritis in a clinical setting.",
+    "tags": [
+      "rheumatology",
+      "giant-cell-arteritis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-169",
+    "system": "Rheumatology",
+    "topic": "Septic versus crystal arthritis",
+    "difficulty": "Medium",
+    "question": "A 62-year-old man with a hot swollen ankle has synovial fluid containing needle-shaped, negatively birefringent crystals. He is febrile and has a raised CRP. What is the key next step?",
+    "options": [
+      "Crystals exclude infection; discharge",
+      "Send synovial fluid for Gram stain and culture and assess for concomitant septic arthritis",
+      "Start urate-lowering therapy immediately",
+      "Inject corticosteroid before cultures",
+      "No further testing is required"
+    ],
+    "answer": 1,
+    "explanation": "Finding monosodium urate crystals supports gout but does not exclude concurrent septic arthritis. Synovial fluid culture remains essential when infection is possible.",
+    "distractors": [
+      "Crystals exclude infection; discharge is not the best choice in this clinical scenario. Finding monosodium urate crystals supports gout but does not exclude concurrent septic arthritis.",
+      "Correct. Finding monosodium urate crystals supports gout but does not exclude concurrent septic arthritis.",
+      "Start urate-lowering therapy immediately is not the best choice in this clinical scenario. Finding monosodium urate crystals supports gout but does not exclude concurrent septic arthritis.",
+      "Inject corticosteroid before cultures is not the best choice in this clinical scenario. Finding monosodium urate crystals supports gout but does not exclude concurrent septic arthritis.",
+      "No further testing is required is not the best choice in this clinical scenario. Finding monosodium urate crystals supports gout but does not exclude concurrent septic arthritis."
+    ],
+    "takeaway": "Crystals in synovial fluid do not rule out septic arthritis.",
+    "objective": "Recognise and manage septic versus crystal arthritis in a clinical setting.",
+    "tags": [
+      "rheumatology",
+      "septic-versus-crystal-arthritis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-170",
+    "system": "Rheumatology",
+    "topic": "Systemic lupus nephritis",
+    "difficulty": "Hard",
+    "question": "A 24-year-old woman with systemic lupus erythematosus develops hypertension, oedema, proteinuria and red-cell casts. Renal function is deteriorating. Which investigation best guides classification and treatment?",
+    "options": [
+      "Serum urate",
+      "Renal biopsy",
+      "Chest radiograph",
+      "Skin prick testing",
+      "D-dimer"
+    ],
+    "answer": 1,
+    "explanation": "Active urinary sediment and renal impairment suggest lupus nephritis. Kidney biopsy defines histological class and guides immunosuppressive treatment.",
+    "distractors": [
+      "Serum urate is not the best choice in this clinical scenario. Active urinary sediment and renal impairment suggest lupus nephritis.",
+      "Correct. Active urinary sediment and renal impairment suggest lupus nephritis.",
+      "Chest radiograph is not the best choice in this clinical scenario. Active urinary sediment and renal impairment suggest lupus nephritis.",
+      "Skin prick testing is not the best choice in this clinical scenario. Active urinary sediment and renal impairment suggest lupus nephritis.",
+      "D-dimer is not the best choice in this clinical scenario. Active urinary sediment and renal impairment suggest lupus nephritis."
+    ],
+    "takeaway": "Suspected active lupus nephritis generally requires renal biopsy to guide therapy.",
+    "objective": "Recognise and manage systemic lupus nephritis in a clinical setting.",
+    "tags": [
+      "rheumatology",
+      "systemic-lupus-nephritis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-171",
+    "system": "Obstetrics",
+    "topic": "Postpartum haemorrhage",
+    "difficulty": "Easy",
+    "question": "A woman has a major postpartum haemorrhage immediately after vaginal delivery. The uterus is boggy and enlarged. What is the most appropriate initial management?",
+    "options": [
+      "Wait for spontaneous uterine contraction",
+      "Uterine massage and uterotonic treatment while activating the haemorrhage protocol",
+      "Immediate hysterectomy in every case",
+      "Give magnesium sulfate",
+      "Encourage mobilisation"
+    ],
+    "answer": 1,
+    "explanation": "Uterine atony is the commonest cause of postpartum haemorrhage. Perform uterine massage, administer uterotonics and manage resuscitation in parallel.",
+    "distractors": [
+      "Wait for spontaneous uterine contraction is not the best choice in this clinical scenario. Uterine atony is the commonest cause of postpartum haemorrhage.",
+      "Correct. Uterine atony is the commonest cause of postpartum haemorrhage.",
+      "Immediate hysterectomy in every case is not the best choice in this clinical scenario. Uterine atony is the commonest cause of postpartum haemorrhage.",
+      "Give magnesium sulfate is not the best choice in this clinical scenario. Uterine atony is the commonest cause of postpartum haemorrhage.",
+      "Encourage mobilisation is not the best choice in this clinical scenario. Uterine atony is the commonest cause of postpartum haemorrhage."
+    ],
+    "takeaway": "A boggy uterus after delivery suggests atony: massage and uterotonics promptly.",
+    "objective": "Recognise and manage postpartum haemorrhage in a clinical setting.",
+    "tags": [
+      "obstetrics",
+      "postpartum-haemorrhage",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-172",
+    "system": "Obstetrics",
+    "topic": "Ectopic pregnancy",
+    "difficulty": "Medium",
+    "question": "A 27-year-old woman with a positive pregnancy test presents with unilateral pelvic pain and shoulder-tip pain. She is pale and hypotensive. Bedside ultrasound shows free fluid. What is the most appropriate management?",
+    "options": [
+      "Outpatient repeat hCG in 48 hours",
+      "Urgent resuscitation and surgical management for ruptured ectopic pregnancy",
+      "Methotrexate as an outpatient",
+      "Wait for formal ultrasound tomorrow",
+      "Give progesterone"
+    ],
+    "answer": 1,
+    "explanation": "Haemodynamic instability and free intraperitoneal fluid suggest ruptured ectopic pregnancy. Resuscitation and urgent operative management are required.",
+    "distractors": [
+      "Outpatient repeat hCG in 48 hours is not the best choice in this clinical scenario. Haemodynamic instability and free intraperitoneal fluid suggest ruptured ectopic pregnancy.",
+      "Correct. Haemodynamic instability and free intraperitoneal fluid suggest ruptured ectopic pregnancy.",
+      "Methotrexate as an outpatient is not the best choice in this clinical scenario. Haemodynamic instability and free intraperitoneal fluid suggest ruptured ectopic pregnancy.",
+      "Wait for formal ultrasound tomorrow is not the best choice in this clinical scenario. Haemodynamic instability and free intraperitoneal fluid suggest ruptured ectopic pregnancy.",
+      "Give progesterone is not the best choice in this clinical scenario. Haemodynamic instability and free intraperitoneal fluid suggest ruptured ectopic pregnancy."
+    ],
+    "takeaway": "Suspected ruptured ectopic pregnancy is a surgical emergency.",
+    "objective": "Recognise and manage ectopic pregnancy in a clinical setting.",
+    "tags": [
+      "obstetrics",
+      "ectopic-pregnancy",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-173",
+    "system": "Obstetrics",
+    "topic": "Pre-eclampsia with severe features",
+    "difficulty": "Medium",
+    "question": "A 32-year-old woman at 35 weeks' gestation has blood pressure 172/114 mm Hg, severe headache and proteinuria. What is the most appropriate immediate management?",
+    "options": [
+      "Discharge with oral iron",
+      "Admit, control severe hypertension, give magnesium sulfate when indicated and plan delivery",
+      "Wait until 40 weeks",
+      "Give a diuretic and review in a week",
+      "Start ACE inhibitor"
+    ],
+    "answer": 1,
+    "explanation": "Severe hypertension and neurological symptoms indicate pre-eclampsia with severe features. Stabilise the mother, treat severe hypertension, use magnesium sulfate for seizure prophylaxis when indicated and plan delivery based on maternal-fetal status.",
+    "distractors": [
+      "Discharge with oral iron is not the best choice in this clinical scenario. Severe hypertension and neurological symptoms indicate pre-eclampsia with severe features.",
+      "Correct. Severe hypertension and neurological symptoms indicate pre-eclampsia with severe features.",
+      "Wait until 40 weeks is not the best choice in this clinical scenario. Severe hypertension and neurological symptoms indicate pre-eclampsia with severe features.",
+      "Give a diuretic and review in a week is not the best choice in this clinical scenario. Severe hypertension and neurological symptoms indicate pre-eclampsia with severe features.",
+      "Start ACE inhibitor is not the best choice in this clinical scenario. Severe hypertension and neurological symptoms indicate pre-eclampsia with severe features."
+    ],
+    "takeaway": "Stabilise severe pre-eclampsia and plan timely delivery; do not defer because of gestational age alone.",
+    "objective": "Recognise and manage pre-eclampsia with severe features in a clinical setting.",
+    "tags": [
+      "obstetrics",
+      "pre-eclampsia-with-severe-features",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-174",
+    "system": "Obstetrics",
+    "topic": "Shoulder dystocia",
+    "difficulty": "Easy",
+    "question": "During vaginal delivery, the fetal head delivers but retracts against the perineum and the shoulders fail to deliver with gentle traction. What is the first-line manoeuvre?",
+    "options": [
+      "Fundal pressure",
+      "McRoberts manoeuvre with suprapubic pressure",
+      "Immediate vacuum extraction",
+      "Forceful downward traction on the head",
+      "Wait for the next contraction"
+    ],
+    "answer": 1,
+    "explanation": "Shoulder dystocia requires a structured emergency response. McRoberts positioning and suprapubic pressure are initial manoeuvres; fundal pressure and excessive traction should be avoided.",
+    "distractors": [
+      "Fundal pressure is not the best choice in this clinical scenario. Shoulder dystocia requires a structured emergency response.",
+      "Correct. Shoulder dystocia requires a structured emergency response.",
+      "Immediate vacuum extraction is not the best choice in this clinical scenario. Shoulder dystocia requires a structured emergency response.",
+      "Forceful downward traction on the head is not the best choice in this clinical scenario. Shoulder dystocia requires a structured emergency response.",
+      "Wait for the next contraction is not the best choice in this clinical scenario. Shoulder dystocia requires a structured emergency response."
+    ],
+    "takeaway": "Shoulder dystocia: call for help, McRoberts and suprapubic pressure; never use fundal pressure.",
+    "objective": "Recognise and manage shoulder dystocia in a clinical setting.",
+    "tags": [
+      "obstetrics",
+      "shoulder-dystocia",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-175",
+    "system": "Gynaecology",
+    "topic": "Ovarian torsion",
+    "difficulty": "Medium",
+    "question": "A 23-year-old woman presents with sudden severe unilateral pelvic pain and vomiting. Ultrasound shows an enlarged ovary with peripheral follicles. Doppler flow is present. What is the most appropriate management?",
+    "options": [
+      "Discharge because Doppler flow is present",
+      "Urgent gynaecological assessment and laparoscopy if torsion remains suspected",
+      "Treat as uncomplicated UTI",
+      "Repeat ultrasound in six weeks",
+      "Start combined oral contraception and review"
+    ],
+    "answer": 1,
+    "explanation": "Ovarian torsion is a clinical and surgical emergency. Preserved Doppler flow does not exclude torsion because of dual blood supply or intermittent twisting.",
+    "distractors": [
+      "Discharge because Doppler flow is present is not the best choice in this clinical scenario. Ovarian torsion is a clinical and surgical emergency.",
+      "Correct. Ovarian torsion is a clinical and surgical emergency.",
+      "Treat as uncomplicated UTI is not the best choice in this clinical scenario. Ovarian torsion is a clinical and surgical emergency.",
+      "Repeat ultrasound in six weeks is not the best choice in this clinical scenario. Ovarian torsion is a clinical and surgical emergency.",
+      "Start combined oral contraception and review is not the best choice in this clinical scenario. Ovarian torsion is a clinical and surgical emergency."
+    ],
+    "takeaway": "Normal Doppler flow does not reliably exclude ovarian torsion.",
+    "objective": "Recognise and manage ovarian torsion in a clinical setting.",
+    "tags": [
+      "gynaecology",
+      "ovarian-torsion",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-176",
+    "system": "Gynaecology",
+    "topic": "Cervical cancer screening",
+    "difficulty": "Easy",
+    "question": "A 31-year-old woman attends for routine cervical screening. She is asymptomatic and has no history of abnormal results. Which statement best describes the purpose of screening?",
+    "options": [
+      "Diagnose invasive cervical cancer in symptomatic patients",
+      "Detect high-risk HPV and identify people who need further assessment before cancer develops",
+      "Replace investigation of postcoital bleeding",
+      "Screen for ovarian cancer",
+      "Determine fertility"
+    ],
+    "answer": 1,
+    "explanation": "Cervical screening is a preventive programme using high-risk HPV testing to identify people at increased risk and direct follow-up. Symptoms such as postcoital bleeding require diagnostic assessment regardless of screening history.",
+    "distractors": [
+      "Diagnose invasive cervical cancer in symptomatic patients is not the best choice in this clinical scenario. Cervical screening is a preventive programme using high-risk HPV testing to identify people at increased risk and direct follow-up.",
+      "Correct. Cervical screening is a preventive programme using high-risk HPV testing to identify people at increased risk and direct follow-up.",
+      "Replace investigation of postcoital bleeding is not the best choice in this clinical scenario. Cervical screening is a preventive programme using high-risk HPV testing to identify people at increased risk and direct follow-up.",
+      "Screen for ovarian cancer is not the best choice in this clinical scenario. Cervical screening is a preventive programme using high-risk HPV testing to identify people at increased risk and direct follow-up.",
+      "Determine fertility is not the best choice in this clinical scenario. Cervical screening is a preventive programme using high-risk HPV testing to identify people at increased risk and direct follow-up."
+    ],
+    "takeaway": "Cervical screening is not a diagnostic test for symptomatic bleeding.",
+    "objective": "Recognise and manage cervical cancer screening in a clinical setting.",
+    "tags": [
+      "gynaecology",
+      "cervical-cancer-screening",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-177",
+    "system": "Paediatrics",
+    "topic": "Bronchiolitis",
+    "difficulty": "Easy",
+    "question": "A 5-month-old infant presents with coryza, cough, wheeze and increased work of breathing. Oxygen saturation is 91% in room air and feeding is reduced. Which management is most appropriate?",
+    "options": [
+      "Routine salbutamol and corticosteroids",
+      "Supportive care with oxygen if indicated and hydration/feeding support",
+      "Antibiotics for all infants",
+      "Chest physiotherapy",
+      "Routine chest radiograph"
+    ],
+    "answer": 1,
+    "explanation": "Bronchiolitis is usually viral and managed supportively. Assess oxygenation, hydration and feeding; bronchodilators, steroids and antibiotics are not routinely recommended.",
+    "distractors": [
+      "Routine salbutamol and corticosteroids is not the best choice in this clinical scenario. Bronchiolitis is usually viral and managed supportively.",
+      "Correct. Bronchiolitis is usually viral and managed supportively.",
+      "Antibiotics for all infants is not the best choice in this clinical scenario. Bronchiolitis is usually viral and managed supportively.",
+      "Chest physiotherapy is not the best choice in this clinical scenario. Bronchiolitis is usually viral and managed supportively.",
+      "Routine chest radiograph is not the best choice in this clinical scenario. Bronchiolitis is usually viral and managed supportively."
+    ],
+    "takeaway": "Bronchiolitis management is supportive, focusing on oxygenation and hydration.",
+    "objective": "Recognise and manage bronchiolitis in a clinical setting.",
+    "tags": [
+      "paediatrics",
+      "bronchiolitis",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-178",
+    "system": "Paediatrics",
+    "topic": "Kawasaki disease",
+    "difficulty": "Medium",
+    "question": "A 3-year-old child has had fever for 6 days, bilateral non-purulent conjunctival injection, cracked red lips, cervical lymphadenopathy and a polymorphous rash. What treatment reduces the risk of coronary artery complications?",
+    "options": [
+      "Oral amoxicillin",
+      "Intravenous immunoglobulin and aspirin",
+      "Steroids alone in all cases",
+      "Acyclovir",
+      "No treatment until fever resolves"
+    ],
+    "answer": 1,
+    "explanation": "The prolonged fever and mucocutaneous features indicate Kawasaki disease. IVIG and aspirin reduce the risk of coronary artery aneurysms; arrange echocardiographic assessment.",
+    "distractors": [
+      "Oral amoxicillin is not the best choice in this clinical scenario. The prolonged fever and mucocutaneous features indicate Kawasaki disease.",
+      "Correct. The prolonged fever and mucocutaneous features indicate Kawasaki disease.",
+      "Steroids alone in all cases is not the best choice in this clinical scenario. The prolonged fever and mucocutaneous features indicate Kawasaki disease.",
+      "Acyclovir is not the best choice in this clinical scenario. The prolonged fever and mucocutaneous features indicate Kawasaki disease.",
+      "No treatment until fever resolves is not the best choice in this clinical scenario. The prolonged fever and mucocutaneous features indicate Kawasaki disease."
+    ],
+    "takeaway": "Treat Kawasaki disease promptly with IVIG and aspirin to reduce coronary complications.",
+    "objective": "Recognise and manage kawasaki disease in a clinical setting.",
+    "tags": [
+      "paediatrics",
+      "kawasaki-disease",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-179",
+    "system": "Paediatrics",
+    "topic": "Neonatal hypoglycaemia",
+    "difficulty": "Medium",
+    "question": "A term newborn of a mother with diabetes is jittery at 2 hours of age. Bedside glucose is 1.7 mmol/L. The infant is unable to feed effectively. What is the most appropriate management?",
+    "options": [
+      "Observe and recheck tomorrow",
+      "Urgent neonatal assessment and treatment with buccal glucose gel and/or IV glucose according to severity and local protocol",
+      "Give plain water",
+      "Delay treatment until laboratory confirmation",
+      "Discharge with routine follow-up"
+    ],
+    "answer": 1,
+    "explanation": "Symptomatic neonatal hypoglycaemia requires immediate treatment and escalation. IV glucose is indicated when severe or when enteral treatment is not feasible; follow local neonatal protocol.",
+    "distractors": [
+      "Observe and recheck tomorrow is not the best choice in this clinical scenario. Symptomatic neonatal hypoglycaemia requires immediate treatment and escalation.",
+      "Correct. Symptomatic neonatal hypoglycaemia requires immediate treatment and escalation.",
+      "Give plain water is not the best choice in this clinical scenario. Symptomatic neonatal hypoglycaemia requires immediate treatment and escalation.",
+      "Delay treatment until laboratory confirmation is not the best choice in this clinical scenario. Symptomatic neonatal hypoglycaemia requires immediate treatment and escalation.",
+      "Discharge with routine follow-up is not the best choice in this clinical scenario. Symptomatic neonatal hypoglycaemia requires immediate treatment and escalation."
+    ],
+    "takeaway": "Symptomatic neonatal hypoglycaemia is an emergency; treat promptly and recheck glucose.",
+    "objective": "Recognise and manage neonatal hypoglycaemia in a clinical setting.",
+    "tags": [
+      "paediatrics",
+      "neonatal-hypoglycaemia",
+      "step-2-ck"
+    ]
+  },
+  {
+    "id": "S2-180",
+    "system": "Paediatrics",
+    "topic": "Intussusception",
+    "difficulty": "Medium",
+    "question": "A 9-month-old infant has episodic severe crying, drawing up of the legs and vomiting. He is lethargic between episodes. Ultrasound shows a target sign. There is no peritonitis or perforation. What is the preferred treatment?",
+    "options": [
+      "Immediate appendicectomy",
+      "Air or contrast enema reduction under imaging guidance",
+      "Oral laxatives",
+      "Antibiotics alone",
+      "Observation for 72 hours"
+    ],
+    "answer": 1,
+    "explanation": "The presentation and target sign indicate intussusception. In a stable child without perforation or peritonitis, image-guided pneumatic or hydrostatic enema reduction is first-line.",
+    "distractors": [
+      "Immediate appendicectomy is not the best choice in this clinical scenario. The presentation and target sign indicate intussusception.",
+      "Correct. The presentation and target sign indicate intussusception.",
+      "Oral laxatives is not the best choice in this clinical scenario. The presentation and target sign indicate intussusception.",
+      "Antibiotics alone is not the best choice in this clinical scenario. The presentation and target sign indicate intussusception.",
+      "Observation for 72 hours is not the best choice in this clinical scenario. The presentation and target sign indicate intussusception."
+    ],
+    "takeaway": "Stable intussusception without perforation is usually reduced with an image-guided enema.",
+    "objective": "Recognise and manage intussusception in a clinical setting.",
+    "tags": [
+      "paediatrics",
+      "intussusception",
+      "step-2-ck"
+    ]
   }
 ]
