@@ -224,6 +224,21 @@ body{background:var(--canvas)!important;color:var(--ink)!important}
  #dashboardView.active-session .maincard{padding:22px 16px}
 }
 
+
+.question-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin:0 0 18px}
+.question-toolbar-left,.question-toolbar-right{display:flex;align-items:center;gap:12px}
+.question-jump{position:relative}.question-jump-toggle{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:9px 13px;border-radius:3px;font-size:13px;font-weight:700;cursor:pointer}
+.question-jump-panel{display:none;position:absolute;z-index:30;top:calc(100% + 8px);left:0;width:min(360px,calc(100vw - 50px));padding:14px;background:var(--paper);border:1px solid var(--line);box-shadow:0 12px 35px #0002}
+.question-jump.open .question-jump-panel{display:block}.question-jump-grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
+.question-jump-cell{min-height:34px;border:1px solid var(--line);background:var(--canvas);color:var(--ink);font-size:12px;cursor:pointer;position:relative}
+.question-jump-cell.current{outline:2px solid var(--teal);outline-offset:1px}.question-jump-cell.answered{background:var(--teal2)}
+.question-jump-cell.bookmarked:after{content:"★";position:absolute;right:2px;top:0;font-size:8px;color:var(--teal)}
+.question-jump-legend{font-size:11px;color:var(--muted);margin:0 0 10px}
+.bookmark-icon{border:1px solid var(--line);background:transparent;color:var(--ink);width:42px;height:42px;display:grid;place-items:center;font-size:24px;line-height:1;cursor:pointer;border-radius:50%}
+.bookmark-icon.active{color:var(--teal);border-color:var(--teal)}
+.exam-clock{font-variant-numeric:tabular-nums;font-weight:750;font-size:15px;padding:9px 13px;border:1px solid var(--line);letter-spacing:.04em}
+.exam-clock.warning{color:#c35a45;border-color:#c35a45}
+@media(max-width:520px){.question-jump-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.question-toolbar{align-items:flex-start}}
 </style></head><body>
 <header class="topbar"><div class="brand"><div class="mark">oq.</div><div><div class="logo">open<span>Q</span>bank</div><div class="brand-sub">Step 2 CK · Independent Qbank</div></div></div><div class="top-right">Original clinical questions&nbsp; · &nbsp;Free to use <button class="lab-open" id="labOpen" type="button">⌁ lab values</button><label class="palette-label" for="paletteSelect">theme</label><select class="palette-select" id="paletteSelect" aria-label="Choose colour theme"><option value="forest">forest</option><option value="cream">cream</option><option value="plum">plum</option></select></div></header>
 <main class="wrap"><section class="landing" id="landingView">
@@ -251,7 +266,7 @@ body{background:var(--canvas)!important;color:var(--ink)!important}
   <div class="field"><label for="statusFilter">QUESTION STATUS</label><select id="statusFilter"><option value="unused">Unused · never seen</option><option value="used">Used · seen, unanswered</option><option value="incorrect">Incorrect</option><option value="correct">Correct</option><option value="bookmarked">Bookmarked</option></select></div>
   <div class="field"><label for="count">NUMBER OF QUESTIONS (1–80)</label><input id="count" type="number" min="1" max="80" value="10" step="1"></div>
  </div>
- <div class="availability" id="availability"></div>
+ <div class="availability" id="availability"></div><p class="muted" style="font-size:13px">Exam mode gives 90 seconds per question — 60 minutes for 40 questions. You can move between questions and change answers until time expires.</p>
  <button class="btn primary start-large" id="start">Start question block&nbsp; →</button>
  <div class="setup-stats"><span><b id="total">130</b> questions in the bank</span><span><b id="unusedCount">130</b> unused</span><span><b id="answered">0</b> answered</span><span><b id="accuracy">—</b> accuracy</span><span><b id="bookmarks">0</b> bookmarked</span></div>
  <div class="disclaimer">Independent educational project. Not affiliated with UWorld, NBME or USMLE. Questions are original and should be checked against current clinical guidance.</div>
@@ -428,89 +443,89 @@ function updateAvailability(){
  $('availability').textContent=n+' question'+(n===1?'':'s')+' available with these settings.';
  $('start').disabled=n===0;
 }
+let sessionChoices={},timerInterval=null,timeRemaining=0;
+function stopTimer(){if(timerInterval){clearInterval(timerInterval);timerInterval=null;}}
+function formatTime(seconds){let m=Math.floor(seconds/60),s=seconds%60;return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0')}
+function updateClock(){const clock=$('examClock');if(!clock)return;clock.textContent=formatTime(timeRemaining);clock.classList.toggle('warning',timeRemaining<=300)}
+function startClock(){stopTimer();timeRemaining=session.length*90;updateClock();timerInterval=setInterval(()=>{timeRemaining=Math.max(0,timeRemaining-1);updateClock();if(timeRemaining===0){stopTimer();finish(true)}},1000)}
 function begin(list){
  if(!list.length){alert('No questions are available in this category with those filters. Try another status or discipline.');return}
- let requested=Math.max(1,Math.min(80,parseInt($('count').value,10)||10));
- $('count').value=requested;
+ let requested=Math.max(1,Math.min(80,parseInt($('count').value,10)||10));$('count').value=requested;
  session=list.slice().sort(()=>Math.random()-.5).slice(0,requested);
- idx=0;mode=$('mode').value;blockAnswers=[];
- $('dashboardView').classList.add('active-session');
- $('practiceIntro').classList.add('hidden');
+ idx=0;mode=$('mode').value;blockAnswers=[];sessionChoices={};
+ $('dashboardView').classList.add('active-session');$('practiceIntro').classList.add('hidden');
+ if(mode==='timed')startClock();else stopTimer();
  showQuestion();
 }
 $('start').onclick=()=>begin(filteredList());
 ['system','difficulty','statusFilter'].forEach(id=>$(id).addEventListener('change',updateAvailability));
 $('count').addEventListener('input',()=>{let v=parseInt($('count').value,10);if(v>80)$('count').value=80;if(v<1&&$('count').value!=='')$('count').value=1;updateAvailability()});
+function renderQuestionNavigator(){
+ const grid=session.map((q,i)=>{
+  const answered=mode==='timed'?sessionChoices[q.id]!==undefined:!!answers[q.id];
+  const marked=bookmarks.includes(q.id);
+  return `<button class="question-jump-cell ${i===idx?'current':''} ${answered?'answered':'unanswered'} ${marked?'bookmarked':''}" data-jump="${i}" aria-label="Go to question ${i+1}">${i+1}</button>`;
+ }).join('');
+ return `<div class="question-toolbar"><div class="question-toolbar-left"><div class="question-jump" id="questionJump"><button type="button" class="question-jump-toggle" id="questionJumpToggle">Question ${idx+1} of ${session.length} ▾</button><div class="question-jump-panel"><p class="question-jump-legend">Choose a question to jump to it. ★ indicates a bookmark.</p><div class="question-jump-grid">${grid}</div></div></div></div><div class="question-toolbar-right">${mode==='timed'?'<div class="exam-clock" id="examClock"></div>':''}<button type="button" class="bookmark-icon ${bookmarks.includes(session[idx].id)?'active':''}" id="bookmark" aria-label="Toggle bookmark" title="Bookmark question">${bookmarks.includes(session[idx].id)?'★':'☆'}</button></div></div>`;
+}
+function bindQuestionNavigator(){
+ $('questionJumpToggle').onclick=()=>{$('questionJump').classList.toggle('open')};
+ document.querySelectorAll('[data-jump]').forEach(btn=>btn.onclick=()=>goToQuestion(Number(btn.dataset.jump)));
+ $('bookmark').onclick=()=>toggleBookmark(session[idx].id);
+ if(mode==='timed')updateClock();
+}
+function goToQuestion(target){if(target<0||target>=session.length)return;idx=target;showQuestion()}
 function showQuestion(){
- locked=false;selectedChoice=null;
- let q=session[idx],saved=answers[q.id];
- if(!seenIds.includes(q.id)){seenIds.push(q.id);localStorage.setItem('oq_seen',JSON.stringify(seenIds));}
+ locked=false;
+ let q=session[idx],saved=mode==='timed'?sessionChoices[q.id]:answers[q.id];
+ selectedChoice=saved?saved.choice:null;
+ if(!seenIds.includes(q.id)){seenIds.push(q.id);localStorage.setItem('oq_seen',JSON.stringify(seenIds))}
  $('unusedCount').textContent=bank.filter(x=>!seenIds.includes(x.id)).length;
  $('questionView').classList.remove('hidden');
- $('questionView').innerHTML=`<div class="qtop"><div class="chips"><span class="chip">${q.system}</span><span class="chip">${q.difficulty}</span><span class="chip">${q.id}</span></div><span class="qcount">QUESTION ${idx+1} OF ${session.length}</span></div><div class="progress"><div style="width:${idx/session.length*100}%"></div></div><p class="question">${q.question}</p><div class="options">${q.options.map((o,i)=>`<button class="option" data-i="${i}"><span class="letter">${'ABCDE'[i]}</span><span>${o}</span></button>`).join('')}</div><div id="feedback" class="feedback"></div><div id="answerDistribution" class="distribution hidden"></div><div class="submit-row"><button class="btn primary" id="submitAnswer" disabled>SUBMIT ANSWER</button></div><div class="actions"><button class="btn ghost smallbtn" id="bookmark">${bookmarks.includes(q.id)?'Saved':'Bookmark'}</button><span class="spacer"></span><button class="btn ghost smallbtn" id="exit">Exit block</button><button class="btn next smallbtn" id="next" disabled>${idx===session.length-1?'Finish block':'Next question →'}</button></div>`;
+ $('questionView').innerHTML=`${renderQuestionNavigator()}<div class="qtop"><div class="chips"><span class="chip">${q.system}</span><span class="chip">${q.difficulty}</span><span class="chip">${q.id}</span></div><span class="qcount">QUESTION ${idx+1} OF ${session.length}</span></div><div class="progress"><div style="width:${(idx+1)/session.length*100}%"></div></div><p class="question">${q.question}</p><div class="options">${q.options.map((o,i)=>`<button class="option" data-i="${i}"><span class="letter">${'ABCDE'[i]}</span><span>${o}</span></button>`).join('')}</div><div id="feedback" class="feedback"></div><div id="answerDistribution" class="distribution hidden"></div><div class="submit-row"><button class="btn primary" id="submitAnswer" ${selectedChoice===null?'disabled':''}>${mode==='timed'?(idx===session.length-1?'SAVE ANSWER & FINISH':'SAVE ANSWER & NEXT →'):'SUBMIT ANSWER'}</button></div><div class="actions"><button class="btn ghost smallbtn" id="exit">Exit block</button><span class="spacer"></span><button class="btn next smallbtn" id="next" disabled>${idx===session.length-1?'Finish block':(mode==='timed'?'Next question →':'Next question →')}</button></div>`;
+ bindQuestionNavigator();
  document.querySelectorAll('.option').forEach(btn=>btn.onclick=()=>choose(Number(btn.dataset.i)));
- $('submitAnswer').onclick=submitAnswer;
- $('bookmark').onclick=()=>toggleBookmark(q.id);
- $('next').onclick=next;
- $('exit').onclick=()=>{if(confirm('Exit this block? Questions already shown will remain marked as used.'))home()};
- if(saved){
-  selectedChoice=saved.choice;reveal(saved.choice,false);
-  $('submitAnswer').classList.add('hidden');
-  $('answerDistribution').classList.remove('hidden');
-  loadDistribution(q,saved.choice);
+ $('submitAnswer').onclick=submitAnswer;$('next').onclick=()=>{if(idx===session.length-1)finish()};
+ $('exit').onclick=()=>{if(confirm('Exit this block? Questions already shown will remain marked as used.')){stopTimer();home()}};
+ if(selectedChoice!==null){
+  if(mode==='timed'){document.querySelectorAll('.option').forEach((btn,n)=>{if(n===selectedChoice)btn.classList.add('selected')})}
+  else{reveal(selectedChoice,false);$('submitAnswer').classList.add('hidden');$('answerDistribution').classList.remove('hidden');loadDistribution(q,selectedChoice)}
  }
 }
 let selectedChoice=null;
-function choose(i){
- if(locked)return;
- selectedChoice=i;
- document.querySelectorAll('.option').forEach((btn,n)=>btn.classList.toggle('selected',n===i));
- $('submitAnswer').disabled=false;
-}
+function choose(i){if(locked)return;selectedChoice=i;document.querySelectorAll('.option').forEach((btn,n)=>btn.classList.toggle('selected',n===i));$('submitAnswer').disabled=false}
+function persistAnswer(q,i){const correct=i===q.answer;answers[q.id]={choice:i,correct};localStorage.setItem('oq_answers',JSON.stringify(answers));if(!correct&&!incorrect.includes(q.id)){incorrect.push(q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}if(correct&&incorrect.includes(q.id)){incorrect=incorrect.filter(x=>x!==q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}recordAnswerAndLoadDistribution(q,i);return correct}
 function submitAnswer(){
- if(locked||selectedChoice===null)return;
- let q=session[idx],i=selectedChoice,correct=i===q.answer;
- answers[q.id]={choice:i,correct};
- localStorage.setItem('oq_answers',JSON.stringify(answers));
- if(!correct&&!incorrect.includes(q.id)){incorrect.push(q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}
- if(correct&&incorrect.includes(q.id)){incorrect=incorrect.filter(x=>x!==q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}
- blockAnswers.push({id:q.id,correct});
- updateStats();
- $('submitAnswer').disabled=true;$('submitAnswer').classList.add('hidden');
- reveal(i,true);
- $('answerDistribution').classList.remove('hidden');
- recordAnswerAndLoadDistribution(q,i);
+ if(selectedChoice===null)return;
+ let q=session[idx],i=selectedChoice;
+ if(mode==='timed'){sessionChoices[q.id]={choice:i};if(idx===session.length-1)finish();else goToQuestion(idx+1);return}
+ if(locked)return;
+ let correct=persistAnswer(q,i);blockAnswers.push({id:q.id,correct});updateStats();
+ $('submitAnswer').disabled=true;$('submitAnswer').classList.add('hidden');reveal(i,true);$('answerDistribution').classList.remove('hidden');
 }
 function reveal(i,show){
- locked=true;selectedChoice=i;
- let q=session[idx],correct=i===q.answer;
- document.querySelectorAll('.option').forEach((btn,n)=>{
-  btn.disabled=true;
-  if(n===q.answer)btn.classList.add('correct');
-  if(n===i&&!correct)btn.classList.add('wrong');
-  if(n===i)btn.classList.add('selected');
- });
- if(mode==='timed'&&show){
-  $('feedback').innerHTML='<p class="muted">Answer recorded. Explanation will be available in block review.</p>';
- }else{
-  $('feedback').innerHTML=`<div class="resultline ${correct?'':'bad'}"><span class="resultdot">${correct?'✓':'✕'}</span>${correct?'Correct':'Incorrect'} · ${'ABCDE'[q.answer]}. ${q.options[q.answer]}</div><div class="explainbody"><h3>Clinical reasoning</h3><p>${q.explanation}</p><h3>Why the other options are incorrect</h3>${q.distractors.map((d,n)=>n===q.answer?'':`<div class="distractor"><b>${'ABCDE'[n]}. ${q.options[n]}</b><p>${d}</p></div>`).join('')}<div class="takeaway"><h3>High-yield takeaway</h3><p>${q.takeaway}</p></div><p class="objective"><b>Learning objective:</b> ${q.objective}</p></div>`;
- }
+ locked=true;selectedChoice=i;let q=session[idx],correct=i===q.answer;
+ document.querySelectorAll('.option').forEach((btn,n)=>{btn.disabled=true;if(n===q.answer)btn.classList.add('correct');if(n===i&&!correct)btn.classList.add('wrong');if(n===i)btn.classList.add('selected')});
+ if(mode==='timed'&&show){$('feedback').innerHTML='<p class="muted">Answer recorded. Explanation will be available in block review.</p>'}
+ else{$('feedback').innerHTML=`<div class="resultline ${correct?'':'bad'}"><span class="resultdot">${correct?'✓':'✕'}</span>${correct?'Correct':'Incorrect'} · ${'ABCDE'[q.answer]}. ${q.options[q.answer]}</div><div class="explainbody"><h3>Clinical reasoning</h3><p>${q.explanation}</p><h3>Why the other options are incorrect</h3>${q.distractors.map((d,n)=>n===q.answer?'':`<div class="distractor"><b>${'ABCDE'[n]}. ${q.options[n]}</b><p>${d}</p></div>`).join('')}<div class="takeaway"><h3>High-yield takeaway</h3><p>${q.takeaway}</p></div><p class="objective"><b>Learning objective:</b> ${q.objective}</p></div>`}
  $('next').disabled=false;
 }
 function toggleBookmark(id){
  if(bookmarks.includes(id))bookmarks=bookmarks.filter(x=>x!==id);else bookmarks.push(id);
  localStorage.setItem('oq_bookmarks',JSON.stringify(bookmarks));
- $('bookmark').textContent=bookmarks.includes(id)?'Saved':'Bookmark';updateStats();
+ const b=$('bookmark');if(b){b.textContent=bookmarks.includes(id)?'★':'☆';b.classList.toggle('active',bookmarks.includes(id))}
+ const cell=document.querySelector(`[data-jump="${idx}"]`);if(cell)cell.classList.toggle('bookmarked',bookmarks.includes(id));
+ updateStats();
 }
-function next(){idx++;if(idx<session.length)showQuestion();else finish()}
-function finish(){
- let correct=blockAnswers.filter(x=>x.correct).length;
- $('questionView').innerHTML=`<div class="eyebrow">Session summary</div><h2>Block complete</h2><p class="muted">A snapshot of your performance in this session.</p><div class="summary-grid"><div class="summary-box"><b>${correct}/${blockAnswers.length}</b><span>Correct answers submitted</span></div><div class="summary-box"><b>${blockAnswers.length?Math.round(correct/blockAnswers.length*100):0}%</b><span>Block accuracy</span></div></div><h3>Question review</h3>${session.map((q,i)=>{let ans=answers[q.id];return `<div class="reviewrow"><b>${i+1}. ${q.system} — ${ans&&ans.correct?'Correct':ans?'Incorrect':'Seen · unanswered'}</b><br><span class="muted">${q.question.slice(0,150)}…</span></div>`}).join('')}<div class="actions"><button class="btn primary" onclick="home()">Back to question setup</button><button class="btn ghost" onclick="home()">New question block</button></div>`;
+function next(){if(idx<session.length-1)goToQuestion(idx+1);else finish()}
+function finish(timeExpired=false){
+ stopTimer();let correct=0,answered=0;
+ if(mode==='timed'){
+  session.forEach(q=>{if(sessionChoices[q.id]){const ok=persistAnswer(q,sessionChoices[q.id].choice);correct+=ok?1:0;answered++}});
+  blockAnswers=session.map(q=>({id:q.id,correct:!!answers[q.id]&&answers[q.id].correct}));
+ }else{correct=blockAnswers.filter(x=>x.correct).length;answered=blockAnswers.length}
+ updateStats();
+ $('questionView').innerHTML=`<div class="eyebrow">Session summary</div><h2>${timeExpired?'Time is up':'Block complete'}</h2><p class="muted">${mode==='timed'?'Timed exam · '+formatTime(timeRemaining)+' remaining':'A snapshot of your performance in this session.'}</p><div class="summary-grid"><div class="summary-box"><b>${correct}/${answered}</b><span>Correct answers submitted</span></div><div class="summary-box"><b>${answered?Math.round(correct/answered*100):0}%</b><span>Block accuracy</span></div></div><h3>Question review</h3>${session.map((q,i)=>{let ans=answers[q.id],chosen=mode==='timed'?sessionChoices[q.id]?.choice:ans?.choice;return `<div class="reviewrow"><b>${i+1}. ${q.system} — ${chosen===undefined?'Unanswered':chosen===q.answer?'Correct':'Incorrect'}</b><br><span class="muted">${q.question.slice(0,180)}…</span></div>`}).join('')}<div class="actions"><button class="btn primary" onclick="home()">Back to question setup</button></div>`;
 }
-function home(){
- $('questionView').classList.add('hidden');
- $('practiceIntro').classList.remove('hidden');
- $('dashboardView').classList.remove('active-session');
- updateStats();window.scrollTo({top:0,behavior:'smooth'});
-}
-</script></body></html>
+function home(){stopTimer();$('questionView').classList.add('hidden');$('practiceIntro').classList.remove('hidden');$('dashboardView').classList.remove('active-session');updateStats();window.scrollTo({top:0,behavior:'smooth'})}
+</script></script></body></html>
