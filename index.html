@@ -239,6 +239,87 @@ body{background:var(--canvas)!important;color:var(--ink)!important}
 .exam-clock{font-variant-numeric:tabular-nums;font-weight:750;font-size:15px;padding:9px 13px;border:1px solid var(--line);letter-spacing:.04em}
 .exam-clock.warning{color:#c35a45;border-color:#c35a45}
 @media(max-width:520px){.question-jump-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.question-toolbar{align-items:flex-start}}
+
+/* openQbank editorial dashboard hero */
+#dashboardView .welcome{
+ display:block!important;
+ margin:0 0 30px!important;
+ padding:30px 0 0!important;
+ border:0!important;
+}
+#dashboardView .welcome-topline{
+ display:flex;align-items:center;justify-content:space-between;gap:16px;
+ padding-bottom:18px;border-bottom:1px solid var(--line);
+}
+#dashboardView .back-home{
+ display:inline-flex;align-items:center;gap:8px;border:0!important;
+ background:transparent!important;padding:0!important;margin:0!important;
+ color:var(--muted)!important;font-size:11px!important;letter-spacing:.12em;
+ text-transform:uppercase;font-weight:650;cursor:pointer;
+}
+#dashboardView .back-home:hover{color:var(--ink)!important}
+#dashboardView .welcome-kicker{
+ color:var(--muted);font-size:10px;letter-spacing:.2em;font-weight:650;
+}
+#dashboardView .welcome-main{
+ display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;
+ gap:48px;padding:34px 0 30px;
+}
+#dashboardView .welcome-copy{display:block;min-width:0}
+#dashboardView .welcome-copy .eyebrow{
+ font-size:10px;letter-spacing:.2em;margin-bottom:12px;
+}
+#dashboardView .welcome-copy h1{
+ font-family:Georgia,'Times New Roman',serif;font-size:clamp(38px,5vw,66px);
+ font-weight:400;line-height:1.04;letter-spacing:-.045em;margin:0 0 14px;
+ color:var(--ink);
+}
+#dashboardView .welcome-copy h1 em{font-weight:400;color:var(--teal)}
+#dashboardView .welcome-copy p{
+ margin:0;color:var(--muted);font-size:16px;line-height:1.6;
+}
+#dashboardView .stats{
+ display:grid!important;grid-template-columns:repeat(3,minmax(112px,1fr));
+ gap:0!important;align-self:end;min-width:min(440px,44vw);
+ border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+#dashboardView .stat{
+ min-width:0!important;background:transparent!important;border:0!important;
+ border-radius:0!important;box-shadow:none!important;padding:15px 18px!important;
+}
+#dashboardView .stat+.stat{border-left:1px solid var(--line)!important}
+#dashboardView .stat span{
+ display:block;color:var(--muted);font-size:9px!important;
+ letter-spacing:.15em;text-transform:uppercase;margin-bottom:8px;
+ white-space:nowrap;
+}
+#dashboardView .stat b{
+ display:block;font-family:Georgia,'Times New Roman',serif;
+ font-size:32px!important;font-weight:400!important;line-height:1.1;
+ color:var(--ink);
+}
+#dashboardView .welcome-rule{
+ display:flex;justify-content:space-between;gap:20px;
+ padding:12px 0;border-top:1px solid var(--line);
+ color:var(--muted);font-size:9px;letter-spacing:.16em;
+}
+#dashboardView .workspace{margin-top:0}
+#dashboardView.active-session .welcome{display:none!important}
+@media(max-width:850px){
+ #dashboardView .welcome-main{grid-template-columns:1fr;gap:24px;padding:28px 0 22px}
+ #dashboardView .stats{min-width:0;width:100%;max-width:560px}
+}
+@media(max-width:520px){
+ #dashboardView .welcome{padding-top:18px!important}
+ #dashboardView .welcome-topline{align-items:flex-start;flex-direction:column;gap:10px}
+ #dashboardView .welcome-kicker{font-size:9px}
+ #dashboardView .welcome-copy h1{font-size:39px}
+ #dashboardView .welcome-copy p{font-size:14px}
+ #dashboardView .stat{padding:12px 10px!important}
+ #dashboardView .stat b{font-size:25px!important}
+ #dashboardView .stat span{font-size:8px!important;white-space:normal}
+ #dashboardView .welcome-rule{font-size:8px;flex-direction:column;gap:5px}
+}
 </style></head><body>
 <header class="topbar"><div class="brand"><div class="mark">oq.</div><div><div class="logo">open<span>Q</span>bank</div><div class="brand-sub">Step 2 CK · Independent Qbank</div></div></div><div class="top-right">Original clinical questions&nbsp; · &nbsp;Free to use <button class="lab-open" id="labOpen" type="button">⌁ lab values</button><label class="palette-label" for="paletteSelect">theme</label><select class="palette-select" id="paletteSelect" aria-label="Choose colour theme"><option value="forest">forest</option><option value="cream">cream</option><option value="plum">plum</option></select></div></header>
 <main class="wrap"><section class="landing" id="landingView">
@@ -253,7 +334,18 @@ body{background:var(--canvas)!important;color:var(--ink)!important}
  </div>
  <div class="landing-bottom"><span>openQbank © 2026</span><span>built for clinical reasoning</span><span>not affiliated with NBME / USMLE / UWorld</span></div>
 </section>
-<div id="dashboardView" class="hidden"><section class="welcome"><button id="backHome" class="back-home" type="button">← all question banks</button><div class="welcome-copy"><div><div class="eyebrow">Your clinical practice space</div><h1>Step 2 CK question bank</h1><p>Build clinical reasoning, one question at a time.</p></div><div class="stats"><div class="stat"><span>Answered</span><b id="answered">0</b></div><div class="stat"><span>Accuracy</span><b id="accuracy">—</b></div><div class="stat"><span>Bookmarked</span><b id="bookmarks">0</b></div></div></section>
+<div id="dashboardView" class="hidden"><section class="welcome">
+ <div class="welcome-topline"><button id="backHome" class="back-home" type="button">← All question banks</button><span class="welcome-kicker">YOUR CLINICAL PRACTICE SPACE</span></div>
+ <div class="welcome-main">
+  <div class="welcome-copy"><div class="eyebrow">USMLE · STEP 2 CK</div><h1>Think clinically.<br><em>Choose confidently.</em></h1><p>Build clinical reasoning, one question at a time.</p></div>
+  <div class="stats" aria-label="Your progress">
+   <div class="stat"><span>Questions answered</span><b id="answered">0</b></div>
+   <div class="stat"><span>Accuracy</span><b id="accuracy">—</b></div>
+   <div class="stat"><span>Bookmarked</span><b id="bookmarks">0</b></div>
+  </div>
+ </div>
+ <div class="welcome-rule"><span>INDEPENDENT QUESTION BANK</span><span>YOUR PROGRESS · SAVED ON THIS DEVICE</span></div>
+</section>
 <div class="workspace" id="workspace"><section class="maincard" id="stage">
 <div id="practiceIntro" class="home-panel">
  <div class="eyebrow">Step 2 CK · clinical practice</div>
