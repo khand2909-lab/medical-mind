@@ -162,6 +162,36 @@ body{background:var(--canvas)!important;color:var(--ink)!important}
 .exam-card .exam-icon:before,.exam-card .exam-icon:after{display:none!important;content:none!important}
 @media(max-width:700px){.landing{padding-top:25px}.landing-hero{padding:50px 0 38px}.landing-hero h1{font-size:clamp(54px,15vw,78px)}.landing-side-note{display:none}.landing-grid{grid-template-columns:1fr}.landing-card{min-height:145px}.landing-bottom{flex-direction:column}.palette-label{display:none}}
 
+
+/* openQbank session-flow refinements */
+.setup-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 24px;max-width:760px}
+.setup-grid .field{margin:12px 0 16px}
+.setup-grid .field select,.setup-grid .field input{width:100%;min-height:48px;padding:11px 12px;border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--ink);font-size:16px}
+.setup-grid .field input{font-family:Georgia,serif}
+.availability{font-size:14px;color:var(--muted);margin:4px 0 16px}
+.start-large{max-width:360px;min-height:58px;font-size:15px!important;letter-spacing:.08em}
+.setup-stats{display:flex;flex-wrap:wrap;gap:12px 24px;margin:24px 0 8px;color:var(--muted);font-size:13px}
+.setup-stats b{color:var(--ink);font-size:15px}
+#dashboardView.active-session .welcome{display:none}
+#dashboardView.active-session .workspace{grid-template-columns:minmax(0,1fr)}
+#dashboardView.active-session .maincard{min-height:0;padding:34px 42px}
+#dashboardView.active-session .question{font-size:23px;line-height:1.7}
+#dashboardView.active-session .option{font-size:18px;line-height:1.65;padding:19px 20px;gap:17px}
+#dashboardView.active-session .letter{width:31px;height:31px;flex-basis:31px;font-size:13px}
+#dashboardView.active-session .feedback{font-size:16px;line-height:1.7}
+#dashboardView.active-session .explainbody{font-size:16px;line-height:1.75}
+#dashboardView.active-session .submit-row{margin-top:22px}
+#dashboardView.active-session #submitAnswer{display:block;width:100%;min-height:62px;font-size:17px;letter-spacing:.08em}
+#dashboardView.active-session .actions{margin-top:14px;padding-top:14px}
+#dashboardView.active-session .actions .smallbtn{min-height:46px;font-size:13px}
+#dashboardView.active-session .qcount{font-size:12px}
+@media(max-width:650px){
+ .setup-grid{grid-template-columns:1fr}
+ #dashboardView.active-session .maincard{padding:22px 16px}
+ #dashboardView.active-session .question{font-size:20px}
+ #dashboardView.active-session .option{font-size:17px;padding:16px 13px}
+ .start-large{max-width:none}
+}
 </style></head><body>
 <header class="topbar"><div class="brand"><div class="mark">oq.</div><div><div class="logo">open<span>Q</span>bank</div><div class="brand-sub">Step 2 CK · Independent Qbank</div></div></div><div class="top-right">Original clinical questions&nbsp; · &nbsp;Free to use <button class="lab-open" id="labOpen" type="button">⌁ lab values</button><label class="palette-label" for="paletteSelect">theme</label><select class="palette-select" id="paletteSelect" aria-label="Choose colour theme"><option value="forest">forest</option><option value="cream">cream</option><option value="plum">plum</option></select></div></header>
 <main class="wrap"><section class="landing" id="landingView">
@@ -177,8 +207,25 @@ body{background:var(--canvas)!important;color:var(--ink)!important}
  <div class="landing-bottom"><span>openQbank © 2026</span><span>built for clinical reasoning</span><span>not affiliated with NBME / USMLE / UWorld</span></div>
 </section>
 <div id="dashboardView" class="hidden"><section class="welcome"><button id="backHome" class="back-home" type="button">← all question banks</button><div class="welcome-copy"><div><div class="eyebrow">Your clinical practice space</div><h1>Step 2 CK question bank</h1><p>Build clinical reasoning, one question at a time.</p></div><div class="stats"><div class="stat"><span>Answered</span><b id="answered">0</b></div><div class="stat"><span>Accuracy</span><b id="accuracy">—</b></div><div class="stat"><span>Bookmarked</span><b id="bookmarks">0</b></div></div></section>
-<div class="workspace"><aside class="sidebar"><h2 class="side-title">Build a session</h2><p class="side-copy">Choose how you want to practise.</p><div class="field"><label for="mode">QUESTION MODE</label><select id="mode"><option value="tutor">Tutor · Feedback after each answer</option><option value="timed">Exam · Review at the end</option></select></div><div class="field"><label for="system">SPECIALTY</label><select id="system"><option value="All">All specialties</option></select></div><div class="field"><label for="difficulty">DIFFICULTY</label><select id="difficulty"><option value="All">All levels</option><option>Easy</option><option>Medium</option><option>Hard</option></select></div><div class="field"><label for="count">QUESTIONS PER BLOCK</label><select id="count"><option>10</option><option>20</option><option>40</option></select></div><button class="btn primary" id="start">Start a question block&nbsp; →</button><button class="btn ghost" id="wrongOnly">Review incorrect</button><button class="btn ghost" id="bookOnly">Review bookmarks</button><div class="side-note"><b>Early access library</b><br>20 original pilot questions are currently loaded. New quality-checked batches will be added as the bank grows.</div></aside>
-<section class="maincard" id="stage"><div id="practiceIntro" class="home-panel"><div class="eyebrow">Step 2 CK · clinical practice</div><h2>build a question block</h2><p>Choose your mode and filters, then start practising. Your progress stays saved on this device.</p><div class="feature-row"><div class="feature"><b id="total">30</b><span>questions loaded</span></div><div class="feature"><b>5 choices</b><span>single best answer</span></div><div class="feature"><b>Review</b><span>explanations & takeaways</span></div></div><div class="disclaimer">Independent educational project. Not affiliated with UWorld, NBME or USMLE. Questions are original and should be checked against current clinical guidance.</div></div><div id="questionView" class="hidden"></div></div></section></div><div class="footer">openQbank · Independent educational project · Not affiliated with UWorld, NBME or USMLE.</div></main>
+<div class="workspace" id="workspace"><section class="maincard" id="stage">
+<div id="practiceIntro" class="home-panel">
+ <div class="eyebrow">Step 2 CK · clinical practice</div>
+ <h2>Build your question block</h2>
+ <p>Choose your discipline, difficulty, question status and block length. New questions are never repeated once you have seen them.</p>
+ <div class="setup-grid">
+  <div class="field"><label for="mode">QUESTION MODE</label><select id="mode"><option value="tutor">Tutor · Feedback after each answer</option><option value="timed">Exam · Review at the end</option></select></div>
+  <div class="field"><label for="system">DISCIPLINE / SYSTEM</label><select id="system"><option value="All">All disciplines</option></select></div>
+  <div class="field"><label for="difficulty">DIFFICULTY</label><select id="difficulty"><option value="All">All levels</option><option>Easy</option><option>Medium</option><option>Hard</option></select></div>
+  <div class="field"><label for="statusFilter">QUESTION STATUS</label><select id="statusFilter"><option value="unused">Unused · never seen</option><option value="used">Used · seen, unanswered</option><option value="incorrect">Incorrect</option><option value="correct">Correct</option><option value="bookmarked">Bookmarked</option></select></div>
+  <div class="field"><label for="count">NUMBER OF QUESTIONS (1–80)</label><input id="count" type="number" min="1" max="80" value="10" step="1"></div>
+ </div>
+ <div class="availability" id="availability"></div>
+ <button class="btn primary start-large" id="start">Start question block&nbsp; →</button>
+ <div class="setup-stats"><span><b id="total">130</b> questions in the bank</span><span><b id="unusedCount">130</b> unused</span><span><b id="answered">0</b> answered</span><span><b id="accuracy">—</b> accuracy</span><span><b id="bookmarks">0</b> bookmarked</span></div>
+ <div class="disclaimer">Independent educational project. Not affiliated with UWorld, NBME or USMLE. Questions are original and should be checked against current clinical guidance.</div>
+</div>
+<div id="questionView" class="hidden"></div>
+</section></div><div class="footer">openQbank · Independent educational project · Not affiliated with UWorld, NBME or USMLE.</div></main>
 
 <div class="lab-overlay hidden" id="labOverlay" role="presentation">
  <section class="lab-modal" id="labModal" role="dialog" aria-modal="false" aria-labelledby="labTitle">
@@ -318,19 +365,120 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")$("labOverlay").clas
 
 const paletteSelect=$('paletteSelect');function applyPalette(palette){document.documentElement.dataset.palette=palette;localStorage.setItem('oq_palette',palette);paletteSelect.value=palette;document.querySelector('meta[name="theme-color"]').content=palette==='cream'?'#f2eee4':palette==='plum'?'#1e1720':'#171d18'}applyPalette(localStorage.getItem('oq_palette')||'forest');paletteSelect.onchange=()=>applyPalette(paletteSelect.value);$('enterStep2').onclick=()=>{$('landingView').classList.add('hidden');$('dashboardView').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})};$('backHome').onclick=()=>{$('dashboardView').classList.add('hidden');$('landingView').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'})};
 fetch('questions.json').then(r=>{if(!r.ok)throw Error('Could not fetch questions.json');return r.json()}).then(data=>{bank=data;$('total').textContent=bank.length;[...new Set(bank.map(q=>q.system))].sort().forEach(s=>{let o=document.createElement('option');o.value=s;o.textContent=s;$('system').appendChild(o)});updateStats()}).catch(()=>{$('practiceIntro').innerHTML='<h2>Question data could not load</h2><p class="muted">Check that questions.json is in the same folder as index.html.</p>'});
-function updateStats(){let vals=Object.values(answers);$('answered').textContent=vals.length;$('accuracy').textContent=vals.length?Math.round(vals.filter(x=>x.correct).length/vals.length*100)+'%':'—';$('bookmarks').textContent=bookmarks.length}
-function begin(list){if(!list.length){alert('No questions match those filters yet.');return}session=list.slice(0,Number($('count').value));idx=0;mode=$('mode').value;blockAnswers=[];showQuestion()}
-$('start').onclick=()=>{let s=$('system').value,d=$('difficulty').value;let list=bank.filter(q=>(s==='All'||q.system===s)&&(d==='All'||q.difficulty===d));list.sort(()=>Math.random()-.5);begin(list)};
-$('wrongOnly').onclick=()=>begin(bank.filter(q=>incorrect.includes(q.id)));$('bookOnly').onclick=()=>begin(bank.filter(q=>bookmarks.includes(q.id)));
-function showQuestion(){locked=false;selectedChoice=null;let q=session[idx],saved=answers[q.id];$('practiceIntro').classList.add('hidden');$('questionView').classList.remove('hidden');$('questionView').innerHTML=`<div class="qtop"><div class="chips"><span class="chip">${q.system}</span><span class="chip">${q.difficulty}</span><span class="chip">${q.id}</span></div><span class="qcount">Question ${idx+1} of ${session.length}</span></div><div class="progress"><div style="width:${idx/session.length*100}%"></div></div><p class="question">${q.question}</p><div class="options">${q.options.map((o,i)=>`<button class="option" data-i="${i}"><span class="letter">${'ABCDE'[i]}</span><span>${o}</span></button>`).join('')}</div><div id="feedback" class="feedback"></div><div id="answerDistribution" class="distribution hidden"></div><div class="actions"><button class="btn ghost smallbtn" id="bookmark">${bookmarks.includes(q.id)?'Saved':'Bookmark'}</button><span class="spacer"></span><button class="btn ghost smallbtn" id="exit">Exit block</button><button class="btn primary smallbtn" id="submitAnswer" disabled>Submit answer</button><button class="btn next smallbtn" id="next" disabled>${idx===session.length-1?'Finish block':'Next question →'}</button></div>`;
-document.querySelectorAll('.option').forEach(b=>b.onclick=()=>choose(Number(b.dataset.i)));$('submitAnswer').onclick=submitAnswer;$('bookmark').onclick=()=>toggleBookmark(q.id);$('next').onclick=next;$('exit').onclick=()=>{if(confirm('Exit this block? Your submitted answers remain saved.'))home()};if(saved){selectedChoice=saved.choice;reveal(saved.choice,false);$('submitAnswer').classList.add('hidden');$('answerDistribution').classList.remove('hidden');loadDistribution(q,saved.choice)}}
+let seenIds=JSON.parse(localStorage.getItem('oq_seen')||'[]');
+function updateStats(){
+ const vals=Object.values(answers);
+ $('answered').textContent=vals.length;
+ $('accuracy').textContent=vals.length?Math.round(vals.filter(x=>x.correct).length/vals.length*100)+'%':'—';
+ $('bookmarks').textContent=bookmarks.length;
+ $('unusedCount').textContent=bank.filter(q=>!seenIds.includes(q.id)).length;
+ $('total').textContent=bank.length;
+ updateAvailability();
+}
+function statusList(){
+ const s=$('statusFilter').value;
+ return bank.filter(q=>{
+  if(s==='unused')return !seenIds.includes(q.id);
+  if(s==='used')return seenIds.includes(q.id)&&!answers[q.id];
+  if(s==='incorrect')return !!answers[q.id]&&!answers[q.id].correct;
+  if(s==='correct')return !!answers[q.id]&&answers[q.id].correct;
+  if(s==='bookmarked')return bookmarks.includes(q.id);
+  return false;
+ });
+}
+function filteredList(){
+ const system=$('system').value,difficulty=$('difficulty').value;
+ return statusList().filter(q=>(system==='All'||q.system===system)&&(difficulty==='All'||q.difficulty===difficulty));
+}
+function updateAvailability(){
+ if(!$('availability'))return;
+ const n=filteredList().length;
+ $('availability').textContent=n+' question'+(n===1?'':'s')+' available with these settings.';
+ $('start').disabled=n===0;
+}
+function begin(list){
+ if(!list.length){alert('No questions are available in this category with those filters. Try another status or discipline.');return}
+ let requested=Math.max(1,Math.min(80,parseInt($('count').value,10)||10));
+ $('count').value=requested;
+ session=list.slice().sort(()=>Math.random()-.5).slice(0,requested);
+ idx=0;mode=$('mode').value;blockAnswers=[];
+ $('dashboardView').classList.add('active-session');
+ $('practiceIntro').classList.add('hidden');
+ showQuestion();
+}
+$('start').onclick=()=>begin(filteredList());
+['system','difficulty','statusFilter'].forEach(id=>$(id).addEventListener('change',updateAvailability));
+$('count').addEventListener('input',()=>{let v=parseInt($('count').value,10);if(v>80)$('count').value=80;if(v<1&&$('count').value!=='')$('count').value=1;updateAvailability()});
+function showQuestion(){
+ locked=false;selectedChoice=null;
+ let q=session[idx],saved=answers[q.id];
+ if(!seenIds.includes(q.id)){seenIds.push(q.id);localStorage.setItem('oq_seen',JSON.stringify(seenIds));}
+ $('unusedCount').textContent=bank.filter(x=>!seenIds.includes(x.id)).length;
+ $('questionView').classList.remove('hidden');
+ $('questionView').innerHTML=`<div class="qtop"><div class="chips"><span class="chip">${q.system}</span><span class="chip">${q.difficulty}</span><span class="chip">${q.id}</span></div><span class="qcount">QUESTION ${idx+1} OF ${session.length}</span></div><div class="progress"><div style="width:${idx/session.length*100}%"></div></div><p class="question">${q.question}</p><div class="options">${q.options.map((o,i)=>`<button class="option" data-i="${i}"><span class="letter">${'ABCDE'[i]}</span><span>${o}</span></button>`).join('')}</div><div id="feedback" class="feedback"></div><div id="answerDistribution" class="distribution hidden"></div><div class="submit-row"><button class="btn primary" id="submitAnswer" disabled>SUBMIT ANSWER</button></div><div class="actions"><button class="btn ghost smallbtn" id="bookmark">${bookmarks.includes(q.id)?'Saved':'Bookmark'}</button><span class="spacer"></span><button class="btn ghost smallbtn" id="exit">Exit block</button><button class="btn next smallbtn" id="next" disabled>${idx===session.length-1?'Finish block':'Next question →'}</button></div>`;
+ document.querySelectorAll('.option').forEach(btn=>btn.onclick=()=>choose(Number(btn.dataset.i)));
+ $('submitAnswer').onclick=submitAnswer;
+ $('bookmark').onclick=()=>toggleBookmark(q.id);
+ $('next').onclick=next;
+ $('exit').onclick=()=>{if(confirm('Exit this block? Questions already shown will remain marked as used.'))home()};
+ if(saved){
+  selectedChoice=saved.choice;reveal(saved.choice,false);
+  $('submitAnswer').classList.add('hidden');
+  $('answerDistribution').classList.remove('hidden');
+  loadDistribution(q,saved.choice);
+ }
+}
 let selectedChoice=null;
-function choose(i){if(locked)return;selectedChoice=i;document.querySelectorAll('.option').forEach((b,n)=>{b.classList.toggle('selected',n===i)});$('submitAnswer').disabled=false}
-function submitAnswer(){if(locked||selectedChoice===null)return;let q=session[idx],i=selectedChoice,correct=i===q.answer;answers[q.id]={choice:i,correct};localStorage.setItem('oq_answers',JSON.stringify(answers));if(!correct&&!incorrect.includes(q.id)){incorrect.push(q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}if(correct&&incorrect.includes(q.id)){incorrect=incorrect.filter(x=>x!==q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}blockAnswers.push({id:q.id,correct});updateStats();$('submitAnswer').disabled=true;$('submitAnswer').classList.add('hidden');reveal(i,true);$('answerDistribution').classList.remove('hidden');recordAnswerAndLoadDistribution(q,i)}
-function reveal(i,show){locked=true;selectedChoice=i;let q=session[idx],correct=i===q.answer;document.querySelectorAll('.option').forEach((b,n)=>{b.disabled=true;if(n===q.answer)b.classList.add('correct');if(n===i&&!correct)b.classList.add('wrong');if(n===i)b.classList.add('selected')});
-if(mode==='timed'&&show){$('feedback').innerHTML='<p class="muted">Answer recorded. Explanation will be available in block review.</p>'}else{$('feedback').innerHTML=`<div class="resultline ${correct?'':'bad'}"><span class="resultdot">${correct?'✓':'✕'}</span>${correct?'Correct':'Incorrect'} · ${'ABCDE'[q.answer]}. ${q.options[q.answer]}</div><div class="explainbody"><h3>Clinical reasoning</h3><p>${q.explanation}</p><h3>Why the other options are incorrect</h3>${q.distractors.map((d,n)=>n===q.answer?'':`<div class="distractor"><b>${'ABCDE'[n]}. ${q.options[n]}</b><p>${d}</p></div>`).join('')}<div class="takeaway"><h3>High-yield takeaway</h3><p>${q.takeaway}</p></div><p class="objective"><b>Learning objective:</b> ${q.objective}</p></div>`}$('next').disabled=false}
-function toggleBookmark(id){if(bookmarks.includes(id))bookmarks=bookmarks.filter(x=>x!==id);else bookmarks.push(id);localStorage.setItem('oq_bookmarks',JSON.stringify(bookmarks));$('bookmark').textContent=bookmarks.includes(id)?'Saved':'Bookmark';updateStats()}
+function choose(i){
+ if(locked)return;
+ selectedChoice=i;
+ document.querySelectorAll('.option').forEach((btn,n)=>btn.classList.toggle('selected',n===i));
+ $('submitAnswer').disabled=false;
+}
+function submitAnswer(){
+ if(locked||selectedChoice===null)return;
+ let q=session[idx],i=selectedChoice,correct=i===q.answer;
+ answers[q.id]={choice:i,correct};
+ localStorage.setItem('oq_answers',JSON.stringify(answers));
+ if(!correct&&!incorrect.includes(q.id)){incorrect.push(q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}
+ if(correct&&incorrect.includes(q.id)){incorrect=incorrect.filter(x=>x!==q.id);localStorage.setItem('oq_incorrect',JSON.stringify(incorrect))}
+ blockAnswers.push({id:q.id,correct});
+ updateStats();
+ $('submitAnswer').disabled=true;$('submitAnswer').classList.add('hidden');
+ reveal(i,true);
+ $('answerDistribution').classList.remove('hidden');
+ recordAnswerAndLoadDistribution(q,i);
+}
+function reveal(i,show){
+ locked=true;selectedChoice=i;
+ let q=session[idx],correct=i===q.answer;
+ document.querySelectorAll('.option').forEach((btn,n)=>{
+  btn.disabled=true;
+  if(n===q.answer)btn.classList.add('correct');
+  if(n===i&&!correct)btn.classList.add('wrong');
+  if(n===i)btn.classList.add('selected');
+ });
+ if(mode==='timed'&&show){
+  $('feedback').innerHTML='<p class="muted">Answer recorded. Explanation will be available in block review.</p>';
+ }else{
+  $('feedback').innerHTML=`<div class="resultline ${correct?'':'bad'}"><span class="resultdot">${correct?'✓':'✕'}</span>${correct?'Correct':'Incorrect'} · ${'ABCDE'[q.answer]}. ${q.options[q.answer]}</div><div class="explainbody"><h3>Clinical reasoning</h3><p>${q.explanation}</p><h3>Why the other options are incorrect</h3>${q.distractors.map((d,n)=>n===q.answer?'':`<div class="distractor"><b>${'ABCDE'[n]}. ${q.options[n]}</b><p>${d}</p></div>`).join('')}<div class="takeaway"><h3>High-yield takeaway</h3><p>${q.takeaway}</p></div><p class="objective"><b>Learning objective:</b> ${q.objective}</p></div>`;
+ }
+ $('next').disabled=false;
+}
+function toggleBookmark(id){
+ if(bookmarks.includes(id))bookmarks=bookmarks.filter(x=>x!==id);else bookmarks.push(id);
+ localStorage.setItem('oq_bookmarks',JSON.stringify(bookmarks));
+ $('bookmark').textContent=bookmarks.includes(id)?'Saved':'Bookmark';updateStats();
+}
 function next(){idx++;if(idx<session.length)showQuestion();else finish()}
-function finish(){let correct=blockAnswers.filter(x=>x.correct).length;$('questionView').innerHTML=`<div class="eyebrow">Session summary</div><h2>Block complete</h2><p class="muted">A snapshot of your performance in this session.</p><div class="summary-grid"><div class="summary-box"><b>${correct}/${blockAnswers.length}</b><span>Correct answers submitted</span></div><div class="summary-box"><b>${blockAnswers.length?Math.round(correct/blockAnswers.length*100):0}%</b><span>Block accuracy</span></div></div><h3>Question review</h3>${session.map((q,i)=>{let a=answers[q.id];return `<div class="reviewrow"><b>${i+1}. ${q.system} — ${a&&a.correct?'Correct':'Incorrect'}</b><br><span class="muted">${q.question.slice(0,150)}…</span></div>`}).join('')}<div class="actions"><button class="btn primary" onclick="home()">Back to dashboard</button><button class="btn ghost" onclick="begin(bank)">New mixed block</button></div>`}
-function home(){$('questionView').classList.add('hidden');$('practiceIntro').classList.remove('hidden');updateStats()}
+function finish(){
+ let correct=blockAnswers.filter(x=>x.correct).length;
+ $('questionView').innerHTML=`<div class="eyebrow">Session summary</div><h2>Block complete</h2><p class="muted">A snapshot of your performance in this session.</p><div class="summary-grid"><div class="summary-box"><b>${correct}/${blockAnswers.length}</b><span>Correct answers submitted</span></div><div class="summary-box"><b>${blockAnswers.length?Math.round(correct/blockAnswers.length*100):0}%</b><span>Block accuracy</span></div></div><h3>Question review</h3>${session.map((q,i)=>{let ans=answers[q.id];return `<div class="reviewrow"><b>${i+1}. ${q.system} — ${ans&&ans.correct?'Correct':ans?'Incorrect':'Seen · unanswered'}</b><br><span class="muted">${q.question.slice(0,150)}…</span></div>`}).join('')}<div class="actions"><button class="btn primary" onclick="home()">Back to question setup</button><button class="btn ghost" onclick="home()">New question block</button></div>`;
+}
+function home(){
+ $('questionView').classList.add('hidden');
+ $('practiceIntro').classList.remove('hidden');
+ $('dashboardView').classList.remove('active-session');
+ updateStats();window.scrollTo({top:0,behavior:'smooth'});
+}
 </script></body></html>
