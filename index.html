@@ -192,6 +192,38 @@ body{background:var(--canvas)!important;color:var(--ink)!important}
  #dashboardView.active-session .option{font-size:17px;padding:16px 13px}
  .start-large{max-width:none}
 }
+
+/* Full-width desktop layout: the setup screen should never collapse into a narrow column. */
+#dashboardView{width:100%}
+#dashboardView .wrap{max-width:1500px;width:calc(100% - 64px);margin-left:auto;margin-right:auto}
+#dashboardView .workspace{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%;max-width:none;gap:0}
+#dashboardView .maincard{display:block;width:100%;max-width:none;min-width:0;min-height:0;padding:42px 56px}
+#dashboardView #practiceIntro{display:block;width:100%;max-width:none;padding:24px 0}
+#dashboardView #practiceIntro.hidden{display:none!important}
+#dashboardView .setup-grid{width:100%;max-width:none;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px;row-gap:8px}
+#dashboardView .setup-grid .field{min-width:0}
+#dashboardView .setup-grid select,#dashboardView .setup-grid input{width:100%}
+#dashboardView .availability{font-size:15px;margin:8px 0 20px}
+#dashboardView .start-large{width:min(420px,100%);max-width:420px;min-height:64px}
+#dashboardView .setup-stats{gap:14px 32px;margin-top:30px}
+#dashboardView .disclaimer{max-width:none;font-size:13px;line-height:1.65}
+#dashboardView.active-session .maincard{width:100%;max-width:none;padding:38px 56px}
+#dashboardView.active-session #questionView{width:100%;max-width:none}
+@media(max-width:850px){
+ #dashboardView .wrap{width:calc(100% - 32px)}
+ #dashboardView .maincard{padding:28px 24px}
+ #dashboardView .setup-grid{column-gap:24px}
+ #dashboardView.active-session .maincard{padding:28px 24px}
+}
+@media(max-width:600px){
+ #dashboardView .wrap{width:calc(100% - 24px)}
+ #dashboardView .maincard{padding:22px 16px}
+ #dashboardView #practiceIntro{padding:10px 0}
+ #dashboardView .setup-grid{grid-template-columns:1fr;gap:0}
+ #dashboardView .setup-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ #dashboardView.active-session .maincard{padding:22px 16px}
+}
+
 </style></head><body>
 <header class="topbar"><div class="brand"><div class="mark">oq.</div><div><div class="logo">open<span>Q</span>bank</div><div class="brand-sub">Step 2 CK · Independent Qbank</div></div></div><div class="top-right">Original clinical questions&nbsp; · &nbsp;Free to use <button class="lab-open" id="labOpen" type="button">⌁ lab values</button><label class="palette-label" for="paletteSelect">theme</label><select class="palette-select" id="paletteSelect" aria-label="Choose colour theme"><option value="forest">forest</option><option value="cream">cream</option><option value="plum">plum</option></select></div></header>
 <main class="wrap"><section class="landing" id="landingView">
